@@ -48,9 +48,9 @@
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
       gap: 12px; padding-bottom: 16px; border-bottom: 2px solid #f1f5f9; margin-bottom: 20px;
     }
-    .badge { background: #e0e7ff; color: #4f46e5; padding: 8px 18px; border-radius: 22px; font-weight: bold; font-size: 1.5rem; }
+    .badge { background: #e0e7ff; color: #4f46e5; padding: 8px 18px; border-radius: 22px; font-weight: bold; font-size: 1.35rem; }
     .timer-box {
-      font-size: 1.45rem; font-weight: bold; color: #dc2626; background: #fef2f2;
+      font-size: 1.35rem; font-weight: bold; color: #dc2626; background: #fef2f2;
       padding: 8px 18px; border-radius: 10px; border: 1px solid #fecaca;
     }
     .timer-box.paused {
@@ -62,18 +62,18 @@
       background: #fff; cursor: pointer; font-weight: bold; font-size: 1.02rem;
     }
     .btn-sm:hover { filter: brightness(0.96); }
-    .btn-guide { background: #0ea5e9; color: #fff; border-color: #0ea5e9;font-size: 22px; }
-    .btn-check { background: #10b981; color: #fff; border-color: #10b981;font-size: 22px;  }
-    .btn-hint { background: #f59e0b; color: #fff; border-color: #f59e0b;font-size: 22px;  }
-    .btn-solve { background: #ef4444; color: #fff; border-color: #ef4444;font-size: 22px;  }
-    .btn-next { background: #3b82f6; color: #fff; border-color: #3b82f6;font-size: 22px;  }
+    .btn-guide { background: #0ea5e9; color: #fff; border-color: #0ea5e9; font-size: 18px; }
+    .btn-check { background: #10b981; color: #fff; border-color: #10b981; font-size: 18px; }
+    .btn-hint { background: #f59e0b; color: #fff; border-color: #f59e0b; font-size: 18px; }
+    .btn-solve { background: #ef4444; color: #fff; border-color: #ef4444; font-size: 18px; }
+    .btn-next { background: #3b82f6; color: #fff; border-color: #3b82f6; font-size: 18px; }
     .game-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 26px; align-items: start; }
     @media (max-width: 960px) { .game-layout { grid-template-columns: 1fr; } }
     .grid-wrapper {
       display: flex; justify-content: center; align-items: center;
       background: #f8fafc; padding: 16px; border-radius: 14px; border: 1px solid #cbd5e1; overflow-x: auto;
     }
-    #crossword-grid { display: grid; gap: 3px; background: #334155; padding: 5px; border-radius: 8px; }
+    #crossword-grid { display: grid; gap: 3px; background: #334155; padding: 5px; border-radius: 8px; width: max-content; }
     .cell { width: 44px; height: 44px; position: relative; background: #1e293b; }
     .cell.active-block { background: #fff; }
     .cell.word-highlight { background: #e0e7ff; }
@@ -88,13 +88,13 @@
     }
     .clues-panel { display: flex; flex-direction: column; gap: 16px; max-height: 620px; overflow-y: auto; padding-right: 4px; }
     .clue-section { background: #f8fafc; padding: 16px; border-radius: 14px; border: 1px solid #cbd5e1; }
-    .clue-section h3 { margin: 0 0 12px; color: #4f46e5; font-size: 1.5rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
-    .clue-item { padding: 10px 12px; border-radius: 8px; cursor: pointer; margin-bottom: 8px; font-size: 1.5rem; line-height: 1.45; }
+    .clue-section h3 { margin: 0 0 12px; color: #4f46e5; font-size: 1.35rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+    .clue-item { padding: 10px 12px; border-radius: 8px; cursor: pointer; margin-bottom: 8px; font-size: 1.15rem; line-height: 1.45; }
     .clue-item:hover { background: #e2e8f0; }
     .clue-item.active-clue { background: #e0e7ff; border-left: 5px solid #4f46e5; }
     .clue-item.word-completed .clue-en { color: #15803d; }
     .clue-en { font-weight: 600; color: #0f172a; }
-    .clue-vi { display: block; color: #475569; font-size: 1.5rem; margin-top: 3px; font-style: italic; }
+    .clue-vi { display: block; color: #475569; font-size: 1.05rem; margin-top: 3px; font-style: italic; }
 
     .modal-overlay {
       display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.75);
@@ -140,9 +140,7 @@
         <button type="button" class="btn-sm" id="welcome-voice-toggle">🗣️ Giọng đọc: BẬT</button>
       </div>
       <h1>🧩 Ô CHỮ TIẾNG ANH</h1>
-      <p class="subtitle"><p class="subtitle">Chào mừng bạn đến với trò chơi Giải Ô chữ Tiếng Anh! Kho 30 màn chơi đa dạng chủ đề (10 đề/cấp độ - 300 từ vựng) kèm gợi ý song ngữ Anh - Việt.</p>
-</p>
-
+      <p class="subtitle">Chào mừng bạn đến với trò chơi Giải Ô chữ Tiếng Anh! Kho 30 màn chơi đa dạng chủ đề (10 đề/cấp độ - 300 từ vựng) kèm gợi ý song ngữ Anh - Việt.</p>
 
       <div class="settings-box">
         <div class="setting-group">
@@ -158,35 +156,33 @@
           <h3>2. CHỌN THỜI GIAN</h3>
           <div class="option-grid" id="time-options">
             <button type="button" class="opt-btn" data-val="3">3 phút</button>
-            <button type="button" class="opt-btn " data-val="5">5 phút</button>
+            <button type="button" class="opt-btn" data-val="5">5 phút</button>
             <button type="button" class="opt-btn" data-val="10">10 phút</button>
             <button type="button" class="opt-btn" data-val="15">15 phút</button>
-            <button type="button" class="opt-btn " data-val="30">30 phút</button>
+            <button type="button" class="opt-btn" data-val="30">30 phút</button>
             <button type="button" class="opt-btn selected" data-val="0">Vô hạn</button>
           </div>
         </div>
-      <!-- THÊM KHỐI CHỌN CHỦ ĐỀ MỚI -->
+
         <div class="setting-group" style="width: 100%; max-width: 820px;">
           <h3>3. CHỌN CHỦ ĐỀ</h3>
-          <div class="option-grid" id="topic-options">
-            <!-- Danh sách chủ đề sẽ được JavaScript tự động tạo theo Cấp độ -->
-          </div>
+          <div class="option-grid" id="topic-options"></div>
         </div>
       </div>
-
 
       <div class="welcome-actions">
         <button type="button" class="btn-primary" id="start-btn">▶ BẮT ĐẦU CHƠI</button>
         <button type="button" class="btn-guide-lg" id="welcome-guide-btn">📖 HƯỚNG DẪN</button>
       </div>
-    </div> <!-- ĐÓNG #welcome-screen TẠI ĐÂY -->
-        <div id="game-screen">
+    </div>
+
+    <div id="game-screen">
       <div class="top-bar">
         <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
           <span class="badge" id="display-level">Cấp độ: Dễ - Đề 1</span>
-          <div class="timer-box" id="timer-display">05:00</div>
+          <div class="timer-box" id="timer-display">∞ Vô hạn</div>
         </div>
-        <div class="controls-bar">
+                <div class="controls-bar">
           <button type="button" class="btn-sm btn-guide" id="game-guide-btn">📖 Hướng dẫn</button>
           <button type="button" class="btn-sm" id="voice-toggle">🗣️ Giọng đọc: BẬT</button>
           <button type="button" class="btn-sm" id="music-toggle">🔊 Nhạc: BẬT</button>
@@ -202,7 +198,6 @@
         <div class="grid-wrapper">
           <div id="crossword-grid"></div>
         </div>
-
         <div class="clues-panel">
           <div class="clue-section">
             <h3>➡ Hàng Ngang (ACROSS)</h3>
@@ -224,7 +219,7 @@
       <p id="modal-desc"></p>
       <div class="modal-actions">
         <button type="button" class="btn-primary" id="modal-next-btn">Chơi màn khác</button>
-        <button type="button" class="btn-sm" id="play-again-btn" style="padding: 16px 24px; font-size: 1.1rem;">Về trang chủ</button>
+        <button type="button" class="btn-sm" id="play-again-btn">Về trang chủ</button>
       </div>
     </div>
   </div>
@@ -237,7 +232,7 @@
         <button type="button" class="btn-sm btn-guide" id="speak-guide-btn">🔊 Nghe hướng dẫn</button>
       </div>
       <ul class="guide-list">
-        <li><strong>Mục tiêu:</strong> Giải đúng toàn bộ 10 từ vựng tiếng Anh (gồm các hàng ngang ACROSS và hàng dọc DOWN) trước khi đồng hồ đếm ngược về 0. (Đồng hồ sẽ tự động tạm dừng khi bạn mở bảng này).</li>
+        <li><strong>Mục tiêu:</strong> Giải đúng toàn bộ 10 từ vựng tiếng Anh (gồm các hàng ngang ACROSS và hàng dọc DOWN) trước khi đồng hồ đếm ngược về 0.</li>
         <li><strong>Cách chọn & phát âm gợi ý:</strong> Nhấp vào một câu gợi ý bên phải để chọn từ và nghe phát âm câu gợi ý tiếng Anh. Sau đó gõ các chữ cái (A–Z) vào ô trắng trên bảng.</li>
         <li><strong>Phát âm từ vựng tự động:</strong> Mỗi khi bạn điền đúng hoàn chỉnh một từ vựng, hệ thống sẽ tự động đọc phát âm chuẩn của từ đó.</li>
         <li><strong>Đổi hướng tại ô giao nhau:</strong> Nếu một ô thuộc cả hàng ngang và hàng dọc, hãy nhấp thêm lần nữa vào chính ô đó để chuyển đổi hướng điền chữ.</li>
@@ -259,101 +254,57 @@
   <script>
 
 
+
 window.addEventListener("DOMContentLoaded", function () {
 const chopin_frequencies = [
 261.63, 293.66, 329.63, 392.00, 523.25, 659.25, 783.99, 698.46, 659.25, 587.33, 523.25, 493.88,
-349.23, 392.00, 440.00, 523.25, 698.46, 880.00, 1046.50, 932.33, 880.00, 783.99, 698.46, 659.25,
-392.00, 440.00, 493.88, 587.33, 783.99, 987.77, 1174.66, 1046.50, 987.77, 880.00, 783.99, 698.46,
-659.25, 587.33, 523.25, 493.88, 523.25, 659.25, 783.99, 1046.50, 1046.50, 1046.50, 1046.50, 1046.50
+349.23, 392.00, 440.00, 523.25, 698.46, 880.00, 1046.50, 932.33, 880.00, 783.99, 698.46, 659.25
 ];
-const winNotes = [
-261.63, 329.63, 392.00, 523.25, 659.25, 783.99, 1046.50,
-261.63, 329.63, 392.00, 523.25, 659.25, 783.99, 1046.50,
-261.63, 329.63, 392.00, 523.25, 659.25, 783.99, 1046.50
-];
-const loseNotes = [
-523.25, 493.88, 466.16, 440.00, 415.30, 392.00, 369.99,
-349.23, 329.63, 311.13, 293.66, 277.18, 261.63
-];
+const winNotes = [261.63, 329.63, 392.00, 523.25, 659.25, 783.99, 1046.50];
+const loseNotes = [523.25, 466.16, 415.30, 369.99, 329.63, 293.66, 261.63];
 let audioCtx = null;
 let bgmTimer = null;
 let bgmIndex = 0;
 let isMusicOn = true;
 let isVoiceOn = true;
 let isSpeaking = false;
-// ==========================================
-// HỆ THỐNG GIỌNG ĐỌC AN TOÀN (CHỐNG TREO TRÌNH DUYỆT)
-// ==========================================
 const VOICE_MESSAGES = {
-welcome: "Chào mừng bạn đến với trò chơi Giải đố và Ô chữ Tiếng Anh! Chúc bạn chơi vui vẻ và chinh phục thành công tất cả các từ vựng nhé!",
-guide: "Để chơi, bạn hãy nhấp vào gợi ý hàng ngang hoặc hàng dọc bên phải để nghe câu đố, sau đó nhập các chữ cái tiếng Anh vào ô trống tương ứng. Khi giải đúng một từ, máy sẽ tự động phát âm từ đó. Tại ô giao nhau, nhấp thêm một lần nữa để đổi hướng điền chữ.",
+welcome: "Chào mừng bạn đến với trò chơi Giải đố và Ô chữ Tiếng Anh! Chúc bạn chơi vui vẻ!",
+guide: "Để chơi, bạn hãy nhấp vào gợi ý hàng ngang hoặc hàng dọc bên phải để nghe câu đố, sau đó nhập các chữ cái tiếng Anh vào ô trống tương ứng.",
 win: [
-"Chúc mừng chiến thắng! Bạn thật xuất sắc khi giải đúng toàn bộ mười ô chữ tiếng Anh!",
-"Tuyệt vời! Trí nhớ và vốn từ vựng tiếng Anh của bạn thật đáng nể. Chúc mừng bạn đã chiến thắng!",
-"Hoàn hảo! Bạn đã chinh phục thành công màn chơi này. Tiếp tục thử sức với màn tiếp theo nhé!"
+"Chúc mừng chiến thắng! Bạn thật xuất sắc khi giải đúng toàn bộ ô chữ tiếng Anh!",
+"Tuyệt vời! Vốn từ vựng tiếng Anh của bạn thật đáng nể!"
 ],
 lose: [
-"Rất tiếc, thời gian đã hết rồi! Đừng nản lòng nhé, bạn làm rất tốt rồi. Hãy thử lại hoặc đổi màn khác để chinh phục nào!",
-"Hết giờ mất rồi! Mỗi lần chơi là thêm một lần học từ mới. Cố lên nhé, lần sau chắc chắn bạn sẽ chiến thắng!",
-"Thời gian đã kết thúc! Bạn chỉ còn thiếu một chút nữa thôi. Bấm chơi lại để vượt qua thử thách này nhé!"
+"Rất tiếc, thời gian đã hết rồi! Hãy thử lại hoặc đổi màn khác nhé!"
 ]
 };
 function stopSpeechSafe() {
 isSpeaking = false;
-try {
-if (typeof window.speechSynthesis !== "undefined" && window.speechSynthesis) {
-window.speechSynthesis.cancel();
-}
-} catch (e) {}
+try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
 }
 function speakText(text, lang, rate) {
 if (!isVoiceOn) return;
 try {
-if (typeof window.speechSynthesis === "undefined" || !window.speechSynthesis) return;
-if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+if (!window.speechSynthesis) return;
 window.speechSynthesis.cancel();
-}
-if (window.speechSynthesis.paused) {
-window.speechSynthesis.resume();
-}
 setTimeout(function () {
-try {
 const utterance = new SpeechSynthesisUtterance(text);
 utterance.lang = lang || "vi-VN";
 utterance.rate = rate || 1.0;
-utterance.pitch = 1.02;
-utterance.volume = 1.0;
 const voices = window.speechSynthesis.getVoices() || [];
-const langPrefix = (lang || "vi-VN").toLowerCase().slice(0, 2);
-const matchedVoice = voices.find(function (v) {
-return v && v.lang && v.lang.toLowerCase().startsWith(langPrefix);
-});
-if (matchedVoice) utterance.voice = matchedVoice;
-utterance.onstart = function () { isSpeaking = true; };
-utterance.onend = function () { isSpeaking = false; };
-utterance.onerror = function () { isSpeaking = false; };
+const prefix = (lang || "vi-VN").toLowerCase().slice(0, 2);
+const matched = voices.find(v => v && v.lang && v.lang.toLowerCase().startsWith(prefix));
+if (matched) utterance.voice = matched;
+utterance.onstart = () => { isSpeaking = true; };
+utterance.onend = () => { isSpeaking = false; };
+utterance.onerror = () => { isSpeaking = false; };
 window.speechSynthesis.speak(utterance);
-} catch (err) {
-isSpeaking = false;
-}
 }, 50);
-} catch (e) {
-isSpeaking = false;
+} catch (e) { isSpeaking = false; }
 }
-}
-function speakVietnamese(text, rate) {
-speakText(text, "vi-VN", rate || 1.02);
-}
-function speakEnglish(text, rate) {
-speakText(text, "en-US", rate || 0.95);
-}
-try {
-if (typeof window.speechSynthesis !== "undefined" && window.speechSynthesis) {
-window.speechSynthesis.onvoiceschanged = function () {
-try { window.speechSynthesis.getVoices(); } catch (e) {}
-};
-}
-} catch (e) {}
+function speakVietnamese(text, rate) { speakText(text, "vi-VN", rate || 1.02); }
+function speakEnglish(text, rate) { speakText(text, "en-US", rate || 0.95); }
 function updateVoiceButtonsUI() {
 const label = isVoiceOn ? "🗣️ Giọng đọc: BẬT" : "🔇 Giọng đọc: TẮT";
 document.getElementById("voice-toggle").textContent = label;
@@ -368,9 +319,6 @@ document.getElementById("voice-toggle").addEventListener("click", function () {
 isVoiceOn = !isVoiceOn;
 updateVoiceButtonsUI();
 });
-// ==========================================
-// XỬ LÝ MODAL HƯỚNG DẪN & TẠM DỪNG ĐỒNG HỒ
-// ==========================================
 const guideModal = document.getElementById("guide-modal");
 let isPaused = false;
 function openGuideModal() {
@@ -391,19 +339,11 @@ stopSpeechSafe();
 document.getElementById("welcome-guide-btn").addEventListener("click", openGuideModal);
 document.getElementById("game-guide-btn").addEventListener("click", openGuideModal);
 document.getElementById("close-guide-btn").addEventListener("click", closeGuideModal);
-guideModal.addEventListener("click", function (e) {
-if (e.target === guideModal) closeGuideModal();
-});
+guideModal.addEventListener("click", function (e) { if (e.target === guideModal) closeGuideModal(); });
 document.getElementById("speak-guide-btn").addEventListener("click", function () {
-if (!isVoiceOn) {
-isVoiceOn = true;
-updateVoiceButtonsUI();
-}
+if (!isVoiceOn) { isVoiceOn = true; updateVoiceButtonsUI(); }
 speakVietnamese(VOICE_MESSAGES.guide);
 });
-// ==========================================
-// HỆ THỐNG ÂM THANH & NHẠC NỀN
-// ==========================================
 function unlockAudio() {
 try {
 const AudioContextClass = window.AudioContext || window.webkitAudioContext;
@@ -438,9 +378,7 @@ playTone(chopin_frequencies[bgmIndex], 0.32, 0.05, "triangle");
 bgmIndex = (bgmIndex + 1) % chopin_frequencies.length;
 }, 320);
 }
-function stopBGM() {
-if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
-}
+function stopBGM() { if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; } }
 function playSequence(notes, intervalMs, duration, volume, type) {
 stopBGM();
 unlockAudio();
@@ -448,15 +386,10 @@ notes.forEach(function (freq, idx) {
 setTimeout(function () { playTone(freq, duration, volume, type); }, idx * intervalMs);
 });
 }
-// ==========================================
-// KHO 12 MÀN CHƠI (4 ĐỀ / CẤP ĐỘ - 120 TỪ VỰNG)
-// ==========================================
 const PUZZLES = {
 easy: [
 {
 label: "Dễ - Đề 1: Thiên nhiên & Đời sống",
-rows: 10,
-cols: 11,
 words: [
 { num: 1, dir: "across", row: 1, col: 1, word: "APPLE", clue: "A red or green fruit that keeps the doctor away.", vi: "Một loại quả màu đỏ hoặc xanh giúp bạn khỏe mạnh mỗi ngày." },
 { num: 2, dir: "down", row: 1, col: 2, word: "PENCIL", clue: "You use this wooden tool to write or draw.", vi: "Dụng cụ bằng gỗ dùng để viết hoặc vẽ và có thể tẩy được." },
@@ -472,8 +405,6 @@ words: [
 },
 {
 label: "Dễ - Đề 2: Động vật & Địa lý",
-rows: 10,
-cols: 11,
 words: [
 { num: 1, dir: "across", row: 1, col: 1, word: "TIGER", clue: "A large wild cat with orange fur and black stripes.", vi: "Loài mèo lớn hoang dã có bộ lông màu cam và vằn đen." },
 { num: 2, dir: "down", row: 1, col: 2, word: "ISLAND", clue: "A piece of land completely surrounded by water.", vi: "Vùng đất được bao quanh hoàn toàn bởi nước biển." },
@@ -489,8 +420,6 @@ words: [
 },
 {
 label: "Dễ - Đề 3: Ẩm thực & Đồ dùng",
-rows: 10,
-cols: 11,
 words: [
 { num: 1, dir: "across", row: 1, col: 1, word: "SPOON", clue: "A round-headed utensil used for eating soup or ice cream.", vi: "Dụng cụ đầu tròn dùng để múc súp hoặc ăn kem." },
 { num: 2, dir: "down", row: 1, col: 2, word: "PIZZA", clue: "A famous Italian flat round bread topped with cheese and tomato.", vi: "Món bánh dẹt nổi tiếng của Ý phủ phô mai và sốt cà chua." },
@@ -506,8 +435,6 @@ words: [
 },
 {
 label: "Dễ - Đề 4: Trang phục & Cơ thể",
-rows: 10,
-cols: 11,
 words: [
 { num: 1, dir: "across", row: 1, col: 1, word: "SHIRT", clue: "A piece of clothing worn on the upper part of the body.", vi: "Trang phục mặc ở phần thân trên có cổ và hàng cúc." },
 { num: 2, dir: "down", row: 1, col: 2, word: "HEART", clue: "The organ inside your chest that pumps blood.", vi: "Cơ quan nằm trong lồng ngực có nhiệm vụ bơm máu." },
@@ -521,144 +448,126 @@ words: [
 { num: 10, dir: "down", row: 6, col: 9, word: "COAT", clue: "A warm outer jacket worn in cold weather.", vi: "Áo khoác dày mặc bên ngoài khi trời lạnh." }
 ]
 },
-        {
-          label: "Dễ - Đề 5: Trường học & Học tập",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "RULER", clue: "A straight plastic or wooden tool used to measure length.", vi: "Chiếc thước thẳng dùng để đo độ dài và kẻ đường thẳng." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "UNCLE", clue: "The brother of your father or mother.", vi: "Anh trai hoặc em trai của bố hoặc mẹ bạn (chú, bác, cậu)." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "BUS", clue: "A large motor vehicle that carries many passengers on the road.", vi: "Phương tiện giao thông cỡ lớn chở nhiều hành khách trên đường phố." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "RAIN", clue: "Water drops falling from dark clouds in the sky.", vi: "Những giọt nước rơi xuống từ đám mây đen trên bầu trời." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "PEN", clue: "An instrument used for writing or drawing with ink.", vi: "Dụng cụ dùng để viết chữ bằng mực." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "DESK", clue: "A table with drawers where a student sits and studies.", vi: "Chiếc bàn có ngăn kéo nơi học sinh ngồi học bài." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "PAPER", clue: "Thin flat material made from wood used for writing or printing.", vi: "Vật liệu mỏng phẳng làm từ gỗ dùng để viết hoặc in ấn." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "PHONE", clue: "A device used to call or send messages to people far away.", vi: "Thiết bị dùng để gọi điện hoặc nhắn tin cho người ở xa." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "CHALK", clue: "A white or colored stick used for writing on a blackboard.", vi: "Viên phấn trắng hoặc màu dùng để viết lên bảng đen." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "DOOR", clue: "A hinged barrier that you open to enter or leave a room.", vi: "Cánh cửa dùng để đóng mở khi ra vào phòng." }
-          ]
-        },
-        {
-          label: "Dễ - Đề 6: Du lịch & Khám phá",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "BEACH", clue: "An area of sand or pebbles beside the sea.", vi: "Bãi cát hoặc sỏi trải dài bên bờ biển." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "EUROPE", clue: "The continent where France, Italy, and Germany are located.", vi: "Châu lục nơi có nước Pháp, Ý và Đức." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "MAP", clue: "A drawing of an area showing roads, rivers, and cities.", vi: "Bản vẽ một khu vực hiển thị đường sá, sông ngòi và thành phố." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "HOTEL", clue: "A place where travelers pay to stay for a short time.", vi: "Nơi du khách trả tiền để lưu trú trong thời gian ngắn." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "BAG", clue: "A container made of cloth or leather used to carry things.", vi: "Chiếc túi làm bằng vải hoặc da dùng để đựng đồ đạc." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "BOAT", clue: "A small vessel used for traveling on water.", vi: "Phương tiện nhỏ dùng để di chuyển trên mặt nước." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "PLANE", clue: "A flying vehicle with wings and engines.", vi: "Phương tiện bay trên bầu trời có đôi cánh và động cơ." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "PHOTO", clue: "A picture taken with a camera.", vi: "Bức ảnh được chụp bằng máy ảnh hoặc điện thoại." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "TRAIN", clue: "A line of railway cars connected together.", vi: "Đoàn tàu gồm nhiều toa nối liền nhau chạy trên đường ray." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "TRIP", clue: "A journey to a place and back again.", vi: "Một chuyến đi du lịch hoặc công tác đến một nơi nào đó." }
-          ]
-        },
-        {
-          label: "Dễ - Đề 7: Gia đình & Cảm xúc",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "SMILE", clue: "A happy expression on your face when you are pleased.", vi: "Nụ cười rạng rỡ trên khuôn mặt khi bạn cảm thấy vui vẻ." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "MOTHER", clue: "A female parent who gives birth to and cares for a child.", vi: "Người phụ nữ sinh thành và chăm sóc con cái (người mẹ)." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "BOY", clue: "A male child or young man.", vi: "Một đứa trẻ nam hoặc chàng trai trẻ (cậu bé)." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "ENTER", clue: "To come or go into a room or place.", vi: "Bước vào bên trong một căn phòng hoặc địa điểm." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "HUG", clue: "To hold someone tightly in your arms to show love.", vi: "Vòng tay ôm chặt ai đó để thể hiện tình yêu thương." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "BABY", clue: "A very young child who cannot yet walk or talk.", vi: "Em bé sơ sinh còn rất nhỏ chưa biết đi hay nói." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "HAPPY", clue: "Feeling or showing pleasure and joy.", vi: "Cảm giác vui sướng, hạnh phúc." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "HEART", clue: "The symbol of love, and the organ that pumps blood.", vi: "Biểu tượng của tình yêu và cũng là trái tim trong lồng ngực." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "PLAY", clue: "To do activities for fun and enjoyment.", vi: "Vui chơi, giải trí cùng bạn bè hoặc đồ chơi." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "LOVE", clue: "A strong feeling of deep affection for someone.", vi: "Tình cảm yêu thương sâu sắc dành cho ai đó." }
-          ]
-        },
-        {
-          label: "Dễ - Đề 8: Tết & Lễ hội Việt Nam",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "LUNAR", clue: "Relating to the moon; Tet is also called the ___ New Year.", vi: "Thuộc về mặt trăng; Tết Nguyên Đán còn gọi là Tết Âm lịch (___ New Year)." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "UNITE", clue: "To come together as a family during traditional holidays.", vi: "Đoàn tụ, sum họp cùng gia đình vào các dịp lễ truyền thống." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "RED", clue: "The lucky color of envelopes given to children on Tet.", vi: "Màu sắc may mắn của những chiếc phong bao lì xì ngày Tết." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "RICE", clue: "Sticky ___ is the main ingredient used to make Chung cake.", vi: "Gạo nếp (Sticky ___) là nguyên liệu chính để gói bánh chưng." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "TEA", clue: "A traditional warm drink served to guests during Tet.", vi: "Thức uống ấm truyền thống dùng để mời khách đến chúc Tết." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "CAKE", clue: "Chung ___ is a traditional square dish made for Vietnamese New Year.", vi: "Bánh chưng (Chung ___) là món ăn hình vuông truyền thống ngày Tết." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "FRUIT", clue: "A tray of five different kinds of ___ is placed on the altar.", vi: "Mâm ngũ quả gồm năm loại trái cây khác nhau đặt trên bàn thờ." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "FLOWER", clue: "Peach blossom or apricot blossom is a famous Tet ___.", vi: "Hoa đào hoặc hoa mai là loài hoa đặc trưng nổi tiếng ngày Tết." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "WISH", clue: "To express good hopes for health and wealth to others.", vi: "Lời chúc tốt đẹp về sức khỏe và tài lộc dành cho mọi người." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "GIFT", clue: "Something given to family and friends to celebrate a festival.", vi: "Món quà trao tặng người thân và bạn bè trong dịp lễ hội." }
-          ]
-        },
-        {
-          label: "Dễ - Đề 9: Màu sắc & Hình khối",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "GREEN", clue: "The color of fresh grass and tree leaves.", vi: "Màu xanh lá cây của cỏ tươi và lá cây." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "ROUND", clue: "Shaped like a circle or a ball, with no corners.", vi: "Có hình tròn như quả bóng, không có góc cạnh." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "BOX", clue: "A square or rectangular container made of cardboard or wood.", vi: "Chiếc hộp hình vuông hoặc chữ nhật làm bằng bìa cứng hoặc gỗ." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "NIGHT", clue: "The dark time of the day when the sky looks black.", vi: "Khoảng thời gian tối trời trong ngày khi bầu trời màu đen (ban đêm)." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "DOT", clue: "A very small round mark or spot.", vi: "Một dấu chấm tròn rất nhỏ." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "BLUE", clue: "The color of a clear sky during the day and the deep sea.", vi: "Màu xanh dương của bầu trời quang đãng và biển sâu." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "WHITE", clue: "The color of fresh snow, milk, and clouds.", vi: "Màu trắng tinh khiết của tuyết, sữa và mây." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "WHEEL", clue: "A round object that turns to make cars and bicycles move.", vi: "Bánh xe hình tròn giúp ô tô và xe đạp di chuyển." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "STAR", clue: "A shape with five or six points that shines in the night sky.", vi: "Hình ngôi sao năm cánh tỏa sáng trên bầu trời đêm." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "PINK", clue: "A pale red color, often associated with cherry blossoms.", vi: "Màu hồng nhạt, thường thấy ở hoa anh đào." }
-          ]
-        },
-        {
-          label: "Dễ - Đề 10: Nhà cửa & Nội thất",
-          rows: 10,
-          cols: 11,
-          words: [
-            { num: 1, dir: "across", row: 1, col: 1, word: "CHAIR", clue: "A piece of furniture with four legs for one person to sit on.", vi: "Chiếc ghế có bốn chân dành cho một người ngồi." },
-            { num: 2, dir: "down", row: 1, col: 2, word: "HOUSE", clue: "A building where people live as a home.", vi: "Ngôi nhà nơi gia đình sinh sống." },
-            { num: 3, dir: "across", row: 3, col: 0, word: "KEY", clue: "A small metal object used to lock or unlock a door.", vi: "Chiếc chìa khóa kim loại dùng để khóa hoặc mở cửa." },
-            { num: 4, dir: "down", row: 1, col: 5, word: "ROOM", clue: "A part of the inside of a building separated by walls.", vi: "Căn phòng bên trong ngôi nhà được ngăn cách bởi các bức tường." },
-            { num: 5, dir: "across", row: 5, col: 2, word: "BED", clue: "A piece of furniture used for sleeping and resting.", vi: "Chiếc giường êm ái dùng để ngủ và nghỉ ngơi." },
-            { num: 6, dir: "across", row: 6, col: 1, word: "SOFA", clue: "A long comfortable seat with cushions for two or more people.", vi: "Ghế sô-pha dài êm ái dành cho hai người trở lên ngồi ở phòng khách." },
-            { num: 7, dir: "down", row: 3, col: 7, word: "TABLE", clue: "Furniture with a flat top supported by legs, used for eating or working.", vi: "Chiếc bàn mặt phẳng có chân đỡ, dùng để ăn cơm hoặc làm việc." },
-            { num: 8, dir: "across", row: 3, col: 7, word: "TOWEL", clue: "A piece of soft cloth used for drying your hands or body.", vi: "Chiếc khăn bông mềm dùng để lau khô tay hoặc cơ thể." },
-            { num: 9, dir: "across", row: 7, col: 5, word: "LAMP", clue: "A device that produces electric light on a desk or bedside.", vi: "Chiếc đèn bàn tạo ra ánh sáng điện khi học tập hoặc đọc sách." },
-            { num: 10, dir: "down", row: 6, col: 9, word: "WALL", clue: "A vertical brick or stone structure that encloses a room.", vi: "Bức tường thẳng đứng bao quanh căn phòng hoặc ngôi nhà." }
-          ]
-        }
-
-
+{
+label: "Dễ - Đề 5: Trường học & Học tập",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "RULER", clue: "A straight tool used to measure length.", vi: "Chiếc thước thẳng dùng để đo độ dài." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "UNCLE", clue: "The brother of your father or mother.", vi: "Anh hoặc em trai của bố hoặc mẹ." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "BUS", clue: "A large motor vehicle that carries many passengers.", vi: "Xe buýt chở nhiều hành khách." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "RAIN", clue: "Water drops falling from dark clouds.", vi: "Những giọt nước mưa rơi từ đám mây." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "PEN", clue: "An instrument used for writing with ink.", vi: "Cây bút dùng để viết bằng mực." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "DESK", clue: "A table where a student sits and studies.", vi: "Chiếc bàn học của học sinh." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "PAPER", clue: "Thin flat material used for writing or printing.", vi: "Tờ giấy mỏng dùng để viết hoặc in ấn." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "PHONE", clue: "A device used to call people far away.", vi: "Chiếc điện thoại dùng để liên lạc." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "CHALK", clue: "A white stick used for writing on a blackboard.", vi: "Viên phấn dùng để viết lên bảng đen." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "DOOR", clue: "A hinged barrier that you open to enter a room.", vi: "Cánh cửa ra vào phòng." }
+]
+},
+{
+label: "Dễ - Đề 6: Du lịch & Khám phá",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BEACH", clue: "An area of sand beside the sea.", vi: "Bãi cát trải dài bên bờ biển." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "EUROPE", clue: "The continent where France and Italy are located.", vi: "Châu Âu, nơi có nước Pháp và Ý." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "MAP", clue: "A drawing showing roads, rivers, and cities.", vi: "Tấm bản đồ chỉ đường." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "HOTEL", clue: "A place where travelers pay to stay.", vi: "Khách sạn nơi du khách lưu trú." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "BAG", clue: "A container used to carry things.", vi: "Chiếc túi đựng đồ đạc." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "BOAT", clue: "A small vessel used for traveling on water.", vi: "Con thuyền nhỏ đi trên mặt nước." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "PLANE", clue: "A flying vehicle with wings and engines.", vi: "Chiếc máy bay trên bầu trời." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "PHOTO", clue: "A picture taken with a camera.", vi: "Bức ảnh chụp bằng máy ảnh." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "TRAIN", clue: "A line of railway cars connected together.", vi: "Đoàn tàu hỏa chạy trên đường ray." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "TRIP", clue: "A journey to a place and back again.", vi: "Một chuyến đi du lịch." }
+]
+},
+{
+label: "Dễ - Đề 7: Gia đình & Cảm xúc",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "SMILE", clue: "A happy expression on your face.", vi: "Nụ cười rạng rỡ trên khuôn mặt." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "MOTHER", clue: "A female parent who cares for a child.", vi: "Người mẹ chăm sóc con cái." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "BOY", clue: "A male child or young man.", vi: "Cậu bé trai." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "ENTER", clue: "To come or go into a room.", vi: "Bước vào bên trong phòng." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "HUG", clue: "To hold someone tightly in your arms.", vi: "Cái ôm ấm áp." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "BABY", clue: "A very young child.", vi: "Em bé sơ sinh." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "HAPPY", clue: "Feeling or showing pleasure and joy.", vi: "Cảm giác vui vẻ, hạnh phúc." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "HEART", clue: "The symbol of love.", vi: "Trái tim biểu tượng của tình yêu." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "PLAY", clue: "To do activities for fun.", vi: "Vui chơi giải trí." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "LOVE", clue: "A strong feeling of deep affection.", vi: "Tình yêu thương sâu sắc." }
+]
+},
+{
+label: "Dễ - Đề 8: Tết & Lễ hội Việt Nam",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "LUNAR", clue: "Relating to the moon; ___ New Year.", vi: "Tết Âm lịch (___ New Year)." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "UNITE", clue: "To come together as a family.", vi: "Đoàn tụ, sum họp gia đình." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "RED", clue: "The lucky color of Tet envelopes.", vi: "Màu đỏ may mắn của bao lì xì." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "RICE", clue: "Sticky ___ is used to make Chung cake.", vi: "Gạo nếp gói bánh chưng." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "TEA", clue: "A traditional warm drink for guests.", vi: "Trà ấm mời khách ngày Tết." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "CAKE", clue: "Chung ___ is a square traditional dish.", vi: "Bánh chưng truyền thống." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "FRUIT", clue: "A tray of five kinds of ___ on the altar.", vi: "Mâm ngũ quả ngày Tết." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "FLOWER", clue: "Peach or apricot blossom is a Tet ___.", vi: "Hoa đào hoặc hoa mai ngày Tết." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "WISH", clue: "To express good hopes for health.", vi: "Lời chúc sức khỏe đầu năm." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "GIFT", clue: "Something given to family and friends.", vi: "Món quà trao tặng người thân." }
+]
+},
+{
+label: "Dễ - Đề 9: Màu sắc & Hình khối",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "GREEN", clue: "The color of fresh grass and leaves.", vi: "Màu xanh lá cây." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ROUND", clue: "Shaped like a circle or a ball.", vi: "Hình tròn như quả bóng." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "BOX", clue: "A square container made of cardboard.", vi: "Chiếc hộp hình vuông." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "NIGHT", clue: "The dark time when the sky is black.", vi: "Ban đêm tối trời." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "DOT", clue: "A very small round mark.", vi: "Một dấu chấm tròn nhỏ." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "BLUE", clue: "The color of a clear sky and sea.", vi: "Màu xanh dương." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "WHITE", clue: "The color of fresh snow and milk.", vi: "Màu trắng tinh khiết." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "WHEEL", clue: "A round object that turns on a car.", vi: "Bánh xe hình tròn." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "STAR", clue: "A shape with five points in the sky.", vi: "Hình ngôi sao năm cánh." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "PINK", clue: "A pale red color of cherry blossoms.", vi: "Màu hồng nhạt." }
+]
+},
+{
+label: "Dễ - Đề 10: Nhà cửa & Nội thất",
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CHAIR", clue: "Furniture with four legs to sit on.", vi: "Chiếc ghế bốn chân để ngồi." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "HOUSE", clue: "A building where people live.", vi: "Ngôi nhà nơi gia đình sinh sống." },
+{ num: 3, dir: "across", row: 3, col: 0, word: "KEY", clue: "A small metal object to unlock a door.", vi: "Chiếc chìa khóa mở cửa." },
+{ num: 4, dir: "down", row: 1, col: 5, word: "ROOM", clue: "A part inside a building with walls.", vi: "Căn phòng trong nhà." },
+{ num: 5, dir: "across", row: 5, col: 2, word: "BED", clue: "Furniture used for sleeping.", vi: "Chiếc giường để ngủ." },
+{ num: 6, dir: "across", row: 6, col: 1, word: "SOFA", clue: "A long comfortable seat in the living room.", vi: "Ghế sô-pha phòng khách." },
+{ num: 7, dir: "down", row: 3, col: 7, word: "TABLE", clue: "Furniture with a flat top for eating.", vi: "Chiếc bàn ăn cơm hoặc làm việc." },
+{ num: 8, dir: "across", row: 3, col: 7, word: "TOWEL", clue: "Soft cloth used for drying your hands.", vi: "Chiếc khăn lau tay." },
+{ num: 9, dir: "across", row: 7, col: 5, word: "LAMP", clue: "A device that produces light on a desk.", vi: "Chiếc đèn bàn học." },
+{ num: 10, dir: "down", row: 6, col: 9, word: "WALL", clue: "A vertical brick structure enclosing a room.", vi: "Bức tường bao quanh phòng." }
+]
+}
 ],
 medium: [
 {
 label: "Trung bình - Đề 1: Đời sống & Tự nhiên",
-rows: 11,
-cols: 12,
 words: [
-{ num: 1, dir: "across", row: 1, col: 1, word: "CLOCK", clue: "I have hands and a face, but no arms or legs. I tell the time.", vi: "Tôi có kim và có mặt nhưng không có tay chân, dùng để xem giờ." },
-{ num: 2, dir: "down", row: 1, col: 2, word: "LIBRARY", clue: "A quiet building full of books that you can borrow to read.", vi: "Tòa nhà yên tĩnh chứa đầy sách để bạn mượn đọc." },
-{ num: 3, dir: "across", row: 3, col: 2, word: "BRAIN", clue: "The organ inside your head that helps you think and remember.", vi: "Cơ quan nằm trong đầu giúp bạn suy nghĩ và ghi nhớ." },
-{ num: 4, dir: "down", row: 3, col: 6, word: "NIGHT", clue: "The dark time when the moon and stars appear in the sky.", vi: "Khoảng thời gian tối trời khi mặt trăng và các vì sao xuất hiện." },
-{ num: 5, dir: "across", row: 5, col: 0, word: "GUITAR", clue: "A musical instrument with six strings that you strum.", vi: "Một loại nhạc cụ có 6 dây dùng để gảy hoặc quạt chả." },
-{ num: 6, dir: "across", row: 7, col: 2, word: "YELLOW", clue: "The bright color of ripe bananas and sunflowers.", vi: "Màu sắc tươi sáng của quả chuối chín và hoa hướng dương." },
-{ num: 7, dir: "down", row: 1, col: 8, word: "OCEAN", clue: "A huge body of salt water covering most of the Earth.", vi: "Vùng nước mặn khổng lồ bao phủ phần lớn bề mặt Trái Đất." },
-{ num: 8, dir: "across", row: 5, col: 8, word: "NATURE", clue: "All the animals, plants, mountains, and rivers in the world.", vi: "Toàn bộ động vật, thực vật, núi non và sông ngòi trên thế giới." },
-{ num: 9, dir: "down", row: 5, col: 10, word: "RIVER", clue: "A large natural stream of fresh water flowing to the sea.", vi: "Dòng nước ngọt tự nhiên lớn chảy ra biển." },
-{ num: 10, dir: "across", row: 9, col: 7, word: "FOREST", clue: "A large area of land covered with many wild trees.", vi: "Khu vực đất rộng lớn được bao phủ bởi rất nhiều cây rừng." }
+{ num: 1, dir: "across", row: 1, col: 1, word: "CLOCK", clue: "I have hands and a face, and tell the time.", vi: "Chiếc đồng hồ dùng để xem giờ." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "LIBRARY", clue: "A quiet building full of books to borrow.", vi: "Thư viện chứa nhiều sách." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "BRAIN", clue: "The organ inside your head that thinks.", vi: "Bộ não giúp suy nghĩ và ghi nhớ." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "NIGHT", clue: "The dark time when stars appear.", vi: "Ban đêm khi các vì sao xuất hiện." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "GUITAR", clue: "A musical instrument with six strings.", vi: "Đàn ghi-ta sáu dây." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "YELLOW", clue: "The bright color of ripe bananas.", vi: "Màu vàng tươi của chuối chín." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "OCEAN", clue: "A huge body of salt water.", vi: "Đại dương mênh mông." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "NATURE", clue: "All the animals, plants, and mountains.", vi: "Thế giới tự nhiên." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "RIVER", clue: "A large natural stream of fresh water.", vi: "Dòng sông nước ngọt." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "FOREST", clue: "A large area covered with wild trees.", vi: "Khu rừng rậm nhiều cây cối." }
 ]
 },
 {
 label: "Trung bình - Đề 2: Bốn mùa & Khám phá",
-rows: 11,
-cols: 12,
 words: [
-{ num: 1, dir: "across", row: 1, col: 1, word: "TRAIN", clue: "A long vehicle with many carriages that runs on metal tracks.", vi: "Phương tiện dài gồm nhiều toa chạy trên đường ray sắt." },
-{ num: 2, dir: "down", row: 1, col: 2, word: "RAINBOW", clue: "A colorful arch in the sky after rain when the sun shines.", vi: "Vòng cung bảy sắc rực rỡ trên bầu trời sau cơn mưa." },
-{ num: 3, dir: "across", row: 3, col: 2, word: "ISLAND", clue: "Land surrounded by water on all sides.", vi: "Vùng đất có nước bao bọc ở tất cả các phía." },
-{ num: 4, dir: "down", row: 3, col: 6, word: "DOCTOR", clue: "A medical professional who treats sick or injured people.", vi: "Người làm nghề y chuyên khám và chữa bệnh cho mọi người." },
-{ num: 5, dir: "across", row: 5, col: 0, word: "CAMERA", clue: "A device used to take photographs or record videos.", vi: "Thiết bị dùng để chụp ảnh hoặc quay phim." },
-{ num: 6, dir: "across", row: 7, col: 2, word: "WINTER", clue: "The coldest season of the year when snow often falls.", vi: "Mùa lạnh nhất trong năm, thường có tuyết rơi ở xứ lạnh." },
-{ num: 7, dir: "down", row: 1, col: 8, word: "PLANET", clue: "A large celestial body like Earth or Mars orbiting the Sun.", vi: "Thiên thể lớn như Trái Đất hay Sao Hỏa quay quanh Mặt Trời." },
-{ num: 8, dir: "across", row: 5, col: 8, word: "BRIDGE", clue: "A structure built over a river or road so people can cross.", vi: "Công trình bắc qua sông hoặc đường để xe cộ và người qua lại." },
-{ num: 9, dir: "down", row: 5, col: 10, word: "GARDEN", clue: "An area next to a house where flowers and vegetables grow.", vi: "Khoảnh đất cạnh nhà dùng để trồng hoa và rau củ." },
-{ num: 10, dir: "across", row: 9, col: 7, word: "SUMMER", clue: "The warmest season of the year when students have a long holiday.", vi: "Mùa nóng nhất trong năm khi học sinh được nghỉ hè dài ngày." }
+{ num: 1, dir: "across", row: 1, col: 1, word: "TRAIN", clue: "A long vehicle running on metal tracks.", vi: "Đoàn tàu chạy trên đường ray." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "RAINBOW", clue: "A colorful arch in the sky after rain.", vi: "Cầu vồng bảy sắc sau mưa." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "ISLAND", clue: "Land surrounded by water on all sides.", vi: "Hòn đảo giữa biển." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "DOCTOR", clue: "A medical professional who treats sick people.", vi: "Bác sĩ khám chữa bệnh." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "CAMERA", clue: "A device used to take photographs.", vi: "Máy ảnh chụp hình." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "WINTER", clue: "The coldest season of the year.", vi: "Mùa đông lạnh giá." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "PLANET", clue: "A celestial body orbiting the Sun.", vi: "Hành tinh quay quanh Mặt Trời." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "BRIDGE", clue: "A structure built over a river.", vi: "Cây cầu bắc qua sông." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "GARDEN", clue: "An area where flowers and vegetables grow.", vi: "Khu vườn trồng hoa và rau." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "SUMMER", clue: "The warmest season of the year.", vi: "Mùa hè nắng ấm." }
 ]
 },
 {
@@ -975,101 +884,74 @@ words: [
 
 ]
 };
-      let selectedLevel = "easy";
-      let selectedMinutes = 0;
-      let selectedTopicIdx = -1; // -1 nghĩa là Ngẫu nhiên
-      let currentPuzzleIdx = { easy: 0, medium: 0, hard: 0 };
-      let timerInterval = null;
-      let remainingSeconds = 0;
-      let currentPuzzle = null;
-      let gridCells = [];
-      let activeWord = null;
-      let gameOver = false;
-      let completedWordsSet = new Set();
-
-      // Hàm tự động tạo danh sách nút Chủ đề dựa trên Cấp độ đang chọn
-      function renderTopicOptions() {
-        const container = document.getElementById("topic-options");
-        container.innerHTML = "";
-        selectedTopicIdx = -1; // Reset về Ngẫu nhiên mỗi khi đổi cấp độ
-
-        // Nút Ngẫu nhiên mặc định
-        const randomBtn = document.createElement("button");
-        randomBtn.type = "button";
-        randomBtn.className = "opt-btn selected";
-        randomBtn.setAttribute("data-idx", "-1");
-        randomBtn.textContent = "🎲 Ngẫu nhiên";
-        container.appendChild(randomBtn);
-
-        // Tạo nút cho từng đề trong cấp độ hiện tại
-        const pool = PUZZLES[selectedLevel] || [];
-        pool.forEach(function (puzzle, index) {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "opt-btn";
-          btn.setAttribute("data-idx", index);
-          // Rút gọn nhãn (ví dụ: lấy phần sau dấu hai chấm ":" như "Y tế & Sức khỏe")
-          const shortTitle = puzzle.label.includes(":") 
-            ? puzzle.label.split(":")[1].trim() 
-            : puzzle.label;
-          btn.textContent = shortTitle;
-          container.appendChild(btn);
-        });
-
-        // Gắn sự kiện click cho các nút chủ đề
-        container.querySelectorAll(".opt-btn").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            container.querySelectorAll(".opt-btn").forEach(function (b) {
-              b.classList.remove("selected");
-            });
-            btn.classList.add("selected");
-            selectedTopicIdx = parseInt(btn.getAttribute("data-idx"), 10);
-          });
-        });
-      }
-
-      // Khởi tạo danh sách chủ đề ngay khi tải trang
-      renderTopicOptions();
-
-      // Xử lý chọn Cấp độ
-      document.querySelectorAll("#level-options .opt-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          document.querySelectorAll("#level-options .opt-btn").forEach(function (b) { 
-            b.classList.remove("selected"); 
-          });
-          btn.classList.add("selected");
-          selectedLevel = btn.getAttribute("data-val");
-          renderTopicOptions(); // Cập nhật lại danh sách chủ đề theo cấp độ mới
-        });
-      });
-
-      // Xử lý chọn Thời gian
-      document.querySelectorAll("#time-options .opt-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          document.querySelectorAll("#time-options .opt-btn").forEach(function (b) { 
-            b.classList.remove("selected"); 
-          });
-          btn.classList.add("selected");
-          selectedMinutes = parseInt(btn.getAttribute("data-val"), 10);
-        });
-      });
-
-      // Xử lý nút Bắt đầu chơi
-      document.getElementById("start-btn").addEventListener("click", function () {
-        unlockAudio();
-        const pool = PUZZLES[selectedLevel];
-        if (selectedTopicIdx >= 0 && selectedTopicIdx < pool.length) {
-          currentPuzzleIdx[selectedLevel] = selectedTopicIdx;
-        } else {
-          currentPuzzleIdx[selectedLevel] = Math.floor(Math.random() * pool.length);
-        }
-        document.getElementById("welcome-screen").style.display = "none";
-        document.getElementById("game-screen").style.display = "block";
-        startGame();
-        speakVietnamese(VOICE_MESSAGES.welcome);
-      });
-
-
+let selectedLevel = "easy";
+let selectedMinutes = 0;
+let selectedTopicIdx = -1;
+let currentPuzzleIdx = { easy: 0, medium: 0, hard: 0 };
+let timerInterval = null;
+let remainingSeconds = 0;
+let currentPuzzle = null;
+let gridCells = [];
+let activeWord = null;
+let gameOver = false;
+let completedWordsSet = new Set();
+function renderTopicOptions() {
+const container = document.getElementById("topic-options");
+container.innerHTML = "";
+selectedTopicIdx = -1;
+const randomBtn = document.createElement("button");
+randomBtn.type = "button";
+randomBtn.className = "opt-btn selected";
+randomBtn.setAttribute("data-idx", "-1");
+randomBtn.textContent = "🎲 Ngẫu nhiên";
+container.appendChild(randomBtn);
+const pool = PUZZLES[selectedLevel] || [];
+pool.forEach(function (puzzle, index) {
+const btn = document.createElement("button");
+btn.type = "button";
+btn.className = "opt-btn";
+btn.setAttribute("data-idx", index);
+const shortTitle = puzzle.label.includes(":") ? puzzle.label.split(":")[1].trim() : puzzle.label;
+btn.textContent = shortTitle;
+container.appendChild(btn);
+});
+container.querySelectorAll(".opt-btn").forEach(function (btn) {
+btn.addEventListener("click", function () {
+container.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("selected"));
+btn.classList.add("selected");
+selectedTopicIdx = parseInt(btn.getAttribute("data-idx"), 10);
+});
+});
+}
+renderTopicOptions();
+document.querySelectorAll("#level-options .opt-btn").forEach(function (btn) {
+btn.addEventListener("click", function () {
+document.querySelectorAll("#level-options .opt-btn").forEach(b => b.classList.remove("selected"));
+btn.classList.add("selected");
+selectedLevel = btn.getAttribute("data-val");
+renderTopicOptions();
+});
+});
+document.querySelectorAll("#time-options .opt-btn").forEach(function (btn) {
+btn.addEventListener("click", function () {
+document.querySelectorAll("#time-options .opt-btn").forEach(b => b.classList.remove("selected"));
+btn.classList.add("selected");
+selectedMinutes = parseInt(btn.getAttribute("data-val"), 10);
+});
+});
+document.getElementById("start-btn").addEventListener("click", function () {
+unlockAudio();
+const pool = PUZZLES[selectedLevel];
+if (selectedTopicIdx >= 0 && selectedTopicIdx < pool.length) {
+currentPuzzleIdx[selectedLevel] = selectedTopicIdx;
+} else {
+currentPuzzleIdx[selectedLevel] = Math.floor(Math.random() * pool.length);
+}
+document.getElementById("welcome-screen").style.display = "none";
+document.getElementById("game-screen").style.display = "block";
+startGame();
+speakVietnamese(VOICE_MESSAGES.welcome);
+});
 document.getElementById("next-puzzle-btn").addEventListener("click", function () {
 stopSpeechSafe();
 switchToNextPuzzle();
@@ -1108,177 +990,160 @@ e.target.textContent = isMusicOn ? "🔊 Nhạc: BẬT" : "🔇 Nhạc: TẮT";
 if (isMusicOn && !gameOver) startBGM();
 else stopBGM();
 });
-// ==========================================
-// THUẬT TOÁN TỰ ĐỘNG XẾP LƯỚI Ô CHỮ CHUẨN XÁC
-// ==========================================
 function generateCrosswordLayout(rawPuzzle) {
-  const wordsCopy = rawPuzzle.words
-    .map(w => ({ ...w, word: w.word.toUpperCase().trim() }))
-    .sort((a, b) => b.word.length - a.word.length);
-
-  const SIZE = 45;
-  const board = Array.from({ length: SIZE }, () => Array(SIZE).fill(null));
-  const placed = [];
-
-  function canPlace(wordStr, row, col, dir) {
-    if (row < 1 || col < 1 || row >= SIZE - 1 || col >= SIZE - 1) return false;
-    if (dir === "across" && col + wordStr.length >= SIZE - 1) return false;
-    if (dir === "down" && row + wordStr.length >= SIZE - 1) return false;
-
-    const beforeR = dir === "across" ? row : row - 1;
-    const beforeC = dir === "across" ? col - 1 : col;
-    const afterR = dir === "across" ? row : row + wordStr.length;
-    const afterC = dir === "across" ? col + wordStr.length : col;
-    if (board[beforeR][beforeC] || board[afterR][afterC]) return false;
-
-    let intersections = 0;
-    for (let i = 0; i < wordStr.length; i++) {
-      const r = dir === "across" ? row : row + i;
-      const c = dir === "across" ? col + i : col;
-      const current = board[r][c];
-
-      if (current) {
-        if (current.letter !== wordStr[i] || current.dir === dir) return false;
-        intersections++;
-      } else {
-        if (dir === "across") {
-          if (board[r - 1][c] || board[r + 1][c]) return false;
-        } else {
-          if (board[r][c - 1] || board[r][c + 1]) return false;
-        }
-      }
-    }
-    return intersections > 0;
-  }
-
-  function placeWord(wObj, row, col, dir) {
-    for (let i = 0; i < wObj.word.length; i++) {
-      const r = dir === "across" ? row : row + i;
-      const c = dir === "across" ? col + i : col;
-      if (!board[r][c]) {
-        board[r][c] = { letter: wObj.word[i], dir: dir };
-      } else {
-        board[r][c].dir = "both";
-      }
-    }
-    placed.push({ ...wObj, row, col, dir });
-  }
-
-  // Đặt từ dài nhất làm trục gốc ở giữa
-  const first = wordsCopy.shift();
-  const startR = Math.floor(SIZE / 2);
-  const startC = Math.floor((SIZE - first.word.length) / 2);
-  placeWord(first, startR, startC, "across");
-
-  // Lần lượt ghép các từ còn lại vào điểm giao nhau hợp lệ
-  let unplaced = [...wordsCopy];
-  let progress = true;
-  while (unplaced.length > 0 && progress) {
-    progress = false;
-    const nextUnplaced = [];
-    for (const wObj of unplaced) {
-      let bestSpot = null;
-      for (const p of placed) {
-        const tryDir = p.dir === "across" ? "down" : "across";
-        for (let i = 0; i < wObj.word.length; i++) {
-          for (let j = 0; j < p.word.length; j++) {
-            if (wObj.word[i] === p.word[j]) {
-              const pR = p.dir === "across" ? p.row : p.row + j;
-              const pC = p.dir === "across" ? p.col + j : p.col;
-              const candR = tryDir === "across" ? pR : pR - i;
-              const candC = tryDir === "across" ? pC - i : pC;
-
-              if (canPlace(wObj.word, candR, candC, tryDir)) {
-                bestSpot = { row: candR, col: candC, dir: tryDir };
-                break;
-              }
-            }
-          }
-          if (bestSpot) break;
-        }
-        if (bestSpot) break;
-      }
-
-      if (bestSpot) {
-        placeWord(wObj, bestSpot.row, bestSpot.col, bestSpot.dir);
-        progress = true;
-      } else {
-        nextUnplaced.push(wObj);
-      }
-    }
-    unplaced = nextUnplaced;
-  }
-
-  // Nếu còn từ chưa tìm được giao điểm, xếp gọn vào vùng trống bên dưới
-  unplaced.forEach((wObj) => {
-    for (let r = 2; r < SIZE - 2; r += 2) {
-      for (let c = 2; c < SIZE - wObj.word.length - 2; c++) {
-        let clear = true;
-        for (let dr = -1; dr <= 1; dr++) {
-          for (let dc = -1; dc <= wObj.word.length; dc++) {
-            if (board[r + dr][c + dc]) clear = false;
-          }
-        }
-        if (clear) {
-          placeWord(wObj, r, c, "across");
-          return;
-        }
-      }
-    }
-  });
-
-  // Cắt gọn viền thừa và đánh số lại theo chuẩn ô chữ (từ trên xuống, trái sang phải)
-  let minR = SIZE, maxR = 0, minC = SIZE, maxC = 0;
-  placed.forEach((p) => {
-    const endR = p.dir === "across" ? p.row : p.row + p.word.length - 1;
-    const endC = p.dir === "across" ? p.col + p.word.length - 1 : p.col;
-    minR = Math.min(minR, p.row);
-    maxR = Math.max(maxR, endR);
-    minC = Math.min(minC, p.col);
-    maxC = Math.max(maxC, endC);
-  });
-
-  placed.forEach((p) => {
-    p.row = p.row - minR + 1;
-    p.col = p.col - minC + 1;
-  });
-
-  placed.sort((a, b) => (a.row !== b.row ? a.row - b.row : a.col - b.col));
-  let numCounter = 1;
-  const startCoordMap = {};
-  placed.forEach((p) => {
-    const key = `${p.row},${p.col}`;
-    if (!startCoordMap[key]) {
-      startCoordMap[key] = numCounter++;
-    }
-    p.num = startCoordMap[key];
-  });
-
-  return {
-    label: rawPuzzle.label,
-    rows: maxR - minR + 3,
-    cols: maxC - minC + 3,
-    words: placed
-  };
+const wordsCopy = rawPuzzle.words.map(w => ({
+...w,
+word: w.word.toUpperCase().trim()
+}));
+// Kiểm tra xem tọa độ gốc có bị xung đột chữ cái không
+const testMap = {};
+let hasConflict = false;
+wordsCopy.forEach(w => {
+for (let i = 0; i < w.word.length; i++) {
+const r = w.dir === "across" ? w.row : w.row + i;
+const c = w.dir === "across" ? w.col + i : w.col;
+const key = r + "," + c;
+if (testMap[key] && testMap[key] !== w.word[i]) {
+hasConflict = true;
 }
-
-// ==========================================
-// HÀM STARTGAME ĐÃ CẬP NHẬT
-// ==========================================
+testMap[key] = w.word[i];
+}
+});
+// Nếu không xung đột thì giữ nguyên bố cục đẹp bạn đã xếp
+if (!hasConflict) {
+let minR = Infinity, maxR = -Infinity, minC = Infinity, maxC = -Infinity;
+wordsCopy.forEach(p => {
+const endR = p.dir === "across" ? p.row : p.row + p.word.length - 1;
+const endC = p.dir === "across" ? p.col + p.word.length - 1 : p.col;
+minR = Math.min(minR, p.row); maxR = Math.max(maxR, endR);
+minC = Math.min(minC, p.col); maxC = Math.max(maxC, endC);
+});
+wordsCopy.forEach(p => {
+p.row = p.row - minR + 1;
+p.col = p.col - minC + 1;
+});
+return {
+label: rawPuzzle.label,
+rows: (maxR - minR + 1) + 2,
+cols: (maxC - minC + 1) + 2,
+words: wordsCopy
+};
+}
+// Nếu đề đó bị đè chữ sai ở tọa độ gốc -> tự động ghép lại chuẩn xác
+const sorted = [...wordsCopy].sort((a, b) => b.word.length - a.word.length);
+const SIZE = 45;
+const board = Array.from({ length: SIZE }, () => Array(SIZE).fill(null));
+const placed = [];
+function canPlace(wordStr, row, col, dir) {
+if (row < 1 || col < 1 || row >= SIZE - 1 || col >= SIZE - 1) return false;
+if (dir === "across" && col + wordStr.length >= SIZE - 1) return false;
+if (dir === "down" && row + wordStr.length >= SIZE - 1) return false;
+const bR = dir === "across" ? row : row - 1;
+const bC = dir === "across" ? col - 1 : col;
+const aR = dir === "across" ? row : row + wordStr.length;
+const aC = dir === "across" ? col + wordStr.length : col;
+if (board[bR][bC] || board[aR][aC]) return false;
+let intersections = 0;
+for (let i = 0; i < wordStr.length; i++) {
+const r = dir === "across" ? row : row + i;
+const c = dir === "across" ? col + i : col;
+const cur = board[r][c];
+if (cur) {
+if (cur.letter !== wordStr[i] || cur.dir === dir) return false;
+intersections++;
+} else {
+if (dir === "across" && (board[r - 1][c] || board[r + 1][c])) return false;
+if (dir === "down" && (board[r][c - 1] || board[r][c + 1])) return false;
+}
+}
+return intersections > 0;
+}
+function placeWord(wObj, row, col, dir) {
+for (let i = 0; i < wObj.word.length; i++) {
+const r = dir === "across" ? row : row + i;
+const c = dir === "across" ? col + i : col;
+if (!board[r][c]) board[r][c] = { letter: wObj.word[i], dir };
+else board[r][c].dir = "both";
+}
+placed.push({ ...wObj, row, col, dir });
+}
+const first = sorted.shift();
+placeWord(first, 20, 15, "across");
+let unplaced = [...sorted];
+let progress = true;
+while (unplaced.length > 0 && progress) {
+progress = false;
+const next = [];
+for (const wObj of unplaced) {
+let spot = null;
+for (const p of placed) {
+const tryDir = p.dir === "across" ? "down" : "across";
+for (let i = 0; i < wObj.word.length; i++) {
+for (let j = 0; j < p.word.length; j++) {
+if (wObj.word[i] === p.word[j]) {
+const pR = p.dir === "across" ? p.row : p.row + j;
+const pC = p.dir === "across" ? p.col + j : p.col;
+const cR = tryDir === "across" ? pR : pR - i;
+const cC = tryDir === "across" ? pC - i : pC;
+if (canPlace(wObj.word, cR, cC, tryDir)) {
+spot = { row: cR, col: cC, dir: tryDir };
+break;
+}
+}
+}
+if (spot) break;
+}
+if (spot) break;
+}
+if (spot) { placeWord(wObj, spot.row, spot.col, spot.dir); progress = true; }
+else next.push(wObj);
+}
+unplaced = next;
+}
+let minR = SIZE, maxR = 0, minC = SIZE, maxC = 0;
+placed.forEach(p => {
+const endR = p.dir === "across" ? p.row : p.row + p.word.length - 1;
+const endC = p.dir === "across" ? p.col + p.word.length - 1 : p.col;
+minR = Math.min(minR, p.row); maxR = Math.max(maxR, endR);
+minC = Math.min(minC, p.col); maxC = Math.max(maxC, endC);
+});
+unplaced.forEach((wObj, idx) => {
+const r = maxR + 2 + idx * 2;
+const c = minC;
+placeWord(wObj, r, c, "across");
+maxR = Math.max(maxR, r);
+maxC = Math.max(maxC, c + wObj.word.length - 1);
+});
+placed.forEach(p => { p.row = p.row - minR + 1; p.col = p.col - minC + 1; });
+placed.sort((a, b) => (a.row !== b.row ? a.row - b.row : a.col - b.col));
+let numCounter = 1;
+const coordMap = {};
+placed.forEach(p => {
+const key = p.row + "," + p.col;
+if (!coordMap[key]) coordMap[key] = numCounter++;
+p.num = coordMap[key];
+});
+return {
+label: rawPuzzle.label,
+rows: maxR - minR + 3,
+cols: maxC - minC + 3,
+words: placed
+};
+}
 function startGame() {
-  gameOver = false;
-  isPaused = false;
-  completedWordsSet.clear();
-  const pool = PUZZLES[selectedLevel];
-  currentPuzzle = generateCrosswordLayout(pool[currentPuzzleIdx[selectedLevel]]);
-  document.getElementById("display-level").textContent = currentPuzzle.label;
-  buildGrid(currentPuzzle);
-  renderClues(currentPuzzle);
-  startTimer(selectedMinutes);
-  startBGM();
-  if (currentPuzzle.words.length > 0) {
-    selectWord(currentPuzzle.words[0], true, false);
-  }
+gameOver = false;
+isPaused = false;
+completedWordsSet.clear();
+const pool = PUZZLES[selectedLevel];
+currentPuzzle = generateCrosswordLayout(pool[currentPuzzleIdx[selectedLevel]]);
+document.getElementById("display-level").textContent = currentPuzzle.label;
+buildGrid(currentPuzzle);
+renderClues(currentPuzzle);
+startTimer(selectedMinutes);
+startBGM();
+if (currentPuzzle.words.length > 0) {
+selectWord(currentPuzzle.words[0], true, false);
+}
 }
 function buildGrid(puzzle) {
 const gridEl = document.getElementById("crossword-grid");
@@ -1287,27 +1152,17 @@ gridEl.style.gridTemplateColumns = "repeat(" + puzzle.cols + ", 44px)";
 gridCells = [];
 for (let r = 0; r < puzzle.rows; r++) {
 gridCells[r] = [];
-for (let c = 0; c < puzzle.cols; c++) {
-gridCells[r][c] = null;
-}
+for (let c = 0; c < puzzle.cols; c++) gridCells[r][c] = null;
 }
 puzzle.words.forEach(function (w) {
 for (let i = 0; i < w.word.length; i++) {
 const r = w.dir === "across" ? w.row : w.row + i;
 const c = w.dir === "across" ? w.col + i : w.col;
 if (!gridCells[r][c]) {
-gridCells[r][c] = {
-answer: w.word[i],
-num: i === 0 ? w.num : null,
-words: [w],
-el: null,
-input: null
-};
+gridCells[r][c] = { answer: w.word[i], num: i === 0 ? w.num : null, words: [w], el: null, input: null };
 } else {
 gridCells[r][c].words.push(w);
-if (i === 0 && !gridCells[r][c].num) {
-gridCells[r][c].num = w.num;
-}
+if (i === 0 && !gridCells[r][c].num) gridCells[r][c].num = w.num;
 }
 }
 });
@@ -1334,11 +1189,8 @@ highlightCells(r, c);
 });
 input.addEventListener("click", function () {
 if (cellData.words.length > 1 && activeWord && cellData.words.indexOf(activeWord) !== -1) {
-const nextWord = cellData.words.find(function (w) { return w !== activeWord; });
-if (nextWord) {
-selectWord(nextWord, false, false);
-highlightCells(r, c);
-}
+const nextWord = cellData.words.find(w => w !== activeWord);
+if (nextWord) { selectWord(nextWord, false, false); highlightCells(r, c); }
 }
 });
 input.addEventListener("input", function (e) {
@@ -1347,17 +1199,21 @@ const val = e.target.value.replace(/[^a-zA-Z]/g, "").toUpperCase();
 e.target.value = val;
 if (val) {
 moveFocus(r, c, 1);
-const allWon = checkAutoWin();
-if (!allWon) {
-checkCompletedWords();
-}
+if (!checkAutoWin()) checkCompletedWords();
 } else {
 checkCompletedWords();
 }
 });
 input.addEventListener("keydown", function (e) {
-if (e.key === "Backspace" && !e.target.value) moveFocus(r, c, -1);
-else if (e.key === "ArrowRight") focusAdjacent(r, c, 0, 1);
+if (e.key === "Backspace") {
+if (e.target.value) {
+e.target.value = "";
+cellDiv.classList.remove("correct", "wrong", "solved");
+checkCompletedWords();
+} else {
+moveFocus(r, c, -1);
+}
+} else if (e.key === "ArrowRight") focusAdjacent(r, c, 0, 1);
 else if (e.key === "ArrowLeft") focusAdjacent(r, c, 0, -1);
 else if (e.key === "ArrowDown") focusAdjacent(r, c, 1, 0);
 else if (e.key === "ArrowUp") focusAdjacent(r, c, -1, 0);
@@ -1379,10 +1235,7 @@ for (let i = 0; i < w.word.length; i++) {
 const r = w.dir === "across" ? w.row : w.row + i;
 const c = w.dir === "across" ? w.col + i : w.col;
 const cell = gridCells[r][c];
-if (!cell || cell.input.value.toUpperCase() !== w.word[i]) {
-isWordCorrect = false;
-break;
-}
+if (!cell || cell.input.value.toUpperCase() !== w.word[i]) { isWordCorrect = false; break; }
 }
 const clueEl = document.getElementById("clue-" + wordKey);
 if (isWordCorrect) {
@@ -1409,18 +1262,16 @@ const div = document.createElement("div");
 div.className = "clue-item";
 div.id = "clue-" + w.dir + "-" + w.num;
 div.innerHTML =
-  '<span class="clue-en">🔊 ' + w.num + '. ' + w.clue + ' (' + w.word.length + ' chữ cái)</span>' +
+  '<div class="clue-en">🔊 ' + w.num + '. ' + w.clue + ' (' + w.word.length + ' chữ cái)</div>' +
   '<span class="clue-vi">🇻🇳 ' + w.vi + '</span>';
-div.addEventListener("click", function () {
-selectWord(w, true, true);
-});
+div.addEventListener("click", function () { selectWord(w, true, true); });
 if (w.dir === "across") acrossEl.appendChild(div);
 else downEl.appendChild(div);
 });
 }
 function selectWord(wordObj, shouldFocusInput, shouldSpeakClue) {
 activeWord = wordObj;
-document.querySelectorAll(".clue-item").forEach(function (el) { el.classList.remove("active-clue"); });
+document.querySelectorAll(".clue-item").forEach(el => el.classList.remove("active-clue"));
 const clueEl = document.getElementById("clue-" + wordObj.dir + "-" + wordObj.num);
 if (clueEl) {
 clueEl.classList.add("active-clue");
@@ -1433,9 +1284,7 @@ firstCell.input.focus();
 highlightCells(wordObj.row, wordObj.col);
 }
 }
-if (shouldSpeakClue) {
-speakEnglish(wordObj.clue, 0.95);
-}
+if (shouldSpeakClue) speakEnglish(wordObj.clue, 0.95);
 }
 function highlightCells(focusedR, focusedC) {
 for (let r = 0; r < currentPuzzle.rows; r++) {
@@ -1475,28 +1324,19 @@ clearInterval(timerInterval);
 isPaused = false;
 const timerDisplay = document.getElementById("timer-display");
 timerDisplay.classList.remove("paused");
-if (minutes === 0) {
-timerDisplay.textContent = "∞ Vô hạn";
-return;
-}
+if (minutes === 0) { timerDisplay.textContent = "∞ Vô hạn"; return; }
 remainingSeconds = minutes * 60;
 updateTimerText();
 timerInterval = setInterval(function () {
 if (gameOver || isPaused) return;
 remainingSeconds--;
 updateTimerText();
-if (remainingSeconds <= 0) {
-clearInterval(timerInterval);
-triggerLose();
-}
+if (remainingSeconds <= 0) { clearInterval(timerInterval); triggerLose(); }
 }, 1000);
 }
 function updateTimerText() {
 const timerDisplay = document.getElementById("timer-display");
-if (selectedMinutes === 0) {
-timerDisplay.textContent = "∞ Vô hạn";
-return;
-}
+if (selectedMinutes === 0) { timerDisplay.textContent = "∞ Vô hạn"; return; }
 const m = String(Math.floor(remainingSeconds / 60)).padStart(2, "0");
 const s = String(remainingSeconds % 60).padStart(2, "0");
 if (isPaused) {
@@ -1521,10 +1361,7 @@ const chosen = emptyOrWrong[Math.floor(Math.random() * emptyOrWrong.length)];
 chosen.input.value = chosen.answer;
 chosen.el.classList.remove("wrong");
 chosen.el.classList.add("correct");
-const allWon = checkAutoWin();
-if (!allWon) {
-checkCompletedWords();
-}
+if (!checkAutoWin()) checkCompletedWords();
 }
 });
 document.getElementById("check-btn").addEventListener("click", function () {
@@ -1546,8 +1383,7 @@ if (allCorrect) triggerWin();
 });
 document.getElementById("solve-btn").addEventListener("click", function () {
 if (gameOver) return;
-const ok = confirm("Bạn có chắc muốn hiện toàn bộ đáp án của màn chơi này không?");
-if (!ok) return;
+if (!confirm("Bạn có chắc muốn hiện toàn bộ đáp án của màn chơi này không?")) return;
 gameOver = true;
 isPaused = false;
 clearInterval(timerInterval);
@@ -1558,11 +1394,8 @@ const cell = gridCells[r][c];
 if (cell) {
 const userVal = cell.input.value.toUpperCase();
 cell.el.classList.remove("correct", "wrong", "word-highlight", "focused");
-if (userVal === cell.answer) {
-cell.el.classList.add("correct");
-} else {
-cell.el.classList.add("solved");
-}
+if (userVal === cell.answer) cell.el.classList.add("correct");
+else cell.el.classList.add("solved");
 cell.input.value = cell.answer;
 cell.input.disabled = true;
 }
@@ -1597,9 +1430,7 @@ gridCells[r][c].input.disabled = true;
 playSequence(winNotes, 140, 0.25, 0.08, "triangle");
 launchFireworks(5000);
 const winSpeech = VOICE_MESSAGES.win[Math.floor(Math.random() * VOICE_MESSAGES.win.length)];
-setTimeout(function () {
-speakVietnamese(winSpeech);
-}, 700);
+setTimeout(() => speakVietnamese(winSpeech), 700);
 setTimeout(function () {
 document.getElementById("modal-title").textContent = "🏆 CHIẾN THẮNG!";
 document.getElementById("modal-title").style.color = "#16a34a";
@@ -1614,9 +1445,7 @@ isPaused = false;
 closeGuideModal();
 playSequence(loseNotes, 220, 0.35, 0.07, "sawtooth");
 const loseSpeech = VOICE_MESSAGES.lose[Math.floor(Math.random() * VOICE_MESSAGES.lose.length)];
-setTimeout(function () {
-speakVietnamese(loseSpeech);
-}, 500);
+setTimeout(() => speakVietnamese(loseSpeech), 500);
 document.getElementById("modal-title").textContent = "⏰ HẾT GIỜ RỒI!";
 document.getElementById("modal-title").style.color = "#dc2626";
 document.getElementById("modal-desc").textContent = loseSpeech;
@@ -1633,12 +1462,7 @@ const color = colors[Math.floor(Math.random() * colors.length)];
 for (let i = 0; i < 65; i++) {
 const angle = (Math.PI * 2 * i) / 65;
 const speed = Math.random() * 6 + 2;
-particles.push({
-x: x, y: y,
-vx: Math.cos(angle) * speed,
-vy: Math.sin(angle) * speed,
-alpha: 1, color: color, size: Math.random() * 3.5 + 2
-});
+particles.push({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, alpha: 1, color, size: Math.random() * 3.5 + 2 });
 }
 }
 function updateFireworks() {
@@ -1647,16 +1471,10 @@ for (let i = particles.length - 1; i >= 0; i--) {
 const p = particles[i];
 p.x += p.vx; p.y += p.vy; p.vy += 0.08;
 p.vx *= 0.98; p.vy *= 0.98; p.alpha -= 0.016;
-if (p.alpha <= 0) {
-particles.splice(i, 1);
-} else {
-fwCtx.save();
-fwCtx.globalAlpha = p.alpha;
-fwCtx.fillStyle = p.color;
-fwCtx.beginPath();
-fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-fwCtx.fill();
-fwCtx.restore();
+if (p.alpha <= 0) particles.splice(i, 1);
+else {
+fwCtx.save(); fwCtx.globalAlpha = p.alpha; fwCtx.fillStyle = p.color;
+fwCtx.beginPath(); fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2); fwCtx.fill(); fwCtx.restore();
 }
 }
 fwAnimId = requestAnimationFrame(updateFireworks);
@@ -1669,10 +1487,7 @@ particles = [];
 createExplosion(fwCanvas.width * 0.3, fwCanvas.height * 0.35);
 createExplosion(fwCanvas.width * 0.7, fwCanvas.height * 0.35);
 fwSpawnInterval = setInterval(function () {
-createExplosion(
-Math.random() * fwCanvas.width * 0.8 + fwCanvas.width * 0.1,
-Math.random() * fwCanvas.height * 0.5 + fwCanvas.height * 0.1
-);
+createExplosion(Math.random() * fwCanvas.width * 0.8 + fwCanvas.width * 0.1, Math.random() * fwCanvas.height * 0.5 + fwCanvas.height * 0.1);
 }, 450);
 updateFireworks();
 setTimeout(stopFireworks, durationMs);
