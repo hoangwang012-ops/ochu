@@ -976,7 +976,7 @@ words: [
 ]
 };
       let selectedLevel = "easy";
-      let selectedMinutes = 5;
+      let selectedMinutes = 0;
       let selectedTopicIdx = -1; // -1 nghĩa là Ngẫu nhiên
       let currentPuzzleIdx = { easy: 0, medium: 0, hard: 0 };
       let timerInterval = null;
@@ -1108,20 +1108,177 @@ e.target.textContent = isMusicOn ? "🔊 Nhạc: BẬT" : "🔇 Nhạc: TẮT";
 if (isMusicOn && !gameOver) startBGM();
 else stopBGM();
 });
-function startGame() {
-gameOver = false;
-isPaused = false;
-completedWordsSet.clear();
-const pool = PUZZLES[selectedLevel];
-currentPuzzle = pool[currentPuzzleIdx[selectedLevel]];
-document.getElementById("display-level").textContent = currentPuzzle.label;
-buildGrid(currentPuzzle);
-renderClues(currentPuzzle);
-startTimer(selectedMinutes);
-startBGM();
-if (currentPuzzle.words.length > 0) {
-selectWord(currentPuzzle.words[0], true, false);
+// ==========================================
+// THUẬT TOÁN TỰ ĐỘNG XẾP LƯỚI Ô CHỮ CHUẨN XÁC
+// ==========================================
+function generateCrosswordLayout(rawPuzzle) {
+  const wordsCopy = rawPuzzle.words
+    .map(w => ({ ...w, word: w.word.toUpperCase().trim() }))
+    .sort((a, b) => b.word.length - a.word.length);
+
+  const SIZE = 45;
+  const board = Array.from({ length: SIZE }, () => Array(SIZE).fill(null));
+  const placed = [];
+
+  function canPlace(wordStr, row, col, dir) {
+    if (row < 1 || col < 1 || row >= SIZE - 1 || col >= SIZE - 1) return false;
+    if (dir === "across" && col + wordStr.length >= SIZE - 1) return false;
+    if (dir === "down" && row + wordStr.length >= SIZE - 1) return false;
+
+    const beforeR = dir === "across" ? row : row - 1;
+    const beforeC = dir === "across" ? col - 1 : col;
+    const afterR = dir === "across" ? row : row + wordStr.length;
+    const afterC = dir === "across" ? col + wordStr.length : col;
+    if (board[beforeR][beforeC] || board[afterR][afterC]) return false;
+
+    let intersections = 0;
+    for (let i = 0; i < wordStr.length; i++) {
+      const r = dir === "across" ? row : row + i;
+      const c = dir === "across" ? col + i : col;
+      const current = board[r][c];
+
+      if (current) {
+        if (current.letter !== wordStr[i] || current.dir === dir) return false;
+        intersections++;
+      } else {
+        if (dir === "across") {
+          if (board[r - 1][c] || board[r + 1][c]) return false;
+        } else {
+          if (board[r][c - 1] || board[r][c + 1]) return false;
+        }
+      }
+    }
+    return intersections > 0;
+  }
+
+  function placeWord(wObj, row, col, dir) {
+    for (let i = 0; i < wObj.word.length; i++) {
+      const r = dir === "across" ? row : row + i;
+      const c = dir === "across" ? col + i : col;
+      if (!board[r][c]) {
+        board[r][c] = { letter: wObj.word[i], dir: dir };
+      } else {
+        board[r][c].dir = "both";
+      }
+    }
+    placed.push({ ...wObj, row, col, dir });
+  }
+
+  // Đặt từ dài nhất làm trục gốc ở giữa
+  const first = wordsCopy.shift();
+  const startR = Math.floor(SIZE / 2);
+  const startC = Math.floor((SIZE - first.word.length) / 2);
+  placeWord(first, startR, startC, "across");
+
+  // Lần lượt ghép các từ còn lại vào điểm giao nhau hợp lệ
+  let unplaced = [...wordsCopy];
+  let progress = true;
+  while (unplaced.length > 0 && progress) {
+    progress = false;
+    const nextUnplaced = [];
+    for (const wObj of unplaced) {
+      let bestSpot = null;
+      for (const p of placed) {
+        const tryDir = p.dir === "across" ? "down" : "across";
+        for (let i = 0; i < wObj.word.length; i++) {
+          for (let j = 0; j < p.word.length; j++) {
+            if (wObj.word[i] === p.word[j]) {
+              const pR = p.dir === "across" ? p.row : p.row + j;
+              const pC = p.dir === "across" ? p.col + j : p.col;
+              const candR = tryDir === "across" ? pR : pR - i;
+              const candC = tryDir === "across" ? pC - i : pC;
+
+              if (canPlace(wObj.word, candR, candC, tryDir)) {
+                bestSpot = { row: candR, col: candC, dir: tryDir };
+                break;
+              }
+            }
+          }
+          if (bestSpot) break;
+        }
+        if (bestSpot) break;
+      }
+
+      if (bestSpot) {
+        placeWord(wObj, bestSpot.row, bestSpot.col, bestSpot.dir);
+        progress = true;
+      } else {
+        nextUnplaced.push(wObj);
+      }
+    }
+    unplaced = nextUnplaced;
+  }
+
+  // Nếu còn từ chưa tìm được giao điểm, xếp gọn vào vùng trống bên dưới
+  unplaced.forEach((wObj) => {
+    for (let r = 2; r < SIZE - 2; r += 2) {
+      for (let c = 2; c < SIZE - wObj.word.length - 2; c++) {
+        let clear = true;
+        for (let dr = -1; dr <= 1; dr++) {
+          for (let dc = -1; dc <= wObj.word.length; dc++) {
+            if (board[r + dr][c + dc]) clear = false;
+          }
+        }
+        if (clear) {
+          placeWord(wObj, r, c, "across");
+          return;
+        }
+      }
+    }
+  });
+
+  // Cắt gọn viền thừa và đánh số lại theo chuẩn ô chữ (từ trên xuống, trái sang phải)
+  let minR = SIZE, maxR = 0, minC = SIZE, maxC = 0;
+  placed.forEach((p) => {
+    const endR = p.dir === "across" ? p.row : p.row + p.word.length - 1;
+    const endC = p.dir === "across" ? p.col + p.word.length - 1 : p.col;
+    minR = Math.min(minR, p.row);
+    maxR = Math.max(maxR, endR);
+    minC = Math.min(minC, p.col);
+    maxC = Math.max(maxC, endC);
+  });
+
+  placed.forEach((p) => {
+    p.row = p.row - minR + 1;
+    p.col = p.col - minC + 1;
+  });
+
+  placed.sort((a, b) => (a.row !== b.row ? a.row - b.row : a.col - b.col));
+  let numCounter = 1;
+  const startCoordMap = {};
+  placed.forEach((p) => {
+    const key = `${p.row},${p.col}`;
+    if (!startCoordMap[key]) {
+      startCoordMap[key] = numCounter++;
+    }
+    p.num = startCoordMap[key];
+  });
+
+  return {
+    label: rawPuzzle.label,
+    rows: maxR - minR + 3,
+    cols: maxC - minC + 3,
+    words: placed
+  };
 }
+
+// ==========================================
+// HÀM STARTGAME ĐÃ CẬP NHẬT
+// ==========================================
+function startGame() {
+  gameOver = false;
+  isPaused = false;
+  completedWordsSet.clear();
+  const pool = PUZZLES[selectedLevel];
+  currentPuzzle = generateCrosswordLayout(pool[currentPuzzleIdx[selectedLevel]]);
+  document.getElementById("display-level").textContent = currentPuzzle.label;
+  buildGrid(currentPuzzle);
+  renderClues(currentPuzzle);
+  startTimer(selectedMinutes);
+  startBGM();
+  if (currentPuzzle.words.length > 0) {
+    selectWord(currentPuzzle.words[0], true, false);
+  }
 }
 function buildGrid(puzzle) {
 const gridEl = document.getElementById("crossword-grid");
