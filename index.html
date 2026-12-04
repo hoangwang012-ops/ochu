@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="vi" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIẾNG ANH LUYỆN NÓI VÀ GIAO TIẾP</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #e2e8f0);
+    color: #1e293b;
+    margin: 0;
+    padding: 12px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+  }
+  .header h1 { margin: 0; font-size: 25px; letter-spacing: 0.5px; }
+  .header p { margin: 6px 0 0; font-size: 16px; color: #dbeafe; }
+
+  .control-panel {
+    background-color: #ffffff;
+    border: 2px solid #3b82f6;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  .menu-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .select-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .select-group label {
+    font-weight: bold;
+    font-size: 13px;
+    color: #1e3a8a;
+  }
+  .select-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #94a3b8;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0f172a;
+    background-color: #f8fafc;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .select-group select:focus {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+  }
+  .voice-box {
+    background-color: #ecfdf5;
+    border: 1.5px solid #10b981;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .voice-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .voice-box label {
+    font-weight: bold;
+    color: #065f46;
+    font-size: 14px;
+  }
+  .voice-box select {
+    flex: 1;
+    min-width: 220px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #10b981;
+    font-size: 14px;
+    font-weight: bold;
+    color: #064e3b;
+    background-color: #ffffff;
+  }
+  .speed-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 220px;
+    background-color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #10b981;
+  }
+  .speed-control input[type="range"] {
+    flex: 1;
+    accent-color: #10b981;
+    cursor: pointer;
+  }
+  .speed-badge {
+    background-color: #059669;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    min-width: 48px;
+    text-align: center;
+  }
+
+  .topic-title {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0 0 12px;
+    border-left: 5px solid #2563eb;
+  }
+
+  details {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 12px 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  summary {
+    font-weight: bold;
+    font-size: 15px;
+    color: #0f172a;
+    cursor: pointer;
+    outline: none;
+  }
+  details[open] summary {
+    color: #2563eb;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed #cbd5e1;
+    padding-bottom: 6px;
+  }
+  .en {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0369a1;
+    margin: 6px 0;
+    line-height: 1.5;
+  }
+  .vi-trans {
+    font-size: 14px;
+    color: #334155;
+    background-color: #f1f5f9;
+    border-left: 3px solid #3b82f6;
+    padding: 8px 10px;
+    border-radius: 4px;
+    margin: 8px 0;
+    line-height: 1.5;
+  }
+  .ph {
+    font-size: 14px;
+    color: #b45309;
+    background-color: #fef3c7;
+    padding: 7px 10px;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+  .btn-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .btn-speak {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-speak:active { background-color: #059669; }
+  
+  .btn-mic {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-mic:active { background-color: #1d4ed8; }
+  .btn-mic.listening {
+    background-color: #f59e0b;
+    animation: pulse 1s infinite;
+  }
+
+  .btn-stop {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-stop:active { background-color: #dc2626; }
+
+  .result-box {
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-size: 14px;
+    display: none;
+  }
+  .status-correct { color: #16a34a; font-weight: bold; font-size: 16px; }
+  .status-incorrect { color: #dc2626; font-weight: bold; font-size: 16px; }
+  .heard-text { color: #475569; font-size: 13px; margin-top: 4px; }
+
+  .qa-container {
+    background-color: #ffffff;
+    border: 2px solid #3b82f6;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 20px;
+  }
+  .mode-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .mode-btn {
+    flex: 1;
+    min-width: 140px;
+    padding: 10px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+    cursor: pointer;
+    text-align: center;
+  }
+  .mode-btn.active {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+    color: #1d4ed8;
+  }
+  .dialogue-step {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: #fafafa;
+  }
+  .role-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+  .role-user { background-color: #dbeafe; color: #1e40af; }
+  .role-bot { background-color: #dcfce7; color: #166534; }
+
+  @keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>📘 TIẾNG ANH LUYỆN NÓI VÀ GIAO TIẾP</h1>
+    <p>HƯỚNG DẪN: • Chọn A → B → C • Bấm Loa để nghe • Bấm Micro để luyện đọc . (ThayQuang)</p>  
+  </div>
+
+  <div class="control-panel">
+    <div class="voice-box">
+      <!-- Hàng 1: Chọn giọng đọc tiếng Anh các nước & sắc thái -->
+      <div class="voice-row">
+        <label for="voice-type">🌍 Chọn giọng đọc tiếng Anh (Các nước & Sắc thái):</label>
+        <select id="voice-type">
+          <option value="preset_male">👨 Giọng Nam trầm (Mặc định)</option>
+          <option value="preset_female">👩 Giọng Nữ chuẩn (Mặc định)</option>       
+          <option value="preset_child">🧒 Giọng Trẻ em (Cao, nhanh nhẹn)</option>
+          <option value="preset_old_man">👴 Giọng Ông già (Trầm thấp)</option>
+          <option value="preset_old_woman">👵 Giọng Bà già (Ấm áp)</option>
+        </select>
+      </div>
+
+      <!-- Hàng 2: Thanh trượt điều chỉnh tốc độ của Máy nói -->
+      <div class="voice-row">
+        <label for="speech-rate">⚡ Tốc độ Máy nói:</label>
+        <div class="speed-control">
+          <span style="font-size:12px; color:#64748b; font-weight:bold;">Chậm</span>
+          <input type="range" id="speech-rate" min="0.2" max="1.5" step="0.05" value="0.90" oninput="capNhatTocDo(this.value)">
+          <span style="font-size:12px; color:#64748b; font-weight:bold;">Nhanh</span>
+          <span class="speed-badge" id="rate-display">0.90x</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-row">
+      <div class="select-group">
+        <label for="main-menu">📂 A. CÁC CHUYÊN MỤC CHÍNH:</label>
+        <select id="main-menu" onchange="onMainMenuChange()">
+          <option value="cat1">1. NGHE VÀ ĐỌC (10 Chủ đề giao tiếp cốt lõi)</option>
+          <option value="cat2">2. LUYỆN ĐỌC ĐOẠN VĂN (5 Đoạn văn mẫu chủ đề du lịch & cuộc sống)</option>
+          <option value="cat3">3. BẢN TIN VOA & TIN TỨC (3 Bản tin luyện nghe nâng cao)</option>
+          <option value="cat5">4. THỰC HÀNH HỎI VÀ ĐÁP GIAO TIẾP (28 Chủ đề - hơn 100 Tình huống thực tế)</option>
+        </select>
+      </div>
+
+      <div class="select-group">
+        <label for="sub-menu">📑 B. CHỦ ĐỀ / BÀI HỌC CON:</label>
+        <select id="sub-menu" onchange="onSubMenuChange()"></select>
+      </div>
+
+      <div class="select-group" id="situation-group" style="display: none;">
+        <label for="situation-menu">🎯 C. TÌNH HUỐNG CỤ THỂ:</label>
+        <select id="situation-menu" onchange="onSituationMenuChange()"></select>
+      </div>
+    </div>
+  </div>
+
+  <div id="lesson-display-area"></div>
+
+</div>
+
+<script>
+  function phatTiengChuong() {
+    try {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      var ctx = new AudioCtx();
+      var now = ctx.currentTime;
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(880, now);
+      osc.frequency.exponentialRampToValueAtTime(1318.5, now + 0.12);
+      gain.gain.setValueAtTime(0.4, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.7);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.7);
+      setTimeout(function() { ctx.close(); }, 800);
+    } catch (e) {}
+  }
+
+  function phatTiengE() {
+    try {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      var ctx = new AudioCtx();
+      var now = ctx.currentTime;
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(140, now);
+      osc.frequency.linearRampToValueAtTime(110, now + 0.4);
+      gain.gain.setValueAtTime(0.3, now);
+      gain.gain.exponentialRampToValueAtTime(0.01, now + 0.45);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.45);
+      setTimeout(function() { ctx.close(); }, 500);
+    } catch (e) {}
+  }
+
+  function capNhatTocDo(val) {
+    var display = document.getElementById('rate-display');
+    if (display) {
+      display.textContent = parseFloat(val).toFixed(2) + 'x';
+    }
+  }
+
+  var danhSachGiong = [];
+  var danhSachGiongAnh = [];
+
+  function layNhanQuocGia(langCode) {
+    var code = langCode.toLowerCase();
+    if (code.includes('en-us') || code === 'en_us') return '🇺🇸 Mỹ (US)';
+    if (code.includes('en-gb') || code.includes('en-uk') || code === 'en_gb') return '🇬🇧 Anh (UK)';
+    if (code.includes('en-au') || code === 'en_au') return '🇦🇺 Úc (AU)';
+    if (code.includes('en-ca') || code === 'en_ca') return '🇨🇦 Canada (CA)';
+    if (code.includes('en-in') || code === 'en_in') return '🇮🇳 Ấn Độ (IN)';
+    if (code.includes('en-ie') || code === 'en_ie') return '🇮🇪 Ireland (IE)';
+    if (code.includes('en-nz') || code === 'en_nz') return '🇳🇿 New Zealand (NZ)';
+    if (code.includes('en-za') || code === 'en_za') return '🇿🇦 Nam Phi (ZA)';
+    if (code.includes('en-sg') || code === 'en_sg') return '🇸🇬 Singapore (SG)';
+    return '🌐 Quốc tế (' + langCode + ')';
+  }
+
+  function taiDanhSachGiong() {
+    if (!('speechSynthesis' in window)) return;
+    danhSachGiong = window.speechSynthesis.getVoices();
+    danhSachGiongAnh = danhSachGiong.filter(function(v) {
+      return v.lang.toLowerCase().startsWith('en');
+    });
+
+    var selectBox = document.getElementById('voice-type');
+    if (!selectBox) return;
+
+    var currentVal = selectBox.value;
+    var html = '';
+
+    if (danhSachGiongAnh.length > 0) {
+      html += '<optgroup label="🌍 GIỌNG ĐỌC TIẾNG ANH CÁC NƯỚC (TRÊN THIẾT BỊ)">';
+      danhSachGiongAnh.forEach(function(voice, idx) {
+        var countryTag = layNhanQuocGia(voice.lang);
+        var cleanName = voice.name.replace(/Microsoft |Google |Apple /g, '');
+        html += '<option value="native_' + idx + '">' + countryTag + ' — ' + cleanName + '</option>';
+      });
+      html += '</optgroup>';
+    }
+
+    html += '<optgroup label="🎭 GIỌNG MÔ PHỎNG THEO NHÂN VẬT">';
+    html += '<option value="preset_female">👩 Giọng Nữ (Chuẩn, nhẹ nhàng)</option>';
+    html += '<option value="preset_male">👨 Giọng Nam (Trầm ấm, rõ ràng)</option>';
+    html += '<option value="preset_child">🧒 Giọng Trẻ em (Cao, nhanh nhẹn)</option>';
+    html += '<option value="preset_old_man">👴 Giọng Ông già (Trầm thấp)</option>';
+    html += '<option value="preset_old_woman">👵 Giọng Bà già (Ấm áp)</option>';
+    html += '</optgroup>';
+
+    selectBox.innerHTML = html;
+
+    // Giữ lại lựa chọn cũ nếu còn tồn tại
+    if (currentVal && selectBox.querySelector('option[value="' + currentVal + '"]')) {
+      selectBox.value = currentVal;
+    } else if (danhSachGiongAnh.length > 0) {
+      selectBox.value = 'native_0';
+    }
+  }
+
+  taiDanhSachGiong();
+  if ('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
+    window.speechSynthesis.onvoiceschanged = taiDanhSachGiong;
+  }
+
+  function timGiongPhuHop(loaiGioiTinh) {
+    if (danhSachGiongAnh.length === 0) taiDanhSachGiong();
+    if (danhSachGiongAnh.length === 0) return null;
+
+    var tuKhoaNam = ['male', 'david', 'mark', 'daniel', 'alex', 'guy', 'james', 'ryan', 'william', 'liam'];
+    var tuKhoaNu = ['female', 'zira', 'samantha', 'victoria', 'karen', 'moira', 'tessa', 'jenny', 'aria', 'sonia', 'natasha'];
+    var danhSachTuKhoa = (loaiGioiTinh === 'male') ? tuKhoaNam : tuKhoaNu;
+
+    for (var i = 0; i < danhSachGiongAnh.length; i++) {
+      var tenGiong = danhSachGiongAnh[i].name.toLowerCase();
+      for (var j = 0; j < danhSachTuKhoa.length; j++) {
+        if (tenGiong.indexOf(danhSachTuKhoa[j]) !== -1) {
+          return danhSachGiongAnh[i];
+        }
+      }
+    }
+    return danhSachGiongAnh[0];
+  }
+
+  function docTiengAnh(cauTiengAnh) {
+    if (!('speechSynthesis' in window)) {
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      setTimeout(function() {
+        var loiDoc = new SpeechSynthesisUtterance(cauTiengAnh);
+        var selectBox = document.getElementById('voice-type');
+        var kieuGiong = selectBox ? selectBox.value : 'preset_female';
+        var rateSlider = document.getElementById('speech-rate');
+        var tocDo = rateSlider ? parseFloat(rateSlider.value) : 0.90;
+
+        loiDoc.rate = tocDo;
+
+        if (kieuGiong.startsWith('native_')) {
+          var idx = parseInt(kieuGiong.replace('native_', ''), 10);
+          var selectedVoice = danhSachGiongAnh[idx];
+          if (selectedVoice) {
+            loiDoc.voice = selectedVoice;
+            loiDoc.lang = selectedVoice.lang;
+          } else {
+            loiDoc.lang = 'en-US';
+          }
+          loiDoc.pitch = 1.0;
+        } else {
+          loiDoc.lang = 'en-US';
+          if (kieuGiong === 'preset_female') {
+            var vNu = timGiongPhuHop('female');
+            if (vNu) loiDoc.voice = vNu;
+            loiDoc.pitch = 1.1;
+          } else if (kieuGiong === 'preset_male') {
+            var vNam = timGiongPhuHop('male');
+            if (vNam) loiDoc.voice = vNam;
+            loiDoc.pitch = 0.85;
+          } else if (kieuGiong === 'preset_child') {
+            var vTre = timGiongPhuHop('female');
+            if (vTre) loiDoc.voice = vTre;
+            loiDoc.pitch = 1.65;
+          } else if (kieuGiong === 'preset_old_man') {
+            var vOng = timGiongPhuHop('male');
+            if (vOng) loiDoc.voice = vOng;
+            loiDoc.pitch = 0.8;
+          } else if (kieuGiong === 'preset_old_woman') {
+            var vBa = timGiongPhuHop('female');
+            if (vBa) loiDoc.voice = vBa;
+            loiDoc.pitch = 0.88;
+          }
+        }
+        window.speechSynthesis.speak(loiDoc);
+      }, 50);
+    } catch (e) {}
+  }
+
+  function dungDoc() {
+    try {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    } catch (e) {}
+  }
+
+  var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var dangThuAm = false;
+
+  function chuanHoaChuoi(str) {
+    return str.toLowerCase()
+              .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?"']/g, "")
+              .replace(/\s+/g, " ")
+              .trim();
+  }
+
+  function tinhDoGiongNhau(cauMau, cauDoc) {
+    var tuMau = chuanHoaChuoi(cauMau).split(" ");
+    var tuDoc = chuanHoaChuoi(cauDoc).split(" ");
+    if (tuMau.length === 0) return 0;
+
+    var soTuDung = 0;
+    var mangDocTam = tuDoc.slice();
+    tuMau.forEach(function(tu) {
+      var idx = mangDocTam.indexOf(tu);
+      if (idx !== -1) {
+        soTuDung++;
+        mangDocTam.splice(idx, 1);
+      }
+    });
+    return soTuDung / tuMau.length;
+  }
+
+  function luyenDoc(nutBam, cauMau, callbackKhiDung) {
+    var resultBox = nutBam.parentElement.nextElementSibling;
+    if (!resultBox || !resultBox.classList.contains('result-box')) {
+      var container = nutBam.closest('details') || nutBam.closest('.dialogue-step');
+      resultBox = container.querySelector('.result-box');
+    }
+
+    if (!SpeechRecognition) {
+      resultBox.style.display = "block";
+      resultBox.innerHTML = `<div class="status-incorrect">❌ TRÌNH DUYỆT KHÔNG HỖ TRỢ MICRO</div><div class="heard-text">Vui lòng mở bằng Google Chrome hoặc Safari để luyện đọc.</div>`;
+      return;
+    }
+    if (dangThuAm) return;
+    dungDoc();
+
+    var recognition = new SpeechRecognition();
+    recognition.lang = 'en-US';
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    dangThuAm = true;
+    nutBam.classList.add('listening');
+    var textGoc = nutBam.innerHTML;
+    nutBam.innerHTML = "🛑 Đang nghe...";
+    
+    resultBox.style.display = "block";
+    resultBox.innerHTML = "<span style='color:#d97706;'>🎤 Mời bạn đọc câu tiếng Anh...</span>";
+
+    try {
+      recognition.start();
+    } catch (err) {
+      dangThuAm = false;
+      nutBam.classList.remove('listening');
+      nutBam.innerHTML = textGoc;
+      return;
+    }
+
+    recognition.onresult = function(event) {
+      var cauNgheDuoc = event.results[0][0].transcript;
+      var tyLeDung = tinhDoGiongNhau(cauMau, cauNgheDuoc);
+
+      if (tyLeDung >= 0.7) {
+        phatTiengChuong();
+        resultBox.innerHTML = `
+          <div class="status-correct">✅ CORRECT</div>
+          <div class="heard-text">Máy nghe được: "<em>${cauNgheDuoc}</em>"</div>
+        `;
+        if (typeof callbackKhiDung === 'function') {
+          setTimeout(callbackKhiDung, 900);
+        }
+      } else {
+        phatTiengE();
+        resultBox.innerHTML = `
+          <div class="status-incorrect">❌ INCORRECT</div>
+          <div class="heard-text">Máy nghe được: "<em>${cauNgheDuoc}</em>" (Hãy thử lại nhé!)</div>
+        `;
+      }
+    };
+
+    recognition.onerror = function(event) {
+      phatTiengE();
+      resultBox.innerHTML = `
+        <div class="status-incorrect">❌ LỖI MICRO</div>
+        <div class="heard-text">Không nhận diện được giọng nói.</div>
+      `;
+    };
+
+    recognition.onend = function() {
+      dangThuAm = false;
+      nutBam.classList.remove('listening');
+      nutBam.innerHTML = textGoc;
+    };
+  }
+
+  var DATA_TREE = {
+    cat1: {
+      title: "1. NGHE VÀ ĐỌC (CÁC CHỦ ĐỀ GIAO TIẾP)",
+      subItems: {
+        c1_a: {
+          label: "1. Chào hỏi & Làm quen (Greetings)",
+          items: [
+            { vi: "Xin chào! Rất vui được gặp bạn.", en: "Hello! Nice to meet you.", ph: "Hê-lô! Nai tu mít du." },
+            { vi: "Tôi cũng rất vui được gặp bạn.", en: "Nice to meet you, too.", ph: "Nai tu mít du, tu." },
+            { vi: "Tên tôi là Quảng. Tôi là giáo viên đến từ Việt Nam.", en: "My name is Quang. I am a teacher from Vietnam.", ph: "Mai nêm i-sơ Quảng. Ai am ơ tí-chờ phrơm Viết-nam." },
+            { vi: "Hôm nay thời tiết đẹp quá nhỉ?", en: "The weather is lovely today, isn't it?", ph: "Đờ uét-đờ i-sơ lʌv-li tu-đây, iz-nợt ít?" },
+            { vi: "Làm ơn nói chậm lại một chút ạ.", en: "Speak slowly, please.", ph: "Xpít xlô-li, phli-sơ." }
+          ]
+        },
+        c1_b: {
+          label: "2. Tại Sân Bay (At the Airport)",
+          items: [
+            { vi: "Làm ơn cho tôi xem hộ chiếu và vé máy bay.", en: "May I see your passport and boarding pass, please?", ph: "Mê ai x-ti ngio pát-spót èn bo-đinh phát, phli-sơ?" },
+            { vi: "Hành lý của tôi nặng bao nhiêu ký?", en: "How many kilograms is my luggage?", ph: "Hạ mên-ni ki-lô-gram i-sơ mai lʌ-gi-gì?" },
+            { vi: "Cổng ra máy bay số mấy vậy?", en: "Which boarding gate is it?", ph: "Uít bo-đinh gết i-sơ ít?" },
+            { vi: "Chuyến bay của tôi bị hoãn phải không?", en: "Is my flight delayed?", ph: "I-sơ mai flait đi-lê-đờ?" }
+          ]
+        },
+        c1_c: {
+          label: "3. Nhận phòng Khách sạn (Hotel Check-in)",
+          items: [
+            { vi: "Xin chào, tôi đã đặt phòng trước dưới tên Quảng.", en: "Hello, I have a reservation under the name Quang.", ph: "Hê-lô, Ai háp ơ re-zơ-vây-shần ʌn-đờ nêm Quảng." },
+            { vi: "Phòng của tôi có bao gồm bữa sáng không?", en: "Is breakfast included in the room rate?", ph: "I-sơ b-rếk-phơ-x-tờ in-clu-đờ in đờ rum rết?" },
+            { vi: "Làm ơn cho tôi xin mật khẩu Wi-Fi.", en: "Could you give me the Wi-Fi password, please?", ph: "Khụt du ghi-vơ mi đờ wai-phai pát-wớt, phli-sơ?" },
+            { vi: "Giờ trả phòng là mấy giờ vậy?", en: "What time is check-out?", ph: "Uót taim i-sơ chết-ao?" }
+          ]
+        },
+        c1_d: {
+          label: "4. Mua sắm & Trả giá (Shopping)",
+          items: [
+            { vi: "Cái này giá bao nhiêu tiền vậy?", en: "How much does this cost?", ph: "Hạ mát đʌ-sơ đây-sơ khót?" },
+            { vi: "Bạn có bán loại này nhưng màu khác không?", en: "Do you have this in another color?", ph: "Du du háp đây-sơ in ơ-nʌ-đờ khʌ-lờ?" },
+            { vi: "Cái này đắt quá, bạn có giảm giá chút không?", en: "This is too expensive. Can you give me a discount?", ph: "Đây-sơ i-sơ tu ik-spen-xìv. Khằn du ghi-vơ mi ơ đis-khạun?" },
+            { vi: "Tôi có thể thanh toán bằng thẻ tín dụng không?", en: "Can I pay by credit card?", ph: "Khằn ai phê bai khre-đit khát?" }
+          ]
+        },
+        c1_e: {
+          label: "5. Gọi món tại Nhà hàng (Restaurant)",
+          items: [
+            { vi: "Cho tôi xin thực đơn với ạ.", en: "Can I have the menu, please?", ph: "Khằn ai háp đờ me-nu, phli-sơ?" },
+            { vi: "Món nào ở đây là đặc sản vậy?", en: "What is the specialty here?", ph: "Uót i-sơ đờ x-pè-shơi-ti hi-à?" },
+            { vi: "Tôi muốn gọi một phần bít tết chín vừa.", en: "I would like a medium-rare steak, please.", ph: "Ai uất laik ơ mi-đi-ʌm-rê x-tếik, phli-sơ?" },
+            { vi: "Nhân viên ơi, tính tiền giúp tôi nhé.", en: "Excuse me, can I have the bill, please?", ph: "Ik-skuy-z mi, khằn ai háp đờ bưu, phli-sơ?" }
+          ]
+        },
+        c1_f: {
+          label: "6. Hỏi đường & Đi lại (Asking Directions)",
+          items: [
+            { vi: "Xin lỗi, trạm tàu điện ngầm gần nhất ở đâu?", en: "Excuse me, where is the nearest subway station?", ph: "Ik-skuy-z mi, uê-rờ i-sơ đờ ni-rít xʌp-uê x-tê-shần?" },
+            { vi: "Tôi có thể đi bộ đến đó được không?", en: "Can I walk there?", ph: "Khằn ai uốc đê-à?" },
+            { vi: "Làm ơn chỉ giúp tôi đường đến bảo tàng.", en: "Could you show me the way to the museum, please?", ph: "Khụt du xô mi đờ uê tu đờ myu-zi-ʌm, phli-sơ?" },
+            { vi: "Hãy rẽ trái ở ngã tư tiếp theo.", en: "Turn left at the next intersection.", ph: "Tần léft át đờ nếk-x-tờ in-tơ-sék-shần." }
+          ]
+        },
+        c1_g: {
+          label: "7. Khẩn cấp & Y tế (Emergency & Health)",
+          items: [
+            { vi: "Làm ơn gọi giúp tôi một xe cứu thương!", en: "Please call an ambulance for me!", ph: "Phli-sơ khol ən æm-byə-ləns fɔː mi!" },
+            { vi: "Tôi bị mất hộ chiếu rồi, phải làm sao?", en: "I have lost my passport. What should I do?", ph: "Ai háp lót mai pát-spót. Uót xhụt ai đu?" },
+            { vi: "Tôi cảm thấy người không được khỏe.", en: "I am not feeling well.", ph: "Ai am nọt phi-lìng uểu." },
+            { vi: "Hiệu thuốc gần đây nhất ở đâu?", en: "Where is the nearest pharmacy?", ph: "Uê-rờ i-sơ đờ ni-rít pha-mơ-si?" }
+          ]
+        },
+        c1_h: {
+          label: "8. Công sở & Giao tiếp Văn phòng (Office)",
+          items: [
+            { vi: "Chúng ta bắt đầu cuộc họp nhé.", en: "Let's start the meeting.", ph: "Lét-x-tờ xtát đờ mĩ-tìng." },
+            { vi: "Bạn có thể gửi email tài liệu này cho tôi được không?", en: "Could you email me this document?", ph: "Khụt du i-meo mi đây-sơ đo-kyu-mình?" },
+            { vi: "Tôi sẽ hoàn thành báo cáo trước buổi chiều.", en: "I will finish the report by this afternoon.", ph: "Ai uiu phi-nít đờ ri-pót bai đát a-ftơ-nun." },
+            { vi: "Rất vinh hạnh được hợp tác cùng công ty bạn.", en: "It's a pleasure to cooperate with your company.", ph: "I-sơ ơ ple-giơ tu khơ-ô-pơ-rây-tờ uít giơ khʌm-pơ-ni." }
+          ]
+        },
+        c1_i: {
+          label: "9. Trò chuyện hàng ngày (Daily Talk)",
+          items: [
+            { vi: "Công việc dạo này của bạn thế nào?", en: "How is everything going with your work?", ph: "Hạ i-sơ é-vơ-ri-thìng gô-i-ng uít giơ uớc?" },
+            { vi: "Cuối tuần này bạn có dự định gì chưa?", en: "What are your plans for this weekend?", ph: "Uót a giơ phlén fo đây-sơ wĩk-en?" },
+            { vi: "Tôi thích đọc sách và nghe nhạc vào thời gian rảnh.", en: "I like reading books and listening to music in my free time.", ph: "Ai laik ri-đìng búc èn lĩ-x-nìng tu myu-zìc in mai phri taim." },
+            { vi: "Thật là một ngày tuyệt vời!", en: "What a wonderful day!", ph: "Uót ơ uʌn-đơ-phu-lờ đê!" }
+          ]
+        },
+        c1_j: {
+          label: "10. Tại Ngân hàng & Bưu điện (Bank & Post)",
+          items: [
+            { vi: "Tôi muốn đổi tiền ngoại tệ sang tiền đô la.", en: "I would like to exchange foreign currency into US dollars.", ph: "Ai uất laik tu ik-schange pho-rịn khʌ-rần-si in-tư uét đọ-lơ." },
+            { vi: "Làm ơn gửi bức thư này đi nước ngoài giúp tôi.", en: "Please send this letter abroad for me.", ph: "Phli-sơ xẻn đây-sơ lế-tờ ơ-brót fɔː mi." },
+            { vi: "Phí chuyển khoản là bao nhiêu?", en: "How much is the transfer fee?", ph: "Hạ mát i-sơ đờ tràn-x-phơ phi?" }
+          ]
+        }
+      }
+    },
+    cat2: {
+      title: "2. LUYỆN ĐỌC ĐOẠN VĂN ",
+      subItems: {
+        c2_a: {
+          label: "1. Một ngày làm việc bận rộn (A Busy Working Day)",
+          isPassage: true,
+          items: [{
+            title: "Đoạn văn 1: A Working Day",
+            en: "Every morning, I wake up at 6 AM. I brush my teeth, wash my face, and eat a healthy breakfast. At 7:30 AM, I drive my car to the office. Throughout the day, I attend meetings, answer emails, and collaborate with my colleagues. In the evening, I relax by reading books or going for a walk.",
+            vi: "Mỗi buổi sáng, tôi thức dậy lúc 6 giờ. Tôi đánh răng, rửa mặt và ăn một bữa sáng lành mạnh. Lúc 7:30 sáng, tôi lái xe đến văn phòng. Trong suốt cả ngày, tôi tham gia các cuộc họp, trả lời email và cộng tác với các đồng nghiệp. Vào buổi tối, tôi thư giãn bằng cách đọc sách hoặc đi dạo.",
+            ph: "É-vơ-ri mo-ning, Ai uêk ắp ắt xích ây-em..."
+          }]
+        },
+        c2_b: {
+          label: "2. Chuyến du lịch mùa hè (Summer Vacation)",
+          isPassage: true,
+          items: [{
+            title: "Đoạn văn 2: Summer Vacation in Da Nang",
+            en: "Last summer, my family took a wonderful trip to Da Nang city. We visited My Khe beach, enjoyed fresh seafood, and explored the famous Ba Na Hills. The weather was sunny and warm, and the local people were extremely friendly. It was an unforgettable holiday.",
+            vi: "Mùa hè năm ngoái, gia đình tôi có một chuyến đi tuyệt vời đến thành phố Đà Nẵng. Chúng tôi đã thăm bãi biển Mỹ Khê, thưởng thức hải sản tươi ngon và khám phá Bà Nà Hills nổi tiếng. Thời tiết nắng ấm và người dân địa phương vô cùng thân thiện. Đó là một kỳ nghỉ khó quên.",
+            ph: "Lát xʌ-mơ, mai pha-mi-li túc ơ uʌn-đơ-phu-lờ tríp tu Đà Nẵng..."
+          }]
+        },
+        c2_c: {
+          label: "3. Tầm quan trọng của tiếng Anh (Importance of English)",
+          isPassage: true,
+          items: [{
+            title: "Đoạn văn 3: Learning English",
+            en: "English is currently the most widely spoken global language. Mastering English opens up fantastic career opportunities, allows you to communicate with foreigners easily, and helps you access vast knowledge on the internet. Practice speaking every single day to gain fluency and confidence.",
+            vi: "Tiếng Anh hiện là ngôn ngữ toàn cầu được sử dụng rộng rãi nhất. Thành thạo tiếng Anh mở ra cơ hội nghề nghiệp tuyệt vời, cho phép bạn giao tiếp với người nước ngoài dễ dàng và giúp bạn tiếp cận kho kiến thức khổng lồ trên internet. Hãy luyện nói mỗi ngày để đạt độ trôi chảy và sự tự tin.",
+            ph: "In-glìch i-sơ khʌ-rần-tli đờ mố-s-tờ uai-đli x-pô-khiên..."
+          }]
+        },
+        c2_d: {
+          label: "4. Sở thích nấu ăn (The Joy of Cooking)",
+          isPassage: true,
+          items: [{
+            title: "Đoạn văn 4: Cooking at Home",
+            en: "Cooking delicious meals for my beloved family is my greatest passion. I love visiting the local morning market to buy fresh vegetables, tender meat, and aromatic herbs. Preparing homemade dishes brings warmth and happiness to our cozy home.",
+            vi: "Nấu những bữa ăn ngon cho gia đình yêu quý là niềm đam mê lớn nhất của tôi. Tôi thích đi chợ buổi sáng ở địa phương để mua rau tươi, thịt mềm và các loại rau thơm. Chuẩn bị những món ăn nhà làm mang lại sự ấm áp và hạnh phúc cho ngôi nhà ấm cúng của chúng tôi.",
+            ph: "Khúc-lìng đi-lê-xhơ-sơ miêu-lơ fo mai bi-lʌ-vờ-đờ pha-mi-li..."
+          }]
+        },
+        c2_e: {
+          label: "5. Lợi ích của việc tập thể dục (Benefits of Exercise)",
+          isPassage: true,
+          items: [{
+            title: "Đoạn văn 5: Staying Healthy",
+            en: "Regular physical exercise is essential for a healthy lifestyle. Whether it is jogging in the park, swimming in the pool, or practicing yoga, staying active boosts your energy levels, reduces stress, and keeps your body strong and flexible.",
+            vi: "Tập thể dục đều đặn là điều thiết yếu cho một lối sống lành mạnh. Dù là chạy bộ trong công viên, bơi lội trong hồ bơi hay tập yoga, việc duy trì vận động giúp tăng cường mức năng lượng, giảm căng thẳng và giữ cho cơ thể khỏe mạnh, dẻo dai.",
+            ph: "Ré-gyu-lơ fì-zi-kê-lờ ék-xơ-xai-z i-sơ i-sên-xhi-ăl..."
+          }]
+        }
+      }
+    },
+    cat3: {
+      title: "3. BẢN TIN VOA & TIN TỨC LUYỆN NGHE",
+      subItems: {
+        c3_1: {
+          label: "Bản tin VOA 1: Tường thuật Thể thao",
+          isPassage: true,
+          items: [{
+            title: "VOA Sports: Football Championship",
+            en: "Welcome to VOA Sports News. Last night, over fifty thousand passionate fans witnessed a breathtaking football match at the national stadium. The home team secured a thrilling victory in the final minutes.",
+            vi: "Chào mừng đến với Bản tin Thể thao VOA. Tối qua, hơn năm mươi nghìn người hâm mộ cuồng nhiệt đã chứng kiến trận bóng đá nghẹt thở tại sân vận động quốc gia. Đội nhà đã giành chiến thắng gay cấn ở những phút cuối.",
+            ph: "Oét-khăm tu Vi-âu-ây X-pót Niu-sơ..."
+          }]
+        },
+        c3_2: {
+          label: "Bản tin VOA 2: Công nghệ & Khám phá Không gian",
+          isPassage: true,
+          items: [{
+            title: "VOA Technology: Space Exploration",
+            en: "Scientists around the world are celebrating a major breakthrough in space exploration. A new advanced telescope has successfully captured crystal clear images of distant galaxies millions of light-years away from Earth.",
+            vi: "Các nhà khoa học trên khắp thế giới đang ăn mừng một bước đột phá lớn trong công nghệ khám phá không gian. Một kính viễn vọng tiên tiến mới đã chụp thành công hình ảnh cực kỳ sắc nét về các thiên hà cách Trái Đất hàng triệu năm ánh sáng.",
+            ph: "Xai-ên-tít-x-tờ ơ-rạun đờ uế-l-đờ a xe-lơ-brê-tìng..."
+          }]
+        },
+        c3_3: {
+          label: "Bản tin VOA 3: Sức khỏe & Môi trường Xanh",
+          isPassage: true,
+          items: [{
+            title: "VOA Environment: Green Living",
+            en: "Environmental experts emphasize the urgent necessity of reducing plastic waste and planting more trees. Protecting our natural habitats ensures a sustainable and prosperous future for generations to come.",
+            vi: "Các chuyên gia môi trường nhấn mạnh sự cấp thiết khẩn cấp của việc giảm thiểu rác thải nhựa và trồng thêm cây xanh. Bảo vệ môi trường sống tự nhiên đảm bảo một tương lai bền vững và thịnh vượng cho các thế hệ mai sau.",
+            ph: "In-vai-rơ-mên-tờ-lờ ék-x-pơ-t-xơ em-phơ-sai-z..."
+          }]
+        }
+      }
+    },
+    cat5: {
+      title: "4. THỰC HÀNH HỎI VÀ ĐÁP TRONG GIAO TIẾP",
+      isQA: true,
+      subItems: {
+        q_a: {
+          label: "a. : GIA ĐÌNH VÀ ĐỜI TƯ ",
+          situations: [
+            {
+              name: "Tình huống 1: Mục đích chuyến đi",
+              hoi_en: "Are you on holiday or business?",
+              hoi_vi: "Bạn đang đi nghỉ mát hay đi công tác vậy?",
+              hoi_ph: "A du on ho-li-đê o bít-nís?",
+              dap_en: "I am on holiday with my family.",
+              dap_vi: "Tôi đang đi nghỉ mát cùng gia đình.",
+              dap_ph: "Ai am on ho-li-đê oít mai pha-mi-li."
+            },
+            {
+              name: "Tình huống 2: Tình trạng hôn nhân",
+              hoi_en: "Are you married yet?",
+              hoi_vi: "Bạn lập gia đình chưa?",
+              hoi_ph: "A du mé-rì-đờ dét?",
+              dap_en: "Yes, I got married when I was 30 years old.",
+              dap_vi: "Vâng, tôi đã lập gia đình vào năm 30 tuổi.",
+              dap_ph: "Dét, Ai gót mé-rì-đờ oen Ai uơ-sơ thớt-ti dia-sơ ô-đờ."
+            },
+            {
+              name: "Tình huống 3: Con cái",
+              hoi_en: "Do you have children? How many boys and girls?",
+              hoi_vi: "Bạn có con chưa? Mấy trai, mấy gái?",
+              hoi_ph: "Đu du hạp chìu-đrơn? Hao mé-ni boi-sơ ẻn gơ-sơ?",
+              dap_en: "I have two children, one boy and one girl.",
+              dap_vi: "Tôi có hai con, một trai và một gái.",
+              dap_ph: "Ai hạp tu chìu-đrơn, oăn boi ẻn oăn gơ."
+            },
+            {
+              name: "Tình huống 4: Nghề nghiệp vợ/chồng",
+              hoi_en: "What does your wife or husband do?",
+              hoi_vi: "Vợ hoặc chồng bạn làm nghề gì?",
+              hoi_ph: "Oát đơ-sơ dơ oai o hớt-bừn đu?",
+              dap_en: "My wife is a teacher too.",
+              dap_vi: "Vợ tôi cũng là một giáo viên.",
+              dap_ph: "Mai oai i-sơ ơ tí-chờ tu."
+            },
+            {
+              name: "Tình huống 5: Khen ngợi trang phục",
+              hoi_en: "I love your outfit! You look very nice today.",
+              hoi_vi: "Tôi rất thích trang phục của bạn! Hôm nay trông bạn rất tuyệt.",
+              hoi_ph: "Ai lơ-vơ dơ ao-phít! Du lục vé-ri nai tu-đây.",
+              dap_en: "Thank you very much! That is very kind of you.",
+              dap_vi: "Cảm ơn bạn rất nhiều! Bạn thật tốt bụng.",
+              dap_ph: "Thẻnk du vé-ri mạt! Đét i-sơ vé-ri khai ó-vờ du."
+            },
+            {
+              name: "Tình huống 6: Giữ liên lạc",
+              hoi_en: "Can we keep in touch? Do you use Facebook?",
+              hoi_vi: "Chúng ta giữ liên lạc nhé? Bạn có dùng Facebook không?",
+              hoi_ph: "Khăn oét kíp in tạt? Đu du du-sơ Phết-bục?",
+              dap_en: "Sure! Let us add each other on Facebook.",
+              dap_vi: "Chắc chắn rồi! Hãy kết bạn với nhau trên Facebook nhé.",
+              dap_ph: "Sua! Lét ớt ét ích a-đờ on Phết-bục."
+            }
+          ]
+        },
+        q_b: {
+          label: "b. : SỞ THÍCH ",
+          situations: [
+            {
+              name: "Tình huống 1: Thời gian rảnh",
+              hoi_en: "What do you like doing in your free time?",
+              hoi_vi: "Bạn thích làm gì vào thời gian rảnh?",
+              hoi_ph: "Oát đu du lai đu-ing in dơ phri tham?",
+              dap_en: "I love listening to music and playing sports.",
+              dap_vi: "Tôi thích nghe nhạc và chơi thể thao.",
+              dap_ph: "Ai lơ-vơ lís-xừn-ning tu miu-gịch ẻn pờ-lây-ing x-pót."
+            },
+            {
+              name: "Tình huống 2: Thể loại âm nhạc",
+              hoi_en: "What kind of music do you like?",
+              hoi_vi: "Bạn thích thể loại nhạc nào?",
+              hoi_ph: "Oát khai ó-vờ miu-gịch đu du lai?",
+              dap_en: "I am a big fan of pop and acoustic music.",
+              dap_vi: "Tôi rất thích nhạc pop và nhạc mộc acoustic.",
+              dap_ph: "Ai am ơ bích phan ó-vờ póp ẻn ơ-khút-x-tịch miu-gịch."
+            },
+            {
+              name: "Tình huống 3: Gu nghe nhạc",
+              hoi_en: "Do you like rock or hip-hop?",
+              hoi_vi: "Bạn có thích nhạc rock hay hip-hop không?",
+              hoi_ph: "Đu du lai róc o híp-hóp?",
+              dap_en: "Not really. I prefer soft and slow songs.",
+              dap_vi: "Không hẳn. Tôi thích những bài hát nhẹ nhàng và chậm rãi hơn.",
+              dap_ph: "Nót ria-li. Ai pri-phơ xóp ẻn x-lô xon-sơ."
+            },
+            {
+              name: "Tình huống 4: Chơi nhạc cụ",
+              hoi_en: "Can you play any musical instruments?",
+              hoi_vi: "Bạn có biết chơi nhạc cụ nào không?",
+              hoi_ph: "Khăn du pờ-lây é-ni miu-di-cồ in-x-tru-mừn-sơ?",
+              dap_en: "Yes, I can play the guitar a little bit.",
+              dap_vi: "Có, tôi biết chơi đàn ghi-ta một chút.",
+              dap_ph: "Dét, Ai khăn pờ-lây đơ ghi-ta ơ lít-tồ bít."
+            },
+            {
+              name: "Tình huống 5: Thời gian tập đàn",
+              hoi_en: "How long have you played the guitar?",
+              hoi_vi: "Bạn chơi đàn ghi-ta được bao lâu rồi?",
+              hoi_ph: "Hao long hạp du pờ-lây-đờ đơ ghi-ta?",
+              dap_en: "For about two years. I practice every weekend.",
+              dap_vi: "Khoảng hai năm rồi. Tôi tập luyện vào mỗi cuối tuần.",
+              dap_ph: "Phơ ơ-bao tu dia-sơ. Ai prác-tít é-vơ-ri uých-ken."
+            },
+            {
+              name: "Tình huống 6: Môn thể thao yêu thích",
+              hoi_en: "What is your favorite sport?",
+              hoi_vi: "Môn thể thao yêu thích của bạn là gì?",
+              hoi_ph: "Oát i-sơ dơ phây-vơ-rịt x-pót?",
+              dap_en: "I love football very much. I play it every afternoon.",
+              dap_vi: "Tôi rất thích bóng đá. Tôi chơi bóng mỗi buổi chiều.",
+              dap_ph: "Ai lơ-vơ phút-bôn vé-ri mạt. Ai pờ-lây ít é-vơ-ri áp-tờ-nun."
+            },
+            {
+              name: "Tình huống 7: Đội tuyển yêu thích",
+              hoi_en: "Which football team do you support?",
+              hoi_vi: "Bạn cổ vũ cho đội bóng nào?",
+              hoi_ph: "Uých phút-bôn thim đu du xắp-pót?",
+              dap_en: "I support the Vietnam national team and Manchester United.",
+              dap_vi: "Tôi cổ vũ cho đội tuyển Việt Nam và câu lạc bộ Manchester United.",
+              dap_ph: "Ai xắp-pót đơ Viết-nam ná-sừn-nồ thim ẻn Man-chét-x-tơ Du-nai-tịt."
+            }
+          ]
+        },
+        q_c: {
+          label: "c. DU LỊCH VÀ KHÁCH SẠN (6 Tình huống)",
+          situations: [
+            { name: "Tình huống 1: Mục đích chuyến đi", hoi_en: "Are you on holiday or business?", hoi_vi: "Bạn đang đi nghỉ mát hay đi công tác vậy?", hoi_ph: "A du on ho-li-đê o bít-nís?", dap_en: "I am on holiday with my family.", dap_vi: "Tôi đang đi nghỉ mát cùng gia đình.", dap_ph: "Ai am on ho-li-đê oít mai pha-mi-li." },
+            { name: "Tình huống 2: Đặt phòng khách sạn", hoi_en: "Do you have any available rooms for tonight?", hoi_vi: "Khách sạn còn phòng trống cho tối nay không?", hoi_ph: "Du du háp éni ơ-vê-lơ-bồ rum fo tu-nait?", dap_en: "Yes, we have deluxe rooms available.", dap_vi: "Vâng, chúng tôi còn phòng hạng sang.", dap_ph: "Dét, wi háp đi-lʌk-xơ rum ơ-vê-lơ-bồ." },
+            { name: "Tình huống 3: Hỏi đường đến bến xe", hoi_en: "Could you tell me how to get to the central bus station?", hoi_vi: "Làm ơn chỉ giúp tôi cách đến bến xe trung tâm?", hoi_ph: "Khụt du thêu mi hạ tu gết tu đờ xen-trơ bót x-tê-shần?", dap_en: "You can take a taxi or a direct subway line.", dap_vi: "Bạn có thể đi taxi hoặc tuyến tàu điện ngầm trực tiếp.", dap_ph: "Ju khn thê-k h ơ tăk-xi o ơ đi-rèk-tờ xʌp-uê lain." },
+            { name: "Tình huống 4: Mua vé máy bay", hoi_en: "How much is a one-way ticket to Hanoi?", hoi_vi: "Vé một chiều đi Hà Nội giá bao nhiêu?", hoi_ph: "Hạ mát i-sơ ơ uần-uê thí-khét tu Hà Nọi?", dap_en: "It costs one hundred and fifty dollars.", dap_vi: "Giá vé là một trăm năm mươi đô la.", dap_ph: "It khót uần hʌn-đrè-đờ èn phí-ti đo-lơ." },
+            { name: "Tình huống 5: Hỏi giờ máy bay cất cánh", hoi_en: "What time does flight VN123 depart?", hoi_vi: "Chuyến bay VN123 cất cánh lúc mấy giờ?", hoi_ph: "Uót taim đʌ-sơ flait VN123 đi-pát?", dap_en: "It departs at nine o'clock in the morning.", dap_vi: "Chuyến bay khởi hành lúc 9 giờ sáng.", dap_ph: "It đi-pát át nain ơ-khlốc in đờ mo-ning." },
+            { name: "Tình huống 6: Đổi phòng khách sạn", hoi_en: "Can I change my room? The air conditioner is broken.", hoi_vi: "Tôi có thể đổi phòng được không? Máy điều hòa bị hỏng rồi.", hoi_ph: "Khằn ai chên-gi mai rum? Đờ e kơn-đi-shơn-ơ i-sơ bro-khiên.", dap_en: "Certainly, let me arrange another room for you immediately.", dap_vi: "Dạ được chứ, để tôi sắp xếp phòng khác cho quý khách ngay.", dap_ph: "Xớ-tờn-li, lét mi ơ-rên-gi ơ-nʌ-đờ rum fo du i-mi-đi-ét-li." }
+          ]
+        },
+        q_d: {
+          label: "d. MUA SẮM VÀ ĂN UỐNG (6 Tình huống)",
+          situations: [
+            { name: "Tình huống 1: Hỏi giá áo sơ mi", hoi_en: "How much is this blue silk shirt?", hoi_vi: "Chiếc áo sơ mi lụa màu xanh này giá bao nhiêu?", hoi_ph: "Hạ mát i-sơ đây-sơ blu xil-kờ xhết?", dap_en: "It is forty-five dollars, sir.", dap_vi: "Thưa ông, giá là 45 đô la.", dap_ph: "It i-sơ fót-ti-phai-vờ đo-lơ, xơ." },
+            { name: "Tình huống 2: Thử quần áo", hoi_en: "Where is the fitting room, please?", hoi_vi: "Phòng thử đồ ở đâu vậy?", hoi_ph: "Uê-rờ i-sơ đờ fít-tìng rum, phli-sơ?", dap_en: "The fitting room is over there, next to the mirror.", dap_vi: "Phòng thử đồ ở đằng kia, cạnh chiếc gương lớn.", dap_ph: "Đờ fít-tìng rum i-sơ ô-vơ đê-à, nếk-x-tờ tu đờ mi-rơ." },
+            { name: "Tình huống 3: Gọi món tráng miệng", hoi_en: "Would you like some dessert after the meal?", hoi_vi: "Quý khách có muốn dùng chút món tráng miệng sau bữa ăn không?", hoi_ph: "Uụt du laik xơm đi-zớt a-ftơ đờ miêu?", dap_en: "Yes, please give me a portion of chocolate cake.", dap_vi: "Vâng, làm ơn cho tôi một phần bánh sô-cô-la.", dap_ph: "Dét, phli-sơ ghi-vơ mi ơ po-shần ơ-vờ chó-khơ-lát khếk." },
+            { name: "Tình huống 4: Thanh toán hóa đơn", hoi_en: "Can I pay by credit card or cash?", hoi_vi: "Tôi có thể thanh toán bằng thẻ tín dụng hay tiền mặt?", hoi_ph: "Khằn ai phê bai khre-đit khát o khésh?", dap_en: "We accept both cash and international credit cards.", dap_vi: "Chúng tôi nhận cả tiền mặt lẫn thẻ tín dụng quốc tế.", dap_ph: "Wi ấp-xép bốt khésh èn in-tơ-nã-shơn-lờ khre-đit khát." },
+            { name: "Tình huống 5: Gọi thêm nước uống", hoi_en: "Could you bring me another glass of iced tea?", hoi_vi: "Bạn có thể mang cho tôi thêm một cốc trà đá nữa không?", hoi_ph: "Khụt du bring mi ơ-nʌ-đờ glá-x-tờ ơ-vờ aɪ-x-tờ ti?", dap_en: "Right away, sir. Anything else?", dap_vi: "Ngay đây thưa ông. Quý khách dùng thêm gì nữa không?", dap_ph: "Rait ơ-uê, xơ. Éni-thìng èl-x-tờ?" },
+            { name: "Tình huống 6: Đặt bàn nhà hàng", hoi_en: "I'd like to book a table for four people at 7 PM.", hoi_vi: "Tôi muốn đặt một bàn cho 4 người vào lúc 7 giờ tối.", hoi_ph: "Ai-đờ laik tu búc ơ tê-bồ fo fo phi-pồ át xévén phi-em.", dap_en: "Understood, your table is reserved in the main hall.", dap_vi: "Đã rõ, bàn của quý khách được đặt ở sảnh chính.", dap_ph: "Ăn-đơ-x-tút, giơ tê-bồ i-sơ ri-zớv-vờ in đờ mên khol." }
+          ]
+        },
+        q_e: {
+          label: "e. CÔNG SỞ VÀ ĐỜI SỐNG (6 Tình huống)",
+          situations: [
+            { name: "Tình huống 1: Bắt đầu họp công ty", hoi_en: "Are all team members present today?", hoi_vi: "Hôm nay tất cả thành viên trong nhóm đã có mặt đủ chưa?", hoi_ph: "A ol tĩm mêm-bơ-zờ p-rê-zơ-n-tờ tu-đây?", dap_en: "Yes, everyone is here except John who is on leave.", dap_vi: "Vâng, mọi người đều có mặt trừ John đang xin nghỉ phép.", dap_ph: "Dét, é-vơ-ri-uần i-sơ hi-à ik-sép-tờ John hu i-sơ on liêu." },
+            { name: "Tình huống 2: Bàn về dự án mới", hoi_en: "What do you think about our new marketing strategy?", hoi_vi: "Bạn nghĩ sao về chiến lược tiếp thị mới của chúng ta?", hoi_ph: "Uót du thình ơ-bạut a-u-ơ nyu ma-kê-tìng x-trơ-tê-gi?", dap_en: "I believe it will attract a huge number of young customers.", dap_vi: "Tôi tin rằng chiến lược này sẽ thu hút lượng lớn khách hàng trẻ.", dap_ph: "Ai bi-lĩv ít uiu ơ-trák ơ hyu-gi nʌm-bơ ơ-vờ diơng khʌ-x-tơ-mơ." },
+            { name: "Tình huống 3: Trò chuyện cuối tuần", hoi_en: "Do you have any fun plans for this weekend?", hoi_vi: "Cuối tuần này bạn có dự định vui chơi gì chưa?", hoi_ph: "Du du háp éni fʌn phlén fo đây-sơ uĩk-en?", dap_en: "I am planning to visit my grandparents in the countryside.", dap_vi: "Tôi dự định về quê thăm ông bà.", dap_ph: "Ai am phlén-nìng tu vi-zít mai gran-pơ-rên-t-xờ in đờ khʌn-tri-sai-đờ." },
+            { name: "Tình huống 4: Hỏi thăm sức khỏe", hoi_en: "You look tired. Are you feeling okay?", hoi_vi: "Trông bạn mệt mỏi quá. Bạn thấy trong người ổn chứ?", hoi_ph: "Ju lúc tai-y-đờ. A du phi-lìng o-kê?", dap_en: "I caught a mild cold, but I'm taking medicine now.", dap_vi: "Tôi bị cảm lạnh nhẹ, nhưng giờ đang uống thuốc rồi.", dap_ph: "Ai khót ơ mail khốl, bʌt aim tê-kìng mê-di-xìn na-u." },
+            { name: "Tình huống 5: Hỏi ý kiến công việc", hoi_en: "Could you help me review this financial report?", hoi_vi: "Bạn có thể giúp tôi xem lại báo cáo tài chính này được không?", hoi_ph: "Khụt du hếp mi ri-vyu đây-sơ fai-nân-chơ-lờ ri-pót?", dap_en: "Sure, let me check the numbers right now.", dap_vi: "Chắc chắn rồi, để tôi kiểm tra các con số ngay đây.", dap_ph: "Xhơ, lét mi chết đờ nʌm-bơ-zờ rait na-u." },
+            { name: "Tình huống 6: Khen ngợi đồng nghiệp", hoi_en: "Your presentation today was exceptionally impressive!", hoi_vi: "Bài thuyết trình hôm nay của bạn vô cùng ấn tượng!", hoi_ph: "Giơ p-rê-zên-tê-shần tu-đây uơ-sơ ik-x-sép-shơ-nơ-li im-pré-xìv!", dap_en: "Thank you so much for your kind encouragement.", dap_vi: "Cảm ơn bạn rất nhiều vì lời động viên tốt đẹp.", dap_ph: "Thèng-khiu xô mát fo giơ kain in-khʌ-ri-gi-mình." }
+          ]
+        },
+        q_f: {
+          label: "f. TẠI NHÀ HÀNG (2 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Gọi món",
+              hoi_en: "Can I see the menu, please?",
+              hoi_vi: "Cho tôi xin xem thực đơn được không?",
+              hoi_ph: "Khăn Ai xi đơ me-niu, phli-sơ?",
+              dap_en: "Here is the menu. What would you like to order?",
+              dap_vi: "Thực đơn đây ạ. Quý khách muốn gọi món gì?",
+              dap_ph: "Hia i-sơ đơ me-niu. Oát uốt du lai tu o-đờ?"
+            },
+            {
+              name: "Tình huống 2: Thanh toán",
+              hoi_en: "Excuse me, check please!",
+              hoi_vi: "Xin lỗi, cho tôi tính tiền với!",
+              hoi_ph: "Ích-x-kiu mi, chéc phli-sơ!",
+              dap_en: "Sure, cash or credit card?",
+              dap_vi: "Vâng, quý khách thanh toán tiền mặt hay thẻ tín dụng ạ?",
+              dap_ph: "Sua, khát o cờ-ré-địt khạc?"
+            }
+          ]
+        },
+        q_g: {
+          label: "g. TẠI KHÁCH SẠN (2 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Nhận phòng",
+              hoi_en: "I have a reservation. My name is Quang.",
+              hoi_vi: "Tôi đã đặt phòng trước. Tên tôi là Quảng.",
+              hoi_ph: "Ai hạp ơ re-dơ-vây-sừn. Mai nêm i-sơ Quảng.",
+              dap_en: "Welcome, Mr. Quang. Here is your room key.",
+              dap_vi: "Chào mừng ông Quảng. Đây là chìa khóa phòng của ông ạ.",
+              dap_ph: "Oét-khăm, Mít-tơ Quảng. Hia i-sơ y-ao rum khi."
+            },
+            {
+              name: "Tình huống 2: Hỏi mật khẩu Wifi",
+              hoi_en: "What is the Wifi password, please?",
+              hoi_vi: "Làm ơn cho tôi hỏi mật khẩu Wifi là gì vậy?",
+              hoi_ph: "Oát i-sơ đơ Oai-phai pát-x-uốt, phli-sơ?",
+              dap_en: "It is welcome2026, sir.",
+              dap_vi: "Dạ thưa, mật khẩu là welcome2026 ạ.",
+              dap_ph: "Ít i-sơ uel-khăm-hai-sức-tú-o-sích, sờ."
+            }
+          ]
+        },
+        q_h: {
+          label: "h. KHÁM BỆNH (8 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Hỏi thăm triệu chứng",
+              hoi_en: "What seems to be the problem today?",
+              hoi_vi: "Hôm nay bạn cảm thấy trong người thế nào?",
+              hoi_ph: "Oát xim-sơ tu bi đơ próp-lầm tu-đây?",
+              dap_en: "I have a bad headache and a sore throat.",
+              dap_vi: "Tôi bị đau đầu dữ dội và đau rát cổ họng.",
+              dap_ph: "Ai hạp ơ bét hét-đêk ẻn ơ xo thrốt."
+            },
+            {
+              name: "Tình huống 2: Cảm cúm & Sốt",
+              hoi_en: "Do you have a fever or a cough?",
+              hoi_vi: "Bạn có bị sốt hay ho không?",
+              hoi_ph: "Đu du hạp ơ phi-vờ o ơ cóp?",
+              dap_en: "Yes, I think I caught a cold. I feel very tired.",
+              dap_vi: "Có, tôi nghĩ mình bị cảm lạnh rồi. Tôi thấy rất mệt.",
+              dap_ph: "Dét, Ai thinh Ai khót ơ khâu. Ai phi-u vé-ri thai-ợt."
+            },
+            {
+              name: "Tình huống 3: Đau bụng & Tiêu hóa",
+              hoi_en: "Where does it hurt?",
+              hoi_vi: "Bạn bị đau ở chỗ nào?",
+              hoi_ph: "Oe đơ-sơ ít hớt?",
+              dap_en: "I have a stomachache after eating seafood.",
+              dap_vi: "Tôi bị đau bụng sau khi ăn hải sản.",
+              dap_ph: "Ai hạp ơ x-tăm-mắc-êk áp-tờ ít-ting xi-phút."
+            },
+            {
+              name: "Tình huống 4: Thời gian phát bệnh",
+              hoi_en: "How long have you felt like this?",
+              hoi_vi: "Bạn bị như thế này bao lâu rồi?",
+              hoi_ph: "Hao long hạp du pheo lai dít?",
+              dap_en: "For about two days since yesterday morning.",
+              dap_vi: "Khoảng hai ngày rồi, từ sáng hôm qua ạ.",
+              dap_ph: "Phơ ơ-bao tu đây-sơ xin dét-x-tờ-đây mo-ning."
+            },
+            {
+              name: "Tình huống 5: Bệnh mãn tính - Huyết áp & Tiểu đường",
+              hoi_en: "Do you have any medical conditions?",
+              hoi_vi: "Bạn có bệnh lý nền nào không?",
+              hoi_ph: "Đu du hạp é-ni mé-đi-cồ khơn-đí-sừn-sơ?",
+              dap_en: "I have high blood pressure and mild diabetes.",
+              dap_vi: "Tôi bị bệnh cao huyết áp và tiểu đường nhẹ.",
+              dap_ph: "Ai hạp hai bờ-lắt pré-sờ ẻn mai đai-ơ-bí-tịt."
+            },
+            {
+              name: "Tình huống 6: Dị ứng thuốc",
+              hoi_en: "Are you allergic to any medicine?",
+              hoi_vi: "Bạn có bị dị ứng với loại thuốc nào không?",
+              hoi_ph: "A du ơ-lơ-jịch tu é-ni mé-đi-xừn?",
+              dap_en: "No, I have no drug allergies.",
+              dap_vi: "Không, tôi không bị dị ứng thuốc nào cả.",
+              dap_ph: "Nô, Ai hạp nô đờ-rắc á-lơ-ji-sơ."
+            },
+            {
+              name: "Tình huống 7: Đau răng & Xương khớp",
+              hoi_en: "What is wrong with your back and teeth?",
+              hoi_vi: "Lưng và răng của bạn bị làm sao vậy?",
+              hoi_ph: "Oát i-sơ rong oít dơ béc ẻn tít?",
+              dap_en: "I have a terrible toothache and back pain.",
+              dap_vi: "Tôi bị đau răng dữ dội và đau lưng.",
+              dap_ph: "Ai hạp ơ té-ri-bồ tút-thêk ẻn béc pên."
+            },
+            {
+              name: "Tình huống 8: Đơn thuốc & Cách dùng",
+              hoi_en: "How should I take this medicine?",
+              hoi_vi: "Tôi nên uống thuốc này như thế nào ạ?",
+              hoi_ph: "Hao sút Ai thêk dít mé-đi-xừn?",
+              dap_en: "Take two pills twice a day after meals.",
+              dap_vi: "Uống hai viên mỗi lần, ngày hai lần sau bữa ăn.",
+              dap_ph: "Thêk tu piu-sơ thoai ơ đây áp-tờ miu-sơ."
+            }
+          ]
+        },
+        q_i: {
+          label: "i. ĐI TAXI (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "Excuse me, can you take me to the city center?",
+              hoi_vi: "Xin lỗi, bạn có thể chở tôi đến trung tâm thành phố không?",
+              hoi_ph: "Ích-x-kiu mi, khăn du thêk mi tu đơ xi-ti xen-tờ?",
+              dap_en: "Sure, please get in the car.",
+              dap_vi: "Chắc chắn rồi, mời bạn lên xe.",
+              dap_ph: "Sua, phli-sơ ghét in đơ kha."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "Are you my Grab driver? My name is Quang.",
+              hoi_vi: "Bạn có phải tài xế Grab của tôi không? Tên tôi là Quảng.",
+              hoi_ph: "A du mai Gráp đờ-rai-vờ? Mai nêm i-sơ Quảng.",
+              dap_en: "Yes, I am. Please put on your seatbelt.",
+              dap_vi: "Vâng, đúng là tôi. Bạn vui lòng thắt dây an toàn nhé.",
+              dap_ph: "Dét, Ai am. Phli-sơ phút on dơ xít-beo."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "How much does it cost to the airport?",
+              hoi_vi: "Đi ra sân bay hết bao nhiêu tiền vậy?",
+              hoi_ph: "Hao mạt đơ-sơ ít khót tu đi e-pót?",
+              dap_en: "It is about fifteen dollars by meter.",
+              dap_vi: "Khoảng 15 đô la tính theo đồng hồ ạ.",
+              dap_ph: "Ít i-sơ ơ-bao phíp-tin đo-lờ-sơ bai mí-tờ."
+            }
+          ]
+        },
+        q_k: {
+          label: "k. Ở TIỆM THUỐC TÂY (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Đau đầu và Đau họng",
+              hoi_en: "Hello, I have a headache and a sore throat.",
+              hoi_vi: "Xin chào, tôi bị đau đầu và đau họng.",
+              hoi_ph: "Hê-lô, Ai hạp ơ hét-đếk ẻn ơ xo thờ-rốt.",
+              dap_en: "You should take these painkillers after meals.",
+              dap_vi: "Bạn nên uống thuốc giảm đau này sau bữa ăn.",
+              dap_ph: "Du sút thêk đi-sơ pên-kiu-lờ-sơ áp-tờ miu-sơ."
+            },
+            {
+              name: "Tình huống 2: Đau bụng",
+              hoi_en: "Do you have any medicine for stomachache?",
+              hoi_vi: "Bạn có thuốc trị đau bụng không?",
+              hoi_ph: "Đu du hạp é-ni mé-đi-xìn phơ x-tăm-mặc-ếk?",
+              dap_en: "Yes, take two tablets twice a day.",
+              dap_vi: "Có ạ, bạn uống 2 viên mỗi ngày 2 lần nhé.",
+              dap_ph: "Dét, thêk tu táp-lịt thoai ơ đây."
+            },
+            {
+              name: "Tình huống 3: Băng cá nhân và ít Vitamin",
+              hoi_en: "Can I buy a box of bandages and some vitamins?",
+              hoi_vi: "Tôi có thể mua một hộp băng cá nhân và ít vitamin không?",
+              hoi_ph: "Khăn Ai bai ơ bóc ó-vơ ben-địt-jịt ẻn xăm vai-ta-min-sơ?",
+              dap_en: "Here you are. That will be ten dollars.",
+              dap_vi: "Của bạn đây ạ. Tổng cộng hết 10 đô la.",
+              dap_ph: "Hia du a. Đét uynh bi ten đo-lờ-sơ."
+            }
+          ]
+        },
+        q_l: {
+          label: "l. Ở TIỆM HỚT TÓC (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "I would like a haircut and a shampoo, please.",
+              hoi_vi: "Tôi muốn cắt tóc và gội đầu ạ.",
+              hoi_ph: "Ai uốt lai ơ he-khắt ẻn ơ sam-pu, phli-sơ.",
+              dap_en: "Sure, please have a seat right here.",
+              dap_vi: "Vâng, mời bạn ngồi vào ghế này ạ.",
+              dap_ph: "Sua, phli-sơ hạp ơ xít rai hia."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "How would you like your hair cut?",
+              hoi_vi: "Bạn muốn cắt tóc kiểu như thế nào?",
+              hoi_ph: "Hao uốt du lai dơ he khắt?",
+              dap_en: "Just trim it a little bit on the sides.",
+              dap_vi: "Chỉ cần tỉa ngắn một chút ở hai bên thôi.",
+              dap_ph: "Jớt trim ít ơ lít-tồ bít on đơ xai-sơ."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Please do not cut it too short.",
+              hoi_vi: "Làm ơn đừng cắt ngắn quá nhé.",
+              hoi_ph: "Phli-sơ đu nót khắt ít tu xót.",
+              dap_en: "Do not worry, I will keep it natural.",
+              dap_vi: "Đừng lo, tôi sẽ giữ độ dài tự nhiên cho bạn.",
+              dap_ph: "Đu nót uơ-ri, Ai uynh kíp ít ná-chơ-rồ."
+            }
+          ]
+        },
+        q_m: {
+          label: "m. Ở HẢI QUAN (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "May I see your passport and boarding pass?",
+              hoi_vi: "Tôi có thể xem hộ chiếu và thẻ lên máy bay của bạn không?",
+              hoi_ph: "Mây Ai xi dơ pát-x-pót ẻn bo-đing pát?",
+              dap_en: "Here you go, officer.",
+              dap_vi: "Của tôi đây ạ, thưa cán bộ hải quan.",
+              dap_ph: "Hia du gô, óp-phi-xờ."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "What is the purpose of your visit?",
+              hoi_vi: "Mục đích chuyến đi của bạn là gì?",
+              hoi_ph: "Oát i-sơ đơ pơ-pợt ó-vơ dơ ví-dịt?",
+              dap_en: "I am here for sightseeing and vacation.",
+              dap_vi: "Tôi đến đây để tham quan và nghỉ dưỡng.",
+              dap_ph: "Ai am hia phơ xai-xi-ing ẻn vơ-khây-sừn."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Do you have anything to declare?",
+              hoi_vi: "Bạn có đồ gì cần khai báo hải quan không?",
+              hoi_ph: "Đu du hạp é-ni-thing tu đi-cờ-le?",
+              dap_en: "No, I only have personal belongings.",
+              dap_vi: "Không, tôi chỉ có hành lý cá nhân thôi ạ.",
+              dap_ph: "Nô, Ai ôn-li hạp pơ-xừn-nồ bi-long-ing-sơ."
+            }
+          ]
+        },
+        q_n: {
+          label: "n. THỨC ĂN NHANH (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "Hi, can I get a cheeseburger and large fries?",
+              hoi_vi: "Chào bạn, cho tôi một bánh mì kẹp phô mai và khoai tây chiên cỡ lớn?",
+              hoi_ph: "Hai, khăn Ai ghét ơ chi-bơ-gờ ẻn lát phrai-sơ?",
+              dap_en: "Would you like a drink with that?",
+              dap_vi: "Bạn có muốn gọi thêm đồ uống kèm theo không?",
+              dap_ph: "Uốt du lai ơ đờ-rinh oít đét?"
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "For here or to go?",
+              hoi_vi: "Bạn dùng tại quán hay mang đi?",
+              hoi_ph: "Phơ hia o tu gô?",
+              dap_en: "To go, please. Can I have extra ketchup?",
+              dap_vi: "Cho tôi mang đi nhé. Cho tôi xin thêm tương cà chua.",
+              dap_ph: "Tu gô, phli-sơ. Khăn Ai hạp ích-x-tra két-chắp?"
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "How long will my order take?",
+              hoi_vi: "Món của tôi mất khoảng bao lâu thì xong?",
+              hoi_ph: "Hao long uynh mai o-đờ thêk?",
+              dap_en: "It will be ready in five minutes.",
+              dap_vi: "Sẽ xong sau 5 phút nữa ạ.",
+              dap_ph: "Ít uynh bi ré-đi in phai mí-nịt."
+            }
+          ]
+        },
+        q_o: {
+          label: "o. QUÁN CÀ PHÊ (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "Good morning! What would you like to drink?",
+              hoi_vi: "Chào buổi sáng! Bạn muốn uống gì ạ?",
+              hoi_ph: "Gút mo-ning! Oát uốt du lai tu đờ-rinh?",
+              dap_en: "I would like an iced milk coffee, please.",
+              dap_vi: "Cho tôi một ly cà phê sữa đá nhé.",
+              dap_ph: "Ai uốt lai ẻn ai-sơ miu cóp-phi, phli-sơ."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "Would you like less sugar and less ice?",
+              hoi_vi: "Bạn có muốn ít đường và ít đá không?",
+              hoi_ph: "Uốt du lai lét su-gờ ẻn lét ai-sơ?",
+              dap_en: "Yes, less sugar please.",
+              dap_vi: "Vâng, cho tôi ít đường nhé.",
+              dap_ph: "Dét, lét su-gờ phli-sơ."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Do you have fresh orange juice or smoothie?",
+              hoi_vi: "Quán có nước cam tươi hay sinh tố không?",
+              hoi_ph: "Đu du hạp phrét o-rình ju-sơ o x-mút-thi?",
+              dap_en: "Yes, our mango smoothie is very delicious.",
+              dap_vi: "Có ạ, món sinh tố xoài của quán rất ngon.",
+              dap_ph: "Dét, ao-ờ mang-gô x-mút-thi i-sơ vé-ri đi-lí-xợt."
+            }
+          ]
+        },
+        q_p: {
+          label: "p. RẠP CHIẾU PHIM (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "Two tickets for the action movie at 7 PM, please.",
+              hoi_vi: "Cho tôi 2 vé xem phim hành động lúc 7 giờ tối nhé.",
+              hoi_ph: "Tu tík-kịt phơ đi ác-sừn mu-vi ắt xe-vừn pi-em, phli-sơ.",
+              dap_en: "Which row would you like to sit in?",
+              dap_vi: "Bạn muốn ngồi ở hàng ghế nào ạ?",
+              dap_ph: "Uých râu uốt du lai tu xít in?"
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "I prefer seats in the middle of the theater.",
+              hoi_vi: "Tôi thích ngồi ở hàng ghế giữa rạp chiếu phim.",
+              hoi_ph: "Ai pri-phơ xít-sơ in đơ mít-đồ ó-vơ đơ thia-tờ.",
+              dap_en: "Here are your tickets and popcorn.",
+              dap_vi: "Vé và bắp rang bơ của bạn đây ạ.",
+              dap_ph: "Hia a dơ tík-kịt ẻn póp-con."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "What time does the live music concert start?",
+              hoi_vi: "Buổi hòa nhạc trực tiếp bắt đầu lúc mấy giờ?",
+              hoi_ph: "Oát tham đơ-sơ đơ lai miu-gịch con-xợt x-tát?",
+              dap_en: "It starts at eight o'clock tonight.",
+              dap_vi: "Chương trình bắt đầu lúc 8 giờ tối nay ạ.",
+              dap_ph: "Ít x-tát ắt ết ơ-cờ-lóc tu-nai."
+            }
+          ]
+        },
+        q_q: {
+          label: "q. PHÒNG TRIỂN LÃM (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "How much is the entrance ticket to the art gallery?",
+              hoi_vi: "Vé vào cổng phòng triển lãm tranh là bao nhiêu?",
+              hoi_ph: "Hao mạt i-sơ đi en-trừn tík-kịt tu đi át ga-lơ-ri?",
+              dap_en: "Admission is free for all visitors today.",
+              dap_vi: "Hôm nay miễn phí vé vào cửa cho tất cả khách tham quan.",
+              dap_ph: "Ợt-mít-sừn i-sơ phri phơ on ví-di-tờ-sơ tu-đây."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "Am I allowed to take photos of the paintings?",
+              hoi_vi: "Tôi có được phép chụp ảnh các bức tranh không?",
+              hoi_ph: "Am Ai ơ-lao tu thêk phâu-tâu-sơ ó-vơ đơ pên-ting-sơ?",
+              dap_en: "Yes, but please turn off your flash.",
+              dap_vi: "Được ạ, nhưng vui lòng tắt đèn flash nhé.",
+              dap_ph: "Dét, bớt phli-sơ tơn óp dơ phờ-lát."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Who painted this beautiful landscape?",
+              hoi_vi: "Ai đã vẽ bức tranh phong cảnh tuyệt đẹp này vậy?",
+              hoi_ph: "Hu pên-tịt đít biu-ti-phun len-x-kếp?",
+              dap_en: "It was painted by a famous Vietnamese artist.",
+              dap_vi: "Nó được vẽ bởi một họa sĩ nổi tiếng người Việt Nam.",
+              dap_ph: "Ít uơ-sơ pên-tịt bai ơ phây-mợt Viết-nam-mi át-tít."
+            }
+          ]
+        },
+        q_r: {
+          label: "r. Ở TIỆM ĐỒ CỔ (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "How old is this ceramic vase?",
+              hoi_vi: "Chiếc bình gốm cổ này có tuổi đời bao lâu rồi?",
+              hoi_ph: "Hao ô-đờ i-sơ đít xơ-ra-mịch vây-sơ?",
+              dap_en: "It is over one hundred years old.",
+              dap_vi: "Nó đã hơn một trăm năm tuổi rồi ạ.",
+              dap_ph: "Ít i-sơ ô-vờ oăn hăn-đờ-rịt dia-sơ ô-đờ."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "Is this antique watch still working?",
+              hoi_vi: "Chiếc đồng hồ cổ này vẫn còn chạy tốt chứ?",
+              hoi_ph: "I-sơ đít an-tíc oát x-tiu uơ-king?",
+              dap_en: "Yes, it is authentic and works very well.",
+              dap_vi: "Vâng, đây là đồ thật nguyên bản và chạy rất chuẩn.",
+              dap_ph: "Dét, ít i-sơ o-then-tịch ẻn uơk-sơ vé-ri oeo."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Can you lower the price a little for this coin?",
+              hoi_vi: "Bạn có thể bớt giá một chút cho đồng xu cổ này không?",
+              hoi_ph: "Khăn du lâu-ờ đơ prai ơ lít-tồ phơ đít coin?",
+              dap_en: "I can give you a special collector price.",
+              dap_vi: "Tôi có thể để cho bạn mức giá ưu đãi dành cho người sưu tầm.",
+              dap_ph: "Ai khăn gíp du ơ x-pé-sồ khơ-léc-tờ prai."
+            }
+          ]
+        },
+        q_s: {
+          label: "s. HOẠT ĐỘNG TỪ THIỆN (3 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1:",
+              hoi_en: "I would like to donate some clothes and books.",
+              hoi_vi: "Tôi muốn quyên góp một ít quần áo và sách vở.",
+              hoi_ph: "Ai uốt lai tu đâu-nết xăm cờ-lâu-sơ ẻn búc-sơ.",
+              dap_en: "Thank you so much for your kind heart.",
+              dap_vi: "Cảm ơn tấm lòng nhân ái của bạn rất nhiều.",
+              dap_ph: "Thẻnk du xô mạt phơ dơ khai hát."
+            },
+            {
+              name: "Tình huống 2:",
+              hoi_en: "How can I join this volunteer program?",
+              hoi_vi: "Làm thế nào để tôi tham gia chương trình tình nguyện này?",
+              hoi_ph: "Hao khăn Ai joi đít vo-lừn-tia prâu-gram?",
+              dap_en: "You can fill out this registration form.",
+              dap_vi: "Bạn có thể điền thông tin vào phiếu đăng ký này ạ.",
+              dap_ph: "Du khăn phiu ao đít re-jít-x-trây-sừn phom."
+            },
+            {
+              name: "Tình huống 3:",
+              hoi_en: "Where will the charity funds go?",
+              hoi_vi: "Số tiền từ thiện này sẽ được chuyển đến đâu?",
+              hoi_ph: "Oe uynh đơ cha-ri-ti phăn-sơ gô?",
+              dap_en: "All money goes to help poor children go to school.",
+              dap_vi: "Toàn bộ số tiền sẽ dùng để giúp trẻ em nghèo đến trường.",
+              dap_ph: "On măn-ni gô-sơ tu hép pua chìu-đrơn gô tu x-kun."
+            }
+          ]
+        },
+        q_t: {
+          label: "t. BUỔI DẠY TIẾNG ANH (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Bắt đầu tiết học",
+              hoi_en: "Good morning class! Are you ready for our English lesson today?",
+              hoi_vi: "Chào buổi sáng cả lớp! Các em đã sẵn sàng cho bài học tiếng Anh hôm nay chưa?",
+              hoi_ph: "Gút mo-ning cờ-lát! A du ré-đi phơ ao-ờ In-glìch lét-sừn tu-đây?",
+              dap_en: "Good morning teacher! Yes, we are ready.",
+              dap_vi: "Chào buổi sáng thầy/cô ạ! Vâng, chúng em đã sẵn sàng rồi ạ.",
+              dap_ph: "Gút mo-ning tí-chờ! Dét, wi a ré-đi."
+            },
+            {
+              name: "Tình huống 2: Kiểm tra bài cũ",
+              hoi_en: "Did everyone finish your homework last night?",
+              hoi_vi: "Tối qua tất cả các em đã làm xong bài tập về nhà chưa?",
+              hoi_ph: "Đít é-vơ-ri-oăn phi-nít dơ hôm-uớc lát nai?",
+              dap_en: "Yes, I finished all the exercises in the workbook.",
+              dap_vi: "Dạ rồi ạ, em đã làm xong toàn bộ bài tập trong sách bài tập.",
+              dap_ph: "Dét, Ai phi-nít on đi éc-xơ-xai-sơ in đơ uớc-búc."
+            },
+            {
+              name: "Tình huống 3: Luyện phát âm",
+              hoi_en: "Please listen carefully and repeat after me.",
+              hoi_vi: "Các em hãy lắng nghe thật kỹ và lặp lại theo thầy/cô nhé.",
+              hoi_ph: "Phli-sơ lís-xừn khe-phun-li ẻn ri-pít áp-tờ mi.",
+              dap_en: "Teacher, could you pronounce that word one more time?",
+              dap_vi: "Thưa thầy/cô, thầy/cô có thể phát âm lại từ đó thêm một lần nữa được không ạ?",
+              dap_ph: "Tí-chờ, khụt du pờ-rơ-nao đét uớt oăn mo tham?"
+            },
+            {
+              name: "Tình huống 4: Giải thích từ vựng",
+              hoi_en: "Do you understand the meaning of this new word?",
+              hoi_vi: "Các em có hiểu nghĩa của từ mới này không?",
+              hoi_ph: "Đu du ăn-đơ-x-ten đơ mi-ning ó-vờ đít niu uớt?",
+              dap_en: "Not really. Could you give us an example sentence?",
+              dap_vi: "Chưa rõ lắm ạ. Thầy/cô có thể cho chúng em một câu ví dụ được không ạ?",
+              dap_ph: "Nót ria-li. Khụt du gíp ớt ən íc-xam-pồ xen-từn?"
+            },
+            {
+              name: "Tình huống 5: Khuyến khích phát biểu",
+              hoi_en: "Who wants to volunteer to read this paragraph aloud?",
+              hoi_vi: "Bạn nào muốn xung phong đọc to đoạn văn này lên nào?",
+              hoi_ph: "Hu oăn-sơ tu vo-lừn-tia tu rít đít pa-rơ-gờ-ráp ơ-lao?",
+              dap_en: "Let me try! I have practiced reading it at home.",
+              dap_vi: "Để em thử ạ! Em đã luyện đọc đoạn này ở nhà rồi ạ.",
+              dap_ph: "Lét mi trai! Ai hạp pờ-rác-tít rít-đing ít ắt hôm."
+            },
+            {
+              name: "Tình huống 6: Kết thúc buổi học",
+              hoi_en: "Great job today! Remember to practice speaking every day.",
+              hoi_vi: "Hôm nay các em làm tốt lắm! Hãy nhớ luyện nói tiếng Anh mỗi ngày nhé.",
+              hoi_ph: "Gờ-rết jóp tu-đây! Ri-mem-bơ tu pờ-rác-tít x-pík-king é-vơ-ri đây.",
+              dap_en: "Thank you teacher! See you in the next class.",
+              dap_vi: "Chúng em cảm ơn thầy/cô ạ! Hẹn gặp lại thầy/cô vào buổi học tới ạ.",
+              dap_ph: "Thẻnk du tí-chờ! Xi du in đơ nếk-x-tờ cờ-lát."
+            }
+          ]
+        },
+        q_u: {
+          label: "u. ĐI CHỢ MUA HẢI SẢN & RAU CỦ (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Hỏi giá tôm tươi",
+              hoi_en: "How much is one kilogram of fresh shrimp?",
+              hoi_vi: "Một ký tôm tươi giá bao nhiêu tiền vậy cô/chú?",
+              hoi_ph: "Hao mạt i-sơ oăn ki-lô-gờ-ram ó-vờ phrét x-rim?",
+              dap_en: "It is ten dollars a kilo. They were just caught this morning.",
+              dap_vi: "Mười đô la một ký cháu ơi. Tôm mới đánh bắt sáng nay đấy.",
+              dap_ph: "Ít i-sơ ten đo-lờ-sơ ơ ki-lô. Đây uơ jớt khót đít mo-ning."
+            },
+            {
+              name: "Tình huống 2: Chọn cua biển",
+              hoi_en: "Are these sea crabs fresh and full of meat?",
+              hoi_vi: "Mấy con cua biển này có tươi và chắc thịt không ạ?",
+              hoi_ph: "A đi-sơ xi cờ-ráp-sơ phrét ẻn phun ó-vờ mít?",
+              dap_en: "Yes, they are still alive and very heavy.",
+              dap_vi: "Tươi chứ, chúng vẫn còn sống và rất nặng tay đây này.",
+              dap_ph: "Dét, đây a x-tiu ơ-lai ẻn vé-ri he-vi."
+            },
+            {
+              name: "Tình huống 3: Nhờ làm sạch cá",
+              hoi_en: "I will take this squid and two fish. Can you clean them for me?",
+              hoi_vi: "Tôi lấy con mực này và hai con cá. Cô làm sạch giúp tôi được không?",
+              hoi_ph: "Ai uynh thêk đít x-quít ẻn tu phít. Khăn du cờ-lin đem phơ mi?",
+              dap_en: "Sure! I will scale and gut the fish right away.",
+              dap_vi: "Được chứ! Cô sẽ đánh vảy và làm ruột cá ngay đây.",
+              dap_ph: "Sua! Ai uynh x-kêu ẻn gắt đơ phít rai ơ-uây."
+            },
+            {
+              name: "Tình huống 4: Mua rau củ sạch",
+              hoi_en: "Do you have organic tomatoes and green vegetables?",
+              hoi_vi: "Quầy mình có cà chua hữu cơ và rau xanh không ạ?",
+              hoi_ph: "Đu du hạp o-ga-nịch tơ-mây-tâu-sơ ẻn gờ-rin vét-jơ-tơ-bồ-sơ?",
+              dap_en: "Yes, everything here is fresh from our local farm.",
+              dap_vi: "Có chứ, tất cả rau củ ở đây đều mới hái từ vườn nhà đấy.",
+              dap_ph: "Dét, é-vơ-ri-thing hia i-sơ phrét phrơm ao-ờ lâu-cồ pham."
+            },
+            {
+              name: "Tình huống 5: Mua trái cây",
+              hoi_en: "How much are these sweet mangoes? Can I taste a piece?",
+              hoi_vi: "Xoài ngọt này bán bao nhiêu một ký vậy? Tôi ăn thử một miếng được không?",
+              hoi_ph: "Hao mạt a đi-sơ x-uýt mang-gâu-sơ? Khăn Ai thết-x-tờ ơ pít?",
+              dap_en: "Please go ahead! They are super sweet and only three dollars a kilo.",
+              dap_vi: "Mời bạn thử tự nhiên! Xoài ngọt lịm luôn, chỉ 3 đô la một ký thôi.",
+              dap_ph: "Phli-sơ gô ơ-hét! Đây a xu-pơ x-uýt ẻn ôn-li thờ-ri đo-lờ-sơ ơ ki-lô."
+            },
+            {
+              name: "Tình huống 6: Tính tổng tiền & Trả giá",
+              hoi_en: "How much is everything altogether? Can you give me a small discount?",
+              hoi_vi: "Tất cả của tôi hết bao nhiêu tiền vậy? Cô bớt cho tôi một chút được không?",
+              hoi_ph: "Hao mạt i-sơ é-vơ-ri-thing on-tu-ge-đờ? Khăn du gíp mi ơ x-mon đít-x-cao?",
+              dap_en: "Your total is twenty-two dollars. You can just pay twenty dollars.",
+              dap_vi: "Tổng cộng của cháu là 22 đô. Cháu trả tròn 20 đô thôi nhé.",
+              dap_ph: "Dơ thâu-tồ i-sơ thoen-ti tu đo-lờ-sơ. Du khăn jớt pây thoen-ti đo-lờ-sơ."
+            }
+          ]
+        },
+        q_v: {
+          label: "v. THĂM BỆNH Ở BỆNH VIỆN (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Hỏi quầy lễ tân tìm phòng bệnh",
+              hoi_en: "Excuse me, could you tell me which room Mr. Nam is staying in?",
+              hoi_vi: "Xin lỗi, vui lòng cho tôi hỏi ông Nam đang nằm điều trị ở phòng nào ạ?",
+              hoi_ph: "Ích-x-kiu mi, khụt du theo mi uých rum Mít-tơ Nam i-sơ x-tây-ing in?",
+              dap_en: "He is in room 305 on the third floor. Take the elevator on your left.",
+              dap_vi: "Ông ấy ở phòng 305 trên tầng 3 ạ. Bạn đi thang máy ở phía bên trái nhé.",
+              dap_ph: "Hi i-sơ in rum thờ-ri âu phai on đơ thớt phờ-lo. Thêk đi e-lơ-vây-tờ on dơ lép."
+            },
+            {
+              name: "Tình huống 2: Hỏi giờ thăm bệnh",
+              hoi_en: "What are the visiting hours at this hospital?",
+              hoi_vi: "Giờ quy định thăm bệnh nhân ở bệnh viện này là mấy giờ ạ?",
+              hoi_ph: "Oát a đơ ví-di-ting ao-ờ-sơ ắt đít hót-x-pi-tồ?",
+              dap_en: "Visiting hours are from 4 PM to 7 PM every day.",
+              dap_vi: "Giờ thăm bệnh là từ 4 giờ chiều đến 7 giờ tối hàng ngày ạ.",
+              dap_ph: "Ví-di-ting ao-ờ-sơ a phrơm pho pi-em tu xe-vừn pi-em é-vơ-ri đây."
+            },
+            {
+              name: "Tình huống 3: Hỏi thăm sức khỏe người bệnh",
+              hoi_en: "How are you feeling today? Are you in much pain?",
+              hoi_vi: "Hôm nay bạn cảm thấy trong người thế nào rồi? Có còn đau nhiều không?",
+              hoi_ph: "Hao a du phi-ling tu-đây? A du in mạt pên?",
+              dap_en: "Thank you for coming. I feel much better than yesterday.",
+              dap_vi: "Cảm ơn bạn đã đến thăm. Tôi thấy đỡ hơn hôm qua nhiều rồi.",
+              dap_ph: "Thẻnk du phơ khăm-ming. Ai phiu mạt bét-tờ đan dét-x-tờ-đây."
+            },
+            {
+              name: "Tình huống 4: Tặng quà thăm bệnh",
+              hoi_en: "I brought you some fresh fruit and flowers. Hope you like them.",
+              hoi_vi: "Tôi có mang ít trái cây tươi và hoa vào cho bạn đây. Hy vọng bạn thích.",
+              hoi_ph: "Ai bờ-rót du xăm phrét phờ-rút ẻn phờ-lao-ờ-sơ. Hốp du lai đem.",
+              dap_en: "That is so thoughtful of you! You really did not have to.",
+              dap_vi: "Bạn thật chu đáo quá! Bạn không cần phải khách sáo thế đâu.",
+              dap_ph: "Đét i-sơ xô thót-phun ó-vờ du! Du ria-li đít nót hạp tu."
+            },
+            {
+              name: "Tình huống 5: Hỏi ý kiến bác sĩ",
+              hoi_en: "Doctor, when can my friend be discharged from the hospital?",
+              hoi_vi: "Thưa bác sĩ, khi nào thì bạn tôi có thể xuất viện được ạ?",
+              hoi_ph: "Đóc-tờ, oen khăn mai phờ-ren bi đít-x-chạt phrơm đơ hót-x-pi-tồ?",
+              dap_en: "If the test results are good, he can go home this Friday.",
+              dap_vi: "Nếu kết quả xét nghiệm tốt, anh ấy có thể về nhà vào thứ Sáu này.",
+              dap_ph: "Íp đơ thét ri-dắt a gút, hi khăn gô hôm đít Phờ-rai-đây."
+            },
+            {
+              name: "Tình huống 6: Chào tạm biệt & Chúc mau khỏe",
+              hoi_en: "Please get plenty of rest. I wish you a speedy recovery!",
+              hoi_vi: "Bạn hãy nghỉ ngơi thật nhiều nhé. Chúc bạn mau chóng bình phục!",
+              hoi_ph: "Phli-sơ ghét pờ-len-ti ó-vờ rét. Ai uýt du ơ x-pí-đi ri-khă-vơ-ri!",
+              dap_en: "Thanks a lot for visiting me. Have a safe trip home.",
+              dap_vi: "Cảm ơn bạn rất nhiều vì đã vào thăm tôi. Bạn về cẩn thận nhé.",
+              dap_ph: "Thẻnk-sơ ơ lót phơ ví-di-ting mi. Hạp ơ xếp trip hôm."
+            }
+          ]
+        },
+        q_w: {
+          label: "w. HỎI ĐƯỜNG BẰNG GOOGLE MAPS (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Xác định vị trí hiện tại",
+              hoi_en: "Excuse me, could you show me where we are on Google Maps?",
+              hoi_vi: "Xin lỗi, bạn có thể chỉ giúp tôi vị trí hiện tại của chúng ta trên Google Maps không?",
+              hoi_ph: "Ích-x-kiu mi, khụt du xâu mi oe wi a on Gu-gồ Máp-sơ?",
+              dap_en: "Sure, the blue dot here shows we are right next to the central park.",
+              dap_vi: "Được chứ, chấm xanh ở đây cho thấy chúng ta đang đứng ngay cạnh công viên trung tâm.",
+              dap_ph: "Sua, đơ bờ-lu đốt hia xâu-sơ wi a rai nếk-x-tờ tu đơ xen-trồ pác."
+            },
+            {
+              name: "Tình huống 2: Kiểm tra hướng đi bộ",
+              hoi_en: "Google Maps says walk north, but I am not sure which way that is.",
+              hoi_vi: "Google Maps chỉ đi về hướng Bắc, nhưng tôi không chắc là hướng nào.",
+              hoi_ph: "Gu-gồ Máp-sơ xây uốc nót, bớt Ai am nót sua uých uây đét i-sơ.",
+              dap_en: "Walk straight ahead down this street for about two hundred meters.",
+              dap_vi: "Bạn cứ đi thẳng về phía trước theo con đường này khoảng 200 mét nhé.",
+              dap_ph: "Uốc x-trết ơ-hét đao đít x-trít phơ ơ-bao tu hăn-đờ-rịt mí-tờ-sơ."
+            },
+            {
+              name: "Tình huống 3: Tìm lối vào địa điểm",
+              hoi_en: "The map says I have arrived, but I cannot see the museum entrance.",
+              hoi_vi: "Bản đồ báo tôi đã đến nơi rồi, nhưng tôi không thấy cổng vào bảo tàng đâu cả.",
+              hoi_ph: "Đơ máp xây Ai hạp ơ-rai-đờ, bớt Ai khăn nót xi đơ miu-di-ầm en-trừn.",
+              dap_en: "The main entrance is around the corner on the other side of the building.",
+              dap_vi: "Cổng chính nằm ở góc rẽ phía bên kia tòa nhà bạn ạ.",
+              dap_ph: "Đơ mên en-trừn i-sơ ơ-rao đơ kho-nờ on đi a-đờ xai ó-vơ đơ biu-đing."
+            },
+            {
+              name: "Tình huống 4: Ước tính thời gian di chuyển",
+              hoi_en: "How long does it take to get to the train station from here?",
+              hoi_vi: "Từ đây đi đến ga tàu hỏa mất khoảng bao lâu ạ?",
+              hoi_ph: "Hao long đơ-sơ ít thêk tu ghét tu đơ trên x-tây-sừn phrơm hia?",
+              dap_en: "It takes about ten minutes by taxi or twenty-five minutes on foot.",
+              dap_vi: "Đi taxi mất khoảng 10 phút hoặc đi bộ mất 25 phút ạ.",
+              dap_ph: "Ít thêk-sơ ơ-bao ten mí-nịt bai tác-xi o thoen-ti phai mí-nịt on phút."
+            },
+            {
+              name: "Tình huống 5: Tìm trạm xe buýt trên bản đồ",
+              hoi_en: "Which bus route should I take according to this navigation app?",
+              hoi_vi: "Theo ứng dụng chỉ đường này thì tôi nên bắt tuyến xe buýt số mấy?",
+              hoi_ph: "Uých bớt rút sút Ai thêk ơ-kho-đing tu đít na-vi-gây-sừn áp?",
+              dap_en: "You need to take Bus Number 15 from the stop across the road.",
+              dap_vi: "Bạn cần bắt xe buýt số 15 tại trạm đối diện bên kia đường.",
+              dap_ph: "Du nít tu thêk bớt năm-bơ phíp-tin phrơm đơ x-tóp ơ-cờ-rót đơ râu."
+            },
+            {
+              name: "Tình huống 6: Pin yếu & Xin chỉ đường trực tiếp",
+              hoi_en: "My phone battery is dead. Could you point me toward the night market?",
+              hoi_vi: "Điện thoại tôi hết pin mất rồi. Bạn có thể chỉ hướng đến chợ đêm giúp tôi không?",
+              hoi_ph: "Mai phôn bát-tơ-ri i-sơ đét. Khụt du poi mi tơ-uốt đơ nai ma-kịt?",
+              dap_en: "Go straight to the traffic lights, then turn right. You will see it immediately.",
+              dap_vi: "Bạn đi thẳng tới đèn giao thông rồi rẽ phải. Bạn sẽ thấy chợ ngay lập tức.",
+              dap_ph: "Gô x-trết tu đơ tra-phịch lai-sơ, đen tơn rai. Du uynh xi ít i-mi-đi-ợt-li."
+            }
+          ]
+        },
+        q_x: {
+          label: "x. ĐI NGÂN HÀNG & ĐỔI NGOẠI TỆ (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Đổi tiền ngoại tệ",
+              hoi_en: "I would like to exchange five hundred US dollars into Vietnamese Dong.",
+              hoi_vi: "Tôi muốn đổi 500 đô la Mỹ sang tiền Việt Nam Đồng.",
+              hoi_ph: "Ai uốt lai tu íc-x-chên phai hăn-đờ-rịt Diu-ét đo-lờ-sơ in-tu Viết-nam-mi Đồng.",
+              dap_en: "Certainly. May I see your passport and check today's exchange rate?",
+              dap_vi: "Vâng ạ. Vui lòng cho tôi xem hộ chiếu của quý khách để làm thủ tục theo tỷ giá hôm nay.",
+              dap_ph: "Xơ-từn-li. Mây Ai xi dơ pát-x-pót ẻn chéc tu-đây íc-x-chên rết?"
+            },
+            {
+              name: "Tình huống 2: Hỏi tỷ giá hối đoái",
+              hoi_en: "What is the current exchange rate for Euros today?",
+              hoi_vi: "Tỷ giá đồng Euro hôm nay là bao nhiêu vậy ạ?",
+              hoi_ph: "Oát i-sơ đơ khơ-rừn íc-x-chên rết phơ Diu-râu-sơ tu-đây?",
+              dap_en: "You can see the updated rates displayed on the electronic board behind me.",
+              dap_vi: "Quý khách có thể xem tỷ giá cập nhật trên bảng điện tử phía sau tôi ạ.",
+              dap_ph: "Du khăn xi đi ắp-đết-tịt rết đít-x-pờ-lây on đi e-léc-tró-nịch bo bi-hai mi."
+            },
+            {
+              name: "Tình huống 3: Mở tài khoản ngân hàng",
+              hoi_en: "I would like to open a personal savings account.",
+              hoi_vi: "Tôi muốn mở một tài khoản tiết kiệm cá nhân.",
+              hoi_ph: "Ai uốt lai tu âu-pừn ơ pơ-xừn-nồ xây-ving ơ-khao.",
+              dap_en: "Please fill out this application form and provide your ID card.",
+              dap_vi: "Vui lòng điền vào mẫu đơn đăng ký này và xuất trình căn cước công dân ạ.",
+              dap_ph: "Phli-sơ phiu ao đít áp-pờ-li-khây-sừn phom ẻn pờ-rơ-vai dơ Ai-đi khạc."
+            },
+            {
+              name: "Tình huống 4: Chuyển tiền quốc tế",
+              hoi_en: "How long does an international wire transfer usually take?",
+              hoi_vi: "Chuyển tiền quốc tế thường mất bao lâu thì người nhận nhận được ạ?",
+              hoi_ph: "Hao long đơ-sơ ən in-tơ-ná-sừn-nồ oai tran-x-phơ diu-du-li thêk?",
+              dap_en: "It normally takes two to three business days to arrive.",
+              dap_vi: "Thông thường sẽ mất từ 2 đến 3 ngày làm việc tiền sẽ tới nơi ạ.",
+              dap_ph: "Ít no-mồ-li thêk tu tu thờ-ri bít-nís đây-sơ tu ơ-rai."
+            },
+            {
+              name: "Tình huống 5: Thẻ ATM bị nuốt / khóa",
+              hoi_en: "Excuse me, the ATM outside just swallowed my credit card!",
+              hoi_vi: "Xin lỗi, cây ATM bên ngoài vừa mới nuốt thẻ tín dụng của tôi rồi!",
+              hoi_ph: "Ích-x-kiu mi, đơ ây-ti-em ao-xai jớt x-oa-lâu mai cờ-ré-địt khạc!",
+              dap_en: "Do not worry. Please show me your ID so our staff can retrieve it for you.",
+              dap_vi: "Đừng lo lắng ạ. Vui lòng xuất trình giấy tờ tùy thân để nhân viên lấy thẻ lại giúp bạn.",
+              dap_ph: "Đu nót uơ-ri. Phli-sơ xâu mi dơ Ai-đi xâu ao-ờ x-táp khăn ri-tríp ít phơ du."
+            },
+            {
+              name: "Tình huống 6: Đổi tiền lẻ",
+              hoi_en: "Could you break this one-hundred-dollar bill into smaller notes?",
+              hoi_vi: "Bạn có thể đổi tờ 100 đô này ra các tờ tiền mệnh giá nhỏ hơn giúp tôi không?",
+              hoi_ph: "Khụt du bờ-rếk đít oăn hăn-đờ-rịt đo-lờ biu in-tu x-mon-lờ nốt-sơ?",
+              dap_en: "Sure, would you like twenty-dollar bills or ten-dollar bills?",
+              dap_vi: "Được ạ, quý khách muốn lấy tờ 20 đô hay tờ 10 đô ạ?",
+              dap_ph: "Sua, uốt du lai thoen-ti đo-lờ biu-sơ o ten đo-lờ biu-sơ?"
+            }
+          ]
+        },
+        q_y: {
+          label: "y. THUÊ XE & GẶP SỰ CỐ GIAO THÔNG (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Thuê xe máy / ô tô du lịch",
+              hoi_en: "How much does it cost to rent a motorbike for three days?",
+              hoi_vi: "Thuê một chiếc xe máy trong 3 ngày giá bao nhiêu tiền ạ?",
+              hoi_ph: "Hao mạt đơ-sơ ít khót tu ren ơ mâu-tơ-bai phơ thờ-ri đây-sơ?",
+              dap_en: "It is eight dollars per day, including two helmets and insurance.",
+              dap_vi: "Giá là 8 đô la mỗi ngày, đã bao gồm hai mũ bảo hiểm và bảo hiểm xe ạ.",
+              dap_ph: "Ít i-sơ ết đo-lờ-sơ pơ đây, in-cờ-lu-đing tu heo-mịt ẻn in-sua-rừn."
+            },
+            {
+              name: "Tình huống 2: Kiểm tra giấy tờ thuê xe",
+              hoi_en: "Do I need an international driving permit to rent a car here?",
+              hoi_vi: "Tôi có cần bằng lái xe quốc tế để thuê ô tô ở đây không?",
+              hoi_ph: "Đu Ai nít ən in-tơ-ná-sừn-nồ đờ-rai-ving pơ-mít tu ren ơ kha hia?",
+              dap_en: "Yes, we need to see your valid driving license and passport.",
+              dap_vi: "Vâng, chúng tôi cần kiểm tra bằng lái xe hợp lệ và hộ chiếu của bạn.",
+              dap_ph: "Dét, wi nít tu xi dơ va-lịt đờ-rai-ving lai-xừn ẻn pát-x-pót."
+            },
+            {
+              name: "Tình huống 3: Đổ xăng tại trạm xăng",
+              hoi_en: "Please fill up the tank with regular unleaded petrol.",
+              hoi_vi: "Làm ơn đổ đầy bình xăng loại thông thường giúp tôi.",
+              hoi_ph: "Phli-sơ phiu ắp đơ thanh oít ré-gyu-lờ ăn-lét-địt pé-trồ.",
+              dap_en: "No problem. That comes to twenty-five dollars in total.",
+              dap_vi: "Không vấn đề gì. Tổng cộng hết 25 đô la ạ.",
+              dap_ph: "Nô próp-lầm. Đét khăm-sơ tu thoen-ti phai đo-lờ-sơ in thâu-tồ."
+            },
+            {
+              name: "Tình huống 4: Xe bị thủng lốp",
+              hoi_en: "Excuse me, my car has a flat tire. Is there a repair shop nearby?",
+              hoi_vi: "Xin lỗi, xe tôi bị xịt lốp rồi. Gần đây có tiệm sửa xe nào không ạ?",
+              hoi_ph: "Ích-x-kiu mi, mai kha hát-sơ ơ phờ-lát thai-ờ. I-sơ đe ơ ri-pe xóp nia-bai?",
+              dap_en: "Yes, there is a garage just five hundred meters down this road.",
+              dap_vi: "Có đấy, có một gara sửa xe cách đây chỉ 500 mét theo đường này thôi.",
+              dap_ph: "Dét, đe i-sơ ơ ga-ra jớt phai hăn-đờ-rịt mí-tờ-sơ đao đít râu."
+            },
+            {
+              name: "Tình huống 5: Hỏi chỗ đỗ xe",
+              hoi_en: "Am I allowed to park my car in front of this building?",
+              hoi_vi: "Tôi có được phép đỗ xe ô tô ở phía trước tòa nhà này không?",
+              hoi_ph: "Am Ai ơ-lao tu pác mai kha in phờ-răn ó-vơ đít biu-đing?",
+              dap_en: "No, this is a no-parking zone. Please use the underground parking lot.",
+              dap_vi: "Không được ạ, đây là khu vực cấm đỗ xe. Vui lòng xuống hầm gửi xe nhé.",
+              dap_ph: "Nô, đít i-sơ ơ nô pác-king dôn. Phli-sơ du-sơ đi ăn-đơ-gờ-rao pác-king lót."
+            },
+            {
+              name: "Tình huống 6: Trả xe & Nhận lại tiền cọc",
+              hoi_en: "I am returning the car now. Everything is in good condition.",
+              hoi_vi: "Tôi đến trả xe đây. Mọi thứ đều nguyên vẹn và hoạt động tốt.",
+              hoi_ph: "Ai am ri-tơ-ning đơ kha nao. É-vơ-ri-thing i-sơ in gút khơn-đí-sừn.",
+              dap_en: "Let me do a quick check, and then I will refund your security deposit.",
+              dap_vi: "Để tôi kiểm tra nhanh qua một lượt rồi sẽ hoàn lại tiền đặt cọc cho bạn ngay.",
+              dap_ph: "Lét mi đu ơ quých chéc, ẻn đen Ai uynh ri-phăn dơ xơ-kiu-rơ-ti đi-pó-dịt."
+            }
+          ]
+        },
+        q_z: {
+          label: "z. ĐẶT VÉ MÁY BAY & THỦ TỤC BAY (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Đặt vé khứ hồi",
+              hoi_en: "I would like to book a round-trip ticket to Singapore next month.",
+              hoi_vi: "Tôi muốn đặt một vé khứ hồi đi Singapore vào tháng tới.",
+              hoi_ph: "Ai uốt lai tu búc ơ rao-tríp tík-kịt tu Xin-ga-po nếk-x-tờ măn.",
+              dap_en: "Would you prefer economy class or business class?",
+              dap_vi: "Quý khách muốn chọn hạng phổ thông hay hạng thương gia ạ?",
+              dap_ph: "Uốt du pri-phơ i-khó-nơ-mi cờ-lát o bít-nís cờ-lát?"
+            },
+            {
+              name: "Tình huống 2: Chọn chỗ ngồi trên máy bay",
+              hoi_en: "Can I have a window seat near the front of the plane?",
+              hoi_vi: "Tôi có thể chọn ghế cạnh cửa sổ ở gần phía đầu máy bay không?",
+              hoi_ph: "Khăn Ai hạp ơ uyn-đâu xít nia đơ phờ-răn ó-vơ đơ pờ-lên?",
+              dap_en: "Yes, seat 12A is available. I have reserved it for you.",
+              dap_vi: "Vâng, ghế 12A đang trống ạ. Tôi đã giữ chỗ đó cho quý khách rồi.",
+              dap_ph: "Dét, xít thoen-ti ây i-sơ ơ-vê-lơ-bồ. Ai hạp ri-dớp ít phơ du."
+            },
+            {
+              name: "Tình huống 3: Kiểm tra hành lý ký gửi",
+              hoi_en: "How many kilograms of checked baggage am I allowed?",
+              hoi_vi: "Tôi được phép mang theo bao nhiêu ký hành lý ký gửi ạ?",
+              hoi_ph: "Hao mé-ni ki-lô-gờ-ram ó-vơ chéc-tờ bág-gịt am Ai ơ-lao?",
+              dap_en: "Your ticket includes twenty-three kilograms of checked luggage.",
+              dap_vi: "Vé của quý khách bao gồm 23 ký hành lý ký gửi ạ.",
+              dap_ph: "Dơ tík-kịt in-cờ-lút thoen-ti thờ-ri ki-lô-gờ-ram ó-vơ chéc-tờ lắc-gịt."
+            },
+            {
+              name: "Tình huống 4: Đổi ngày bay",
+              hoi_en: "Is it possible to change my flight date to this Sunday?",
+              hoi_vi: "Tôi có thể đổi ngày bay sang Chủ Nhật tuần này được không?",
+              hoi_ph: "I-sơ ít pót-xơ-bồ tu chên mai phờ-lai đây tu đít Xăn-đây?",
+              dap_en: "Yes, there is a small change fee of thirty dollars.",
+              dap_vi: "Được ạ, sẽ có một khoản phí đổi vé nhỏ là 30 đô la.",
+              dap_ph: "Dét, đe i-sơ ơ x-mon chên phi ó-vơ thớt-ti đo-lờ-sơ."
+            },
+            {
+              name: "Tình huống 5: Quá cân hành lý tại quầy",
+              hoi_en: "Excuse me, your suitcase is three kilograms overweight.",
+              hoi_vi: "Xin lỗi quý khách, vali của quý khách bị quá cân 3 ký rồi ạ.",
+              hoi_ph: "Ích-x-kiu mi, dơ xút-khây i-sơ thờ-ri ki-lô-gờ-ram âu-vơ-uết.",
+              dap_en: "Let me take some heavy items out and put them in my backpack.",
+              dap_vi: "Để tôi lấy bớt vài món đồ nặng ra và bỏ vào ba lô xách tay nhé.",
+              dap_ph: "Lét mi thêk xăm he-vi ai-tầm ao ẻn phút đem in mai bác-pắc."
+            },
+            {
+              name: "Tình huống 6: Hỏi giờ lên máy bay",
+              hoi_en: "What time does boarding start and which gate is it?",
+              hoi_vi: "Mấy giờ bắt đầu lên máy bay và ở cửa số mấy vậy ạ?",
+              hoi_ph: "Oát tham đơ-sơ bo-đing x-tát ẻn uých ghết i-sơ ít?",
+              dap_en: "Boarding starts at 10:15 AM at Gate 8.",
+              dap_vi: "Lên máy bay lúc 10 giờ 15 phút sáng tại cửa số 8 ạ.",
+              dap_ph: "Bo-đing x-tát ắt ten phíp-tin ây-em ắt ghết ết."
+            }
+          ]
+        },
+        q_aa: {
+          label: "aa. PHỎNG VẤN XIN VIỆC (6 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Giới thiệu bản thân",
+              hoi_en: "Could you briefly tell me about yourself and your background?",
+              hoi_vi: "Bạn có thể giới thiệu ngắn gọn về bản thân và kinh nghiệm của mình không?",
+              hoi_ph: "Khụt du bờ-ríp-li theo mi ơ-bao dơ-xeo ẻn dơ bác-gờ-rao?",
+              dap_en: "I have five years of experience in sales and customer service.",
+              dap_vi: "Tôi có 5 năm kinh nghiệm trong lĩnh vực bán hàng và chăm sóc khách hàng.",
+              dap_ph: "Ai hạp phai dia-sơ ó-vơ íc-x-pia-ri-ừn in xêu-sơ ẻn khắt-x-tơ-mơ xơ-vịt."
+            },
+            {
+              name: "Tình huống 2: Điểm mạnh của bản thân",
+              hoi_en: "What do you consider your greatest professional strengths?",
+              hoi_vi: "Bạn đánh giá đâu là điểm mạnh lớn nhất trong công việc của mình?",
+              hoi_ph: "Oát đu du khơn-xi-đờ dơ gờ-rết-tít pờ-rơ-phét-sừn-nồ x-treng-thơ?",
+              dap_en: "I am a fast learner, well-organized, and work well under pressure.",
+              dap_vi: "Tôi học hỏi nhanh, làm việc có tổ chức và chịu được áp lực tốt.",
+              dap_ph: "Ai am ơ phát lơ-nờ, ueo o-gơ-nai-đờ, ẻn uớc ueo ăn-đờ pré-sờ."
+            },
+            {
+              name: "Tình huống 3: Lý do ứng tuyển",
+              hoi_en: "Why do you want to work for our company?",
+              hoi_vi: "Tại sao bạn lại muốn làm việc cho công ty chúng tôi?",
+              hoi_ph: "Oai đu du oăn tu uớc phơ ao-ờ khăm-pơ-ni?",
+              dap_en: "I admire your company's reputation and see great growth opportunities here.",
+              dap_vi: "Tôi ngưỡng mộ uy tín của công ty và thấy nhiều cơ hội phát triển tại đây.",
+              dap_ph: "Ai ợt-mai dơ khăm-pơ-ni re-piu-tây-sừn ẻn xi gờ-rết gờ-râu óp-pơ-tiu-nơ-ti hia."
+            },
+            {
+              name: "Tình huống 4: Kỹ năng làm việc nhóm",
+              hoi_en: "How do you handle disagreements with your coworkers?",
+              hoi_vi: "Bạn xử lý thế nào khi có bất đồng quan điểm với đồng nghiệp?",
+              hoi_ph: "Hao đu du hen-đồ đít-x-ơ-gờ-ri-mừn oít dơ khâu-uớc-kờ?",
+              dap_en: "I listen calmly to their ideas and find the best solution together.",
+              dap_vi: "Tôi bình tĩnh lắng nghe ý kiến của họ và cùng nhau tìm giải pháp tốt nhất.",
+              dap_ph: "Ai lís-xừn kham-li tu đe ai-đia-sơ ẻn phai đơ bét xơ-lu-sừn tu-ge-đờ."
+            },
+            {
+              name: "Tình huống 5: Mức lương mong muốn",
+              hoi_en: "What are your salary expectations for this position?",
+              hoi_vi: "Mức lương mong muốn của bạn cho vị trí này là bao nhiêu?",
+              hoi_ph: "Oát a dơ xa-lơ-ri íc-x-péc-tây-sừn phơ đít pơ-dí-sừn?",
+              dap_en: "I am flexible and open to a fair offer based on my skills.",
+              dap_vi: "Tôi khá linh hoạt và sẵn sàng đón nhận mức đề xuất xứng đáng với năng lực.",
+              dap_ph: "Ai am phờ-léc-xơ-bồ ẻn âu-pừn tu ơ phe óp-phờ bây-x-tờ on mai x-kiu-sơ."
+            },
+            {
+              name: "Tình huống 6: Đặt câu hỏi cho nhà tuyển dụng",
+              hoi_en: "Do you have any questions for us before we finish?",
+              hoi_vi: "Bạn có câu hỏi nào dành cho chúng tôi trước khi kết thúc buổi phỏng vấn không?",
+              hoi_ph: "Đu du hạp é-ni quét-chừn phơ ớt bi-pho wi phi-nít?",
+              dap_en: "Yes, could you tell me about the next steps in the hiring process?",
+              dap_vi: "Vâng, anh/chị có thể cho tôi biết các bước tiếp theo trong quy trình tuyển dụng không ạ?",
+              dap_ph: "Dét, khụt du theo mi ơ-bao đơ nếk-x-tờ x-tép in đơ hai-ring pờ-râu-xét?"
+            }
+          ]
+        },
+        q_bb: {
+          label: "bb. GIAO TIẾP QUA ĐIỆN THOẠI (4 Tình huống)",
+          situations: [
+            {
+              name: "Tình huống 1: Nghe máy & Xưng danh",
+              hoi_en: "Hello, ABC Company speaking. How may I help you?",
+              hoi_vi: "Xin chào, Công ty ABC xin nghe. Tôi có thể giúp gì cho quý khách ạ?",
+              hoi_ph: "Hê-lô, ây-bi-xi Khăm-pơ-ni x-pík-king. Hao mây Ai hép du?",
+              dap_en: "Hello, this is Quang calling. May I speak to Mr. Minh, please?",
+              dap_vi: "Xin chào, tôi là Quảng đang gọi. Cho tôi gặp anh Minh được không ạ?",
+              dap_ph: "Hê-lô, đít i-sơ Quảng kho-ling. Mây Ai x-pík tu Mít-tơ Minh, phli-sơ?"
+            },
+            {
+              name: "Tình huống 2: Chờ nối máy",
+              hoi_en: "Please hold the line for a moment. I will transfer your call.",
+              hoi_vi: "Vui lòng giữ máy một lát ạ. Tôi sẽ chuyển máy cho anh ngay.",
+              hoi_ph: "Phli-sơ hâu đơ lai phơ ơ mâu-mừn. Ai uynh tran-x-phơ dơ khon.",
+              dap_en: "Thank you very much. I will wait.",
+              dap_vi: "Cảm ơn bạn rất nhiều. Tôi sẽ chờ máy.",
+              dap_ph: "Thẻnk du vé-ri mạt. Ai uynh uết."
+            },
+            {
+              name: "Tình huống 3: Người cần gặp đi vắng",
+              hoi_en: "I am sorry, he is in a meeting right now. Can I take a message?",
+              hoi_vi: "Xin lỗi, anh ấy đang họp rồi ạ. Tôi có thể ghi lại lời nhắn không?",
+              hoi_ph: "Ai am xo-ri, hi i-sơ in ơ mít-ting rai nao. Khăn Ai thêk ơ mét-xịt?",
+              dap_en: "Please tell him to call me back when he is free.",
+              dap_vi: "Làm ơn nhắn anh ấy gọi lại cho tôi khi rảnh nhé.",
+              dap_ph: "Phli-sơ theo him tu khon mi bác oen hi i-sơ phri."
+            },
+            {
+              name: "Tình huống 4: Đặt lịch hẹn công việc",
+              hoi_en: "I am calling to schedule a meeting for next Tuesday morning.",
+              hoi_vi: "Tôi gọi để sắp xếp một cuộc hẹn vào sáng thứ Ba tuần tới.",
+              hoi_ph: "Ai am kho-ling tu x-ké-ju ơ mít-ting phơ nếk-x-tờ Tiu-z-đây mo-ning.",
+              dap_en: "Let me check my calendar. Tuesday at 10 AM works well for me.",
+              dap_vi: "Để tôi xem lịch nhé. Thứ Ba lúc 10 giờ sáng rất thuận tiện với tôi.",
+              dap_ph: "Lét mi chéc mai kha-lừn-đờ. Tiu-z-đây ắt ten ây-em uớc-sơ ueo phơ mi."
+            }
+          ]
+        }
+      }
+    }
+  };
+
+  var currentQAMode = 1;
+
+  function onMainMenuChange() {
+    dungDoc();
+    var mainKey = document.getElementById('main-menu').value;
+    var catObj = DATA_TREE[mainKey];
+    var subSelect = document.getElementById('sub-menu');
+    subSelect.innerHTML = "";
+
+    Object.keys(catObj.subItems).forEach(function(subKey) {
+      var opt = document.createElement('option');
+      opt.value = subKey;
+      opt.textContent = catObj.subItems[subKey].label;
+      subSelect.appendChild(opt);
+    });
+
+    onSubMenuChange();
+  }
+
+  function onSubMenuChange() {
+    dungDoc();
+    var mainKey = document.getElementById('main-menu').value;
+    var subKey = document.getElementById('sub-menu').value;
+    var catObj = DATA_TREE[mainKey];
+    var subObj = catObj.subItems[subKey];
+    var sitGroup = document.getElementById('situation-group');
+    var sitSelect = document.getElementById('situation-menu');
+
+    if (catObj.isQA && subObj.situations) {
+      sitGroup.style.display = "flex";
+      sitSelect.innerHTML = "";
+      var optAll = document.createElement('option');
+      optAll.value = "all";
+      optAll.textContent = "📋 Hiển thị tất cả (" + subObj.situations.length + " tình huống)";
+      sitSelect.appendChild(optAll);
+
+      subObj.situations.forEach(function(sit, idx) {
+        var opt = document.createElement('option');
+        opt.value = idx;
+        opt.textContent = sit.name;
+        sitSelect.appendChild(opt);
+      });
+    } else {
+      sitGroup.style.display = "none";
+    }
+
+    renderLessonArea();
+  }
+
+  function onSituationMenuChange() {
+    dungDoc();
+    renderLessonArea();
+  }
+
+  function chonCheDoHoiDap(cheDo) {
+    currentQAMode = cheDo;
+    renderLessonArea();
+  }
+
+  function renderLessonArea() {
+    var mainKey = document.getElementById('main-menu').value;
+    var subKey = document.getElementById('sub-menu').value;
+    var catObj = DATA_TREE[mainKey];
+    var subObj = catObj.subItems[subKey];
+    var area = document.getElementById('lesson-display-area');
+
+    var html = '<div class="topic-title">' + catObj.title + ' — ' + subObj.label + '</div>';
+
+    if (catObj.isQA) {
+      var sitVal = document.getElementById('situation-menu').value;
+      var listToShow = (sitVal === "all") ? subObj.situations : [subObj.situations[parseInt(sitVal, 10)]];
+
+      html += `
+        <div class="qa-container">
+          <p style="margin-top:0; font-size:14px; color:#475569;">Chọn vai trò luyện phản xạ hội thoại:</p>
+          <div class="mode-selector">
+            <button class="mode-btn ${currentQAMode === 1 ? 'active' : ''}" onclick="chonCheDoHoiDap(1)">🗣️ Người hỏi + 🤖 Máy trả lời</button>
+            <button class="mode-btn ${currentQAMode === 2 ? 'active' : ''}" onclick="chonCheDoHoiDap(2)">🤖 Máy hỏi + 🗣️ Người trả lời</button>
+          </div>
+      `;
+
+      listToShow.forEach(function(item) {
+        var hoiSafe = item.hoi_en.replace(/'/g, "\\'");
+        var dapSafe = item.dap_en.replace(/'/g, "\\'");
+
+        if (currentQAMode === 1) {
+          html += `
+            <div class="dialogue-step">
+              <div style="font-weight:bold; color:#1e3a8a; margin-bottom:6px;">${item.name}</div>
+              <span class="role-badge role-user">🗣️ BẠN HỎI (${item.hoi_vi})</span>
+              <div class="en">${item.hoi_en}</div>
+              <div class="ph">Đọc bồi: ${item.hoi_ph}</div>
+              <div class="btn-group">
+                <button class="btn-speak" onclick="docTiengAnh('${hoiSafe}')">🔊 Nghe mẫu</button>
+                <button class="btn-mic" onclick="luyenDoc(this, '${hoiSafe}', function(){ docTiengAnh('${dapSafe}'); })">🎙️ Bấm để hỏi</button>
+              </div>
+              <div class="result-box"></div>
+
+              <div style="margin-top:10px; padding-top:8px; border-top:1px dashed #cbd5e1;">
+                <span class="role-badge role-bot">🤖 MÁY TRẢ LỜI TỰ ĐỘNG KHI BẠN HỎI ĐÚNG:</span>
+                <div class="en" style="color:#166534;">"${item.dap_en}"</div>
+                <div style="font-size:13px; color:#475569;">(${item.dap_vi})</div>
+                <button class="btn-speak" style="margin-top:6px; background-color:#0d9488;" onclick="docTiengAnh('${dapSafe}')">🔊 Nghe câu trả lời của Máy</button>
+              </div>
+            </div>
+          `;
+        } else {
+          html += `
+            <div class="dialogue-step">
+              <div style="font-weight:bold; color:#1e3a8a; margin-bottom:6px;">${item.name}</div>
+              <span class="role-badge role-bot">🤖 MÁY HỎI (${item.hoi_vi})</span>
+              <div class="en" style="color:#166534;">"${item.hoi_en}"</div>
+              <button class="btn-speak" style="background-color:#0d9488; margin-bottom:10px;" onclick="docTiengAnh('${hoiSafe}')">🔊 Bấm để Máy hỏi</button>
+
+              <div style="margin-top:6px; padding-top:8px; border-top:1px dashed #cbd5e1;">
+                <span class="role-badge role-user">🗣️ BẠN TRẢ LỜI (${item.dap_vi})</span>
+                <div class="en">${item.dap_en}</div>
+                <div class="ph">Đọc bồi: ${item.dap_ph}</div>
+                <div class="btn-group">
+                  <button class="btn-speak" onclick="docTiengAnh('${dapSafe}')">🔊 Nghe mẫu</button>
+                  <button class="btn-mic" onclick="luyenDoc(this, '${dapSafe}')">🎙️ Bấm để trả lời</button>
+                </div>
+                <div class="result-box"></div>
+              </div>
+            </div>
+          `;
+        }
+      });
+
+      html += '</div>';
+    } else if (subObj.isPassage) {
+      subObj.items.forEach(function(p) {
+        var safeText = p.en.replace(/'/g, "\\'");
+        html += `
+          <details open>
+            <summary>${p.title}</summary>
+            <div class="en">${p.en}</div>
+            <div class="vi-trans"><strong>Dịch nghĩa:</strong> ${p.vi}</div>
+            <div class="ph">Đọc bồi: ${p.ph}</div>
+            <div class="btn-group">
+              <button class="btn-speak" onclick="docTiengAnh('${safeText}')">🔊 Nghe đọc cả bài</button>
+              <button class="btn-mic" onclick="luyenDoc(this, '${safeText}')">🎙️ Luyện đọc</button>
+              <button class="btn-stop" onclick="dungDoc()">⏹️ Dừng đọc</button>
+            </div>
+            <div class="result-box"></div>
+          </details>
+        `;
+      });
+    } else {
+      subObj.items.forEach(function(item, idx) {
+        var safeText = item.en.replace(/'/g, "\\'");
+        html += `
+          <details ${idx === 0 ? 'open' : ''}>
+            <summary>${item.vi}</summary>
+            <div class="en">${item.en}</div>
+            <div class="ph">Đọc bồi: ${item.ph}</div>
+            <div class="btn-group">
+              <button class="btn-speak" onclick="docTiengAnh('${safeText}')">🔊 Nghe đọc</button>
+              <button class="btn-mic" onclick="luyenDoc(this, '${safeText}')">🎙️ Luyện đọc</button>
+            </div>
+            <div class="result-box"></div>
+          </details>
+        `;
+      });
+    }
+
+    area.innerHTML = html;
+  }
+
+  window.onload = function() {
+    taiDanhSachGiong();
+    onMainMenuChange();
+  };
+</script>
+</body>
+</html>
