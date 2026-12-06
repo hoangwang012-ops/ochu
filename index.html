@@ -140,7 +140,7 @@
         <button type="button" class="btn-sm" id="welcome-voice-toggle">🗣️ Giọng đọc: BẬT</button>
       </div>
       <h1>🧩 Ô CHỮ TIẾNG ANH</h1>
-      <p class="subtitle">Chào mừng bạn đến với trò chơi Giải Ô chữ Tiếng Anh! Kho 30 màn chơi đa dạng chủ đề (10 đề/cấp độ - 300 từ vựng) kèm gợi ý song ngữ Anh - Việt.</p>
+      <p class="subtitle">Chào mừng bạn đến với trò chơi Giải Ô chữ Tiếng Anh! Kho 150 màn chơi đa dạng chủ đề (50 đề/cấp độ - 1500 từ vựng) kèm gợi ý song ngữ Anh - Việt.</p>
 
       <div class="settings-box">
         <div class="setting-group">
@@ -156,11 +156,11 @@
           <h3>2. CHỌN THỜI GIAN</h3>
           <div class="option-grid" id="time-options">
             <button type="button" class="opt-btn" data-val="3">3 phút</button>
-            <button type="button" class="opt-btn" data-val="5">5 phút</button>
+            <button type="button" class="opt-btn selected" data-val="5">5 phút</button>
             <button type="button" class="opt-btn" data-val="10">10 phút</button>
             <button type="button" class="opt-btn" data-val="15">15 phút</button>
             <button type="button" class="opt-btn" data-val="30">30 phút</button>
-            <button type="button" class="opt-btn selected" data-val="0">Vô hạn</button>
+            <button type="button" class="opt-btn " data-val="0">Vô hạn</button>
           </div>
         </div>
 
@@ -228,7 +228,7 @@
   <div class="modal-overlay" id="guide-modal">
     <div class="guide-card">
       <div class="guide-header">
-        <h2>📖 Hướng Dẫn Cách Chơi</h2>
+        <h2>📖 Hướng Dẫn Cách Chơi 150 Ô CHỮ</h2>
         <button type="button" class="btn-sm btn-guide" id="speak-guide-btn">🔊 Nghe hướng dẫn</button>
       </div>
       <ul class="guide-list">
@@ -537,7 +537,647 @@ words: [
 { num: 9, dir: "across", row: 7, col: 5, word: "LAMP", clue: "A device that produces light on a desk.", vi: "Chiếc đèn bàn học." },
 { num: 10, dir: "down", row: 6, col: 9, word: "WALL", clue: "A vertical brick structure enclosing a room.", vi: "Bức tường bao quanh phòng." }
 ]
+},{
+          label: "Dễ - Đề 11: Đồ dùng nhà bếp",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "KNIFE", clue: "A sharp blade used for cutting food.", vi: "Con dao sắc dùng để cắt thực phẩm." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "NAPKIN", clue: "A cloth or paper used to wipe your mouth at meals.", vi: "Khăn ăn dùng lau miệng khi dùng bữa." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PLATE", clue: "A flat round dish where main food is served.", vi: "Cái đĩa phẳng tròn đựng thức ăn." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "TOAST", clue: "Sliced bread browned by heat.", vi: "Bánh mì lát nướng vàng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "KETTLE", clue: "A pot used to boil water for tea or coffee.", vi: "Ấm đun nước sôi pha trà hoặc cà phê." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SINK", clue: "A basin with a tap for washing dishes.", vi: "Bồn rửa chén bát có vòi nước." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "MUG", clue: "A tall cup with a handle for hot drinks.", vi: "Chiếc cốc cao có quai cầm." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "JUICE", clue: "A sweet drink squeezed from fruits.", vi: "Nước ép trái cây." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "PAN", clue: "A shallow metal vessel used for frying food.", vi: "Chiếc chảo nông lòng để chiên rán." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SALT", clue: "White seasoning that makes food savory.", vi: "Gia vị muối trắng làm món ăn đậm đà." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 12: Động vật trang trại",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GOAT", clue: "A horned farm animal that climbs well and gives milk.", vi: "Con dê có sừng leo trèo giỏi và cho sữa." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORCHARD", clue: "A farm area where fruit trees like apples grow.", vi: "Vườn cây ăn quả như táo, cam." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CHICK", clue: "A newly hatched baby chicken.", vi: "Gà con mới nở." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "HORSE", clue: "A strong animal with a tail and mane.", vi: "Con ngựa có bờm và đuôi dài." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SHEEP", clue: "A woolly farm animal that says 'Baa'.", vi: "Con cừu có bộ lông dày kêu 'Be be'." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "DUCK", clue: "A water bird with webbed feet that quacks.", vi: "Con vịt có chân màng bơi và kêu 'Cạc cạc'." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "COW", clue: "A large farm animal that gives milk.", vi: "Con bò sữa lớn ở nông trại." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "CORN", clue: "A tall crop with yellow kernels on a cob.", vi: "Cây ngô/bắp có hạt màu vàng." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "PIG", clue: "A pink farm animal with a curly tail.", vi: "Con lợn/heo màu hồng có đuôi xoăn." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "BARN", clue: "A large farm building for storing hay or animals.", vi: "Nhà kho lớn ở trang trại." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 13: Các ngày trong tuần & Thời gian",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "TODAY", clue: "This present day right now.", vi: "Ngày hôm nay." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OCTOBER", clue: "The tenth month of the year.", vi: "Tháng Mười trong năm." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "MONDAY", clue: "The first working day of the week.", vi: "Ngày Thứ Hai đầu tuần." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "APRIL", clue: "The fourth month of the year.", vi: "Tháng Tư trong năm." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "FRIDAY", clue: "The day before Saturday.", vi: "Ngày Thứ Sáu." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "YEAR", clue: "Twelve months or 365 days.", vi: "Một năm gồm 12 tháng." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "DAY", clue: "Twenty-four hours of time.", vi: "Một ngày có 24 giờ." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "WEEK", clue: "A period of seven days.", vi: "Một tuần gồm 7 ngày." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "NOON", clue: "Twelve o'clock in the middle of the day.", vi: "Buổi trưa lúc 12 giờ." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "HOUR", clue: "Sixty minutes of time.", vi: "Một giờ gồm 60 phút." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 14: Trái cây quen thuộc",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MANGO", clue: "A sweet tropical yellow-orange fruit.", vi: "Quả xoài nhiệt đới vị ngọt." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "APRICOT", clue: "A small round orange fruit with a smooth pit.", vi: "Quả mơ màu cam nhỏ xinh." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "GRAPES", clue: "Small round fruits growing in bunches to make wine.", vi: "Những quả nho mọc thành chùm." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "PEACH", clue: "A soft fuzzy fruit with sweet pink-yellow flesh.", vi: "Quả đào có lớp lông mịn và vị ngọt." },
+            { num: 5, dir: 1 ? "across" : "across", row: 5, col: 0, word: "LEMON", clue: "A sour yellow citrus fruit.", vi: "Quả chanh vàng có vị chua." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "PEAR", clue: "A sweet fruit narrower at the top and wider at the bottom.", vi: "Quả lê ngọt mát." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "FIG", clue: "A soft sweet purple or green fruit.", vi: "Quả sung ngọt mềm." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "PLUM", clue: "A small smooth purple or red fruit.", vi: "Quả mận tím hoặc đỏ." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "KIWI", clue: "A small brown fuzzy fruit with green flesh inside.", vi: "Quả kiwi vỏ nâu lông, ruột xanh." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "LIME", clue: "A small round green sour fruit.", vi: "Quả chanh xanh nhỏ." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 15: Nghề nghiệp cơ bản",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CHEF", clue: "A skilled cook who prepares meals in a restaurant.", vi: "Đầu bếp chế biến món ăn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "HAIRDRE", clue: "A person who cuts and styles hair.", vi: "Thợ làm tóc." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "DRIVER", clue: "Someone who drives a car, bus, or taxi.", vi: "Tài xế lái xe." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "BAKER", clue: "Someone who bakes bread and cakes.", vi: "Thợ làm bánh mì và bánh ngọt." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "NURSE", clue: "Someone who helps doctors care for patients.", vi: "Y tá chăm sóc người bệnh." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "KING", clue: "A male ruler of a country.", vi: "Nhà vua trị vì đất nước." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "VET", clue: "A doctor who treats sick animals.", vi: "Bác sĩ thú y." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "FARMER", clue: "A person who grows crops and raises animals.", vi: "Nông dân trồng trọt và chăn nuôi." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "ART", clue: "Painting, drawing, or creative works.", vi: "Nghệ thuật hội họa, sáng tạo." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SING", clue: "To make musical sounds with your voice.", vi: "Ca hát bằng giọng nói." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 16: Thời tiết quanh năm",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "WIND", clue: "Moving air that can blow hats away.", vi: "Gió thổi ngoài trời." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ICICLES", clue: "Pointed hanging rods of ice formed by freezing water.", vi: "Những cột băng nhọn treo lơ lửng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CLOUDY", clue: "Sky covered with many white or gray clouds.", vi: "Trời nhiều mây." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SUNNY", clue: "Bright weather with lots of sunlight.", vi: "Trời nắng đẹp." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "STORM", clue: "Bad weather with strong wind, rain, or thunder.", vi: "Cơn bão có gió lớn và mưa." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SNOW", clue: "White cold flakes falling in winter.", vi: "Tuyết trắng rơi vào mùa đông." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "FOG", clue: "Thick mist near the ground that makes it hard to see.", vi: "Sương mù dày đặc." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "COLD", clue: "Low temperature that makes you wear a jacket.", vi: "Thời tiết lạnh giá." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "HOT", clue: "High temperature in summer.", vi: "Thời tiết nóng bức." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "WARM", clue: "Pleasantly hot, not freezing.", vi: "Thời tiết ấm áp." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 17: Bộ phận cơ thể",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "HAND", clue: "The part at the end of your arm with five fingers.", vi: "Bàn tay có năm ngón." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ANKLES", clue: "The joints connecting your feet to your legs.", vi: "Mắt cá chân." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "FINGER", clue: "One of the five parts at the end of your hand.", vi: "Ngón tay." },
+            { num: 4, dir: 1 ? "down" : "down", row: 3, col: 5, word: "ELBOW", clue: "The middle joint of your arm.", vi: "Khuỷu tay." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "MOUTH", clue: "The opening on your face used to eat and speak.", vi: "Miệng dùng để ăn và nói." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "FOOT", clue: "The part of your body at the bottom of your leg.", vi: "Bàn chân." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "EYE", clue: "The organ you use to see.", vi: "Đôi mắt dùng để nhìn." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "HAIR", clue: "Strands growing on the top of your head.", vi: "Mái tóc trên đầu." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "ARM", clue: "The limb between your shoulder and hand.", vi: "Cánh tay." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "KNEE", clue: "The joint in the middle of your leg.", vi: "Đầu gối." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 18: Màu sắc & Vật thể",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GOLD", clue: "A shiny yellow precious metal or color.", vi: "Màu vàng kim / Vàng." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORANGE", clue: "A bright color between red and yellow.", vi: "Màu cam." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PURPLE", clue: "A color made by mixing red and blue.", vi: "Màu tím." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "BROWN", clue: "The color of chocolate, wood, or soil.", vi: "Màu nâu." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BLACK", clue: "The darkest color, like night or coal.", vi: "Màu đen." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "GRAY", clue: "A color between black and white.", vi: "Màu xám." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "RED", clue: "The color of strawberries and stop signs.", vi: "Màu đỏ." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "SILVER", clue: "A shiny light-gray metallic color.", vi: "Màu bạc." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "TAN", clue: "A warm light-brown color.", vi: "Màu nâu vàng nhạt." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "NAVY", clue: "A very dark shade of blue.", vi: "Màu xanh hải quân đậm." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 19: Đồ chơi & Giải trí",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "DOLL", clue: "A toy shaped like a small baby or person.", vi: "Con búp bê đồ chơi." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "BALLOON", clue: "A rubber bag filled with air or gas that floats.", vi: "Quả bóng bay." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PUZZLE", clue: "A game or problem that tests your thinking.", vi: "Trò chơi giải đố hoặc ghép hình." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "ROBOT", clue: "A machine built to do tasks automatically.", vi: "Người máy đồ chơi." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "DRUMS", clue: "Musical instruments you hit with sticks.", vi: "Bộ trống nhạc cụ." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "KITE", clue: "A light toy flown in the wind on a string.", vi: "Cánh diều thả gió." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "TOY", clue: "An object children play with for fun.", vi: "Món đồ chơi trẻ em." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "BLOCKS", clue: "Wooden or plastic pieces stacked to build towers.", vi: "Khối xếp hình." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "CAR", clue: "A small toy or real vehicle with four wheels.", vi: "Xe ô tô bốn bánh." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "GAME", clue: "An activity with rules played for enjoyment.", vi: "Trò chơi giải trí." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 20: Rau củ hằng ngày",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CORN", clue: "Sweet yellow kernels growing on a cob.", vi: "Bắp ngô vàng ngọt." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ONION", clue: "A round root with layers used in cooking.", vi: "Củ hành tây." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CARROT", clue: "A long crunchy orange root vegetable rabbits love.", vi: "Củ cà rốt màu cam." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "POTATO", clue: "A brown-skinned root used for fries or mash.", vi: "Củ khoai tây." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BEANS", clue: "Small seeds or pods eaten as vegetables.", vi: "Các loại đậu." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "PEAS", clue: "Small round green seeds in a pod.", vi: "Đậu Hà Lan xanh." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "YAM", clue: "A sweet starchy root vegetable.", vi: "Củ khoai mỡ/khoai lang." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "GARLIC", clue: "A strong-smelling bulb used to flavor dishes.", vi: "Củ tỏi gia vị." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "SOY", clue: "A protein-rich bean used for tofu and milk.", vi: "Đậu nành/đậu tương." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "HERB", clue: "A leafy plant used for seasoning or tea.", vi: "Rau thơm hoặc thảo mộc." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 21: Động từ hành động",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "JUMP", clue: "To push yourself off the ground into the air.", vi: "Nhảy lên không trung." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "UNWRAP", clue: "To remove paper or cover from a gift.", vi: "Mở gói quà." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "LISTEN", clue: "To pay attention to sounds with your ears.", vi: "Lắng nghe âm thanh." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SWIM", clue: "To move through water using arms and legs.", vi: "Bơi lội dưới nước." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "WRITE", clue: "To form letters or words on paper.", vi: "Viết chữ lên giấy." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "READ", clue: "To look at written words and understand them.", vi: "Đọc sách hoặc văn bản." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "RUN", clue: "To move faster than walking on foot.", vi: "Chạy nhanh." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "WALK", clue: "To move at a regular pace by lifting feet.", vi: "Đi bộ." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "EAT", clue: "To put food into your mouth and swallow.", vi: "Ăn uống." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "DRINK", clue: "To swallow water, milk, or juice.", vi: "Uống nước hoặc đồ uống." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 22: Biển cả & Sinh vật biển",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CRAB", clue: "A sea creature with ten legs and two claws.", vi: "Con cua biển có hai càng." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OYSTERS", clue: "Shellfish that sometimes make pearls inside.", vi: "Con hàu biển." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "SHARK", clue: "A large fish with sharp teeth living in oceans.", vi: "Cá mập đại dương." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "WHALE", clue: "The largest mammal living in the sea.", vi: "Cá voi khổng lồ." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SHELL", clue: "A hard outer cover found on beaches.", vi: "Vỏ sò/vỏ ốc trên biển." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SEAL", clue: "A sleek sea mammal that claps and barks.", vi: "Hải cẩu biển." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "EEL", clue: "A long snake-like fish in water.", vi: "Con lươn hoặc chình biển." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "SQUID", clue: "A sea animal with ten arms and a soft body.", vi: "Con mực ống." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "RAY", clue: "A flat sea fish with wide wing-like fins.", vi: "Cá đuối biển." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "FISH", clue: "A water animal with fins and gills.", vi: "Con cá bơi dưới nước." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 23: Đồ dùng cá nhân",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "COMB", clue: "A toothed tool used to untangle hair.", vi: "Cái lược chải tóc." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OPTICAL", clue: "Related to sight or eyeglasses.", vi: "Thuộc về thị giác hoặc kính mắt." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "MIRROR", clue: "Smooth glass that shows your reflection.", vi: "Chiếc gương soi." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "BRUSH", clue: "Used with toothpaste to clean teeth.", vi: "Bàn chải đánh răng/chải đầu." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "WATCH", clue: "A small clock worn on your wrist.", vi: "Đồng hồ đeo tay." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "RING", clue: "A small circular band worn on a finger.", vi: "Chiếc nhẫn đeo tay." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "SOAP", clue: "Used with water to wash hands clean.", vi: "Xà phòng rửa tay." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "BELT", clue: "A band worn around your waist with pants.", vi: "Thắt lưng đeo quần." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "CAP", clue: "A soft hat with a visor in front.", vi: "Chiếc mũ lưỡi trai." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SCARF", clue: "Cloth worn around the neck for warmth.", vi: "Khăn quàng cổ." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 24: Chim chóc xung quanh",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SWAN", clue: "A large white bird with a long curved neck.", vi: "Thiên nga trắng cổ dài." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "WOODPECK", clue: "A bird that taps tree trunks with its beak.", vi: "Chim gõ kiến." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PARROT", clue: "A colorful bird that can copy human speech.", vi: "Chim vẹt nhiều màu." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "EAGLE", clue: "A large bird of prey with sharp eyesight.", vi: "Đại bàng săn mồi." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "ROBIN", clue: "A small songbird often with a red breast.", vi: "Chim cổ đỏ nhỏ xinh." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "CROW", clue: "A smart black bird that calls 'Caw'.", vi: "Con quạ đen." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "OWL", clue: "A bird with big eyes active at night.", vi: "Con cú mèo ban đêm." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "GOOSE", clue: "A bird larger than a duck with a long neck.", vi: "Con ngỗng." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "HEN", clue: "An adult female chicken.", vi: "Gà mái." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "BIRD", clue: "A feathered animal that usually flies.", vi: "Con chim có lông vũ." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 25: Thức uống & Món ngọt",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SODA", clue: "A sweet fizzy drink with bubbles.", vi: "Nước ngọt có ga." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORANGES", clue: "Juicy citrus fruits used for fresh drinks.", vi: "Quả cam mọng nước." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "COOKIE", clue: "A small flat sweet baked treat.", vi: "Chiếc bánh quy ngọt." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "CANDY", clue: "Sweet colorful treats kids love.", vi: "Kẹo ngọt." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "CREAM", clue: "Rich thick dairy topping on desserts.", vi: "Kem tươi béo ngậy." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "HONEY", clue: "Sweet golden liquid made by bees.", vi: "Mật ong ngọt lành." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "ICE", clue: "Frozen solid water.", vi: "Nước đá lạnh." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "COFFEE", clue: "A dark roasted drink that wakes you up.", vi: "Cà phê rang xay." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "PIE", clue: "Baked pastry filled with fruit or meat.", vi: "Bánh nướng nhân trái cây/thịt." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "JAM", clue: "Sweet mashed fruit spread on bread.", vi: "Mứt trái cây." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 26: Không gian & Bầu trời",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MOON", clue: "Bright object shining in the sky at night.", vi: "Mặt Trăng ban đêm." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORBITAL", clue: "Following a curved path around a planet or star.", vi: "Thuộc về quỹ đạo quay." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PLANET", clue: "A large world like Mars orbiting a star.", vi: "Hành tinh trong vũ trụ." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "COMET", clue: "An icy space object with a glowing tail.", vi: "Sao chổi có đuôi sáng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SPACE", clue: "The vast area beyond Earth's air.", vi: "Không gian vũ trụ." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "MARS", clue: "The dusty red planet next to Earth.", vi: "Sao Hỏa màu đỏ." },
+            { num: 7, dir: 1 ? "down" : "down", row: 1, col: 7, word: "SKY", clue: "The blue or starry space above us.", vi: "Bầu trời phía trên." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "ROCKET", clue: "A fast vehicle that blasts into space.", vi: "Tên lửa bay vào vũ trụ." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "SUN", clue: "The star at the center of our solar system.", vi: "Mặt Trời rực sáng." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "STAR", clue: "A shining point of light at night.", vi: "Ngôi sao lấp lánh." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 27: Từ trái nghĩa đơn giản",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "FAST", clue: "Moving at high speed, opposite of slow.", vi: "Nhanh chóng (trái với chậm)." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ANCIENT", clue: "Very old, opposite of modern.", vi: "Cổ xưa (trái với hiện đại)." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "STRONG", clue: "Having great power or physical force.", vi: "Khỏe mạnh, vững chắc." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SMALL", clue: "Little in size, opposite of big.", vi: "Nhỏ bé (trái với to lớn)." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "LIGHT", clue: "Not heavy to lift, or bright illumination.", vi: "Nhẹ nhàng hoặc ánh sáng." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "LONG", clue: "Measuring a great distance from end to end.", vi: "Dài (trái với ngắn)." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "OLD", clue: "Having lived or existed for many years.", vi: "Cũ hoặc lớn tuổi." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "SHORT", clue: "Not tall or not long.", vi: "Thấp hoặc ngắn." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "NEW", clue: "Recently made or bought.", vi: "Mới mẻ." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SOFT", clue: "Easy to press, not hard.", vi: "Mềm mại (trái với cứng)." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 28: Côn trùng & Vườn nhà",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "WASP", clue: "A striped flying insect with a sting.", vi: "Ong bắp cày/ong vò vẽ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ANTLERS", clue: "Branched horns on deer or insects' feelers.", vi: "Sừng/râu nhỏ." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "BEETLE", clue: "An insect with hard wing covers.", vi: "Bọ cánh cứng." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SPIDER", clue: "An eight-legged creature that spins webs.", vi: "Con nhện giăng tơ." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SNAIL", clue: "A slow creature carrying a spiral shell.", vi: "Con ốc sên." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "FROG", clue: "A green creature that hops and croaks.", vi: "Con ếch xanh." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "ANT", clue: "A tiny hardworking insect that marches in lines.", vi: "Con kiến nhỏ chăm chỉ." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "MOTH", clue: "A night-flying insect like a butterfly.", vi: "Con bướm đêm." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "BEE", clue: "An insect that makes honey from flowers.", vi: "Con ong mật." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "WORM", clue: "A long soft legless creature in soil.", vi: "Con giun đất." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 29: Thể thao quen thuộc",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GOAL", clue: "The frame where players kick or shoot to score.", vi: "Khung thành ghi bàn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OLYMPIC", clue: "World-famous international sports games.", vi: "Thế vận hội Olympic." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "TENNIS", clue: "A racket sport played over a net.", vi: "Môn quần vợt." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SWIM", clue: "Racing through water in a pool.", vi: "Bơi lội thể thao." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "COACH", clue: "A trainer who teaches and guides a team.", vi: "Huấn luyện viên." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "BALL", clue: "A round object kicked, thrown, or hit in sports.", vi: "Quả bóng thể thao." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "NET", clue: "Mesh used in volleyball, tennis, or goals.", vi: "Lưới thể thao." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "MEDAL", clue: "A gold, silver, or bronze prize for winners.", vi: "Huy chương thể thao." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "WIN", clue: "To finish first or beat the opponent.", vi: "Chiến thắng." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "TEAM", clue: "A group of players working together.", vi: "Đội tuyển thể thao." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 30: Môi trường & Xanh sạch",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SEED", clue: "A small part of a plant that grows into a new one.", vi: "Hạt giống cây trồng." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ECOLOGY", clue: "Study of how living things live with nature.", vi: "Sinh thái học." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CLEAN", clue: "Free from dirt, trash, or pollution.", vi: "Sạch sẽ, tinh tươm." },
+            { num: 4, dir: 1 ? "down" : "down", row: 3, col: 5, word: "LEAF", clue: "A green flat part growing on a plant stem.", vi: "Chiếc lá cây." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "PLANT", clue: "A living thing with roots and leaves, or to sow.", vi: "Cây xanh hoặc trồng cây." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SOIL", clue: "Dark earth where plants grow roots.", vi: "Đất trồng cây." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "AIR", clue: "The invisible gas we breathe around us.", vi: "Không khí." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "TRASH", clue: "Waste items thrown into a bin.", vi: "Rác thải." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "SUN", clue: "Source of clean solar light and heat.", vi: "Ánh sáng mặt trời." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "PARK", clue: "A green public space with trees and paths.", vi: "Công viên cây xanh." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 31: Địa điểm quen thuộc",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "ZOO", clue: "A park where many wild animals are kept for visitors.", vi: "Sở thú nuôi nhiều loài động vật." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OUTDOORS", clue: "In the open air outside a building.", vi: "Ngoài trời." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "SCHOOL", clue: "A place where children go to learn.", vi: "Trường học." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SHOP", clue: "A store where people buy goods.", vi: "Cửa hàng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BANK", clue: "A place where people keep or borrow money.", vi: "Ngân hàng." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "CITY", clue: "A large town with many buildings and people.", vi: "Thành phố." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "BAR", clue: "A counter or place serving drinks.", vi: "Quầy nước/quán giải khát." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "ROAD", clue: "A paved path for cars and bikes.", vi: "Con đường." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "WAY", clue: "A path, route, or direction.", vi: "Lối đi hoặc con đường." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "FARM", clue: "Land used for growing crops or animals.", vi: "Nông trại." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 32: Thành viên gia đình & Bạn bè",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "AUNT", clue: "The sister of your father or mother.", vi: "Cô, dì hoặc bác gái." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "UNCLE", clue: "The brother of your father or mother.", vi: "Chú, cậu hoặc bác trai." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "COUSIN", clue: "A child of your aunt or uncle.", vi: "Anh/chị/em họ." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "SISTER", clue: "A girl or woman who shares parents with you.", vi: "Chị hoặc em gái." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "GRAND", clue: "Part of 'grandfather' or 'grandmother'.", vi: "Ông bà (trong từ ghép)." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SON", clue: "A male child of parents.", vi: "Con trai." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "DAD", clue: "An informal word for father.", vi: "Bố/ba (thân mật)." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "FRIEND", clue: "Someone you like and enjoy spending time with.", vi: "Người bạn thân thiết." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "MOM", clue: "An informal word for mother.", vi: "Mẹ/má (thân mật)." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "PAL", clue: "A close buddy or friend.", vi: "Bạn bè thân mến." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 33: Con số & Phép tính cơ bản",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "FIVE", clue: "The number of fingers on one hand.", vi: "Số năm (5)." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "INITIAL", clue: "First letter of a name or starting point.", vi: "Chữ cái đầu hoặc ban đầu." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "TWELVE", clue: "The number of months in a year.", vi: "Số mười hai (12)." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "EIGHT", clue: "The number after seven.", vi: "Số tám (8)." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SEVEN", clue: "The number of days in a week.", vi: "Số bảy (7)." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "TEN", clue: "The number of toes on your feet.", vi: "Số mười (10)." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "ONE", clue: "The first counting number.", vi: "Số một (1)." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "THREE", clue: "The number of sides on a triangle.", vi: "Số ba (3)." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "TWO", clue: "A pair has this many items.", vi: "Số hai (2)." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SIX", clue: "The number after five.", vi: "Số sáu (6)." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 34: Nhạc cụ & Âm nhạc",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SONG", clue: "Words set to music that you sing.", vi: "Bài hát." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORCHEST", clue: "A large group of musicians playing together.", vi: "Dàn nhạc giao hưởng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "VIOLIN", clue: "A small wooden string instrument played with a bow.", vi: "Đàn vi-ô-lông." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "PIANO", clue: "A large instrument with black and white keys.", vi: "Đàn dương cầm." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "MUSIC", clue: "Pleasant sounds made by voices or instruments.", vi: "Âm nhạc." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "BELL", clue: "A hollow metal object that rings when struck.", vi: "Cái chuông." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "BAND", clue: "A small group of musicians playing pop or rock.", vi: "Ban nhạc." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "FLUTE", clue: "A thin tube instrument you blow across.", vi: "Ống sáo." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "DRUM", clue: "A round percussion instrument hit with sticks.", vi: "Cái trống." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "NOTE", clue: "A single musical sound or written symbol.", vi: "Nốt nhạc." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 35: Phương tiện giao thông",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "TAXI", clue: "A car with a driver you pay to take you places.", vi: "Xe tắc-xi." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "AIRPORT", clue: "A place where airplanes take off and land.", vi: "Sân bay." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "SUBWAY", clue: "An underground train in a big city.", vi: "Tàu điện ngầm." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "TRUCK", clue: "A large motor vehicle for carrying heavy goods.", vi: "Xe tải." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "FERRY", clue: "A boat carrying people and cars across water.", vi: "Phà qua sông/biển." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "SHIP", clue: "A very large boat traveling across oceans.", vi: "Tàu thủy lớn." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "BIKE", clue: "A two-wheeled vehicle you pedal with your feet.", vi: "Xe đạp." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "METRO", clue: "Rapid city railway system.", vi: "Tàu điện đô thị." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "VAN", clue: "A covered vehicle larger than a car for goods.", vi: "Xe bán tải/xe thùng." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "JEEP", clue: "A sturdy four-wheel-drive off-road car.", vi: "Xe địa hình Jeep." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 36: Cảm xúc & Tâm trạng",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GLAD", clue: "Feeling pleased and happy about something.", vi: "Vui mừng, hài lòng." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "LAUGHTER", clue: "The happy sound people make when amused.", vi: "Tiếng cười." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "AFRAID", clue: "Feeling fear or scared of something.", vi: "Sợ hãi." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "ANGRY", clue: "Feeling mad or upset when treated unfairly.", vi: "Tức giận." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "TIRED", clue: "Needing rest or sleep after hard work.", vi: "Mệt mỏi." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "KIND", clue: "Friendly, helpful, and caring toward others.", vi: "Tốt bụng, tử tế." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "SAD", clue: "Feeling unhappy or sorrowful.", vi: "Buồn bã." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "PROUD", clue: "Feeling pleased with your good work.", vi: "Tự hào." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "SHY", clue: "Feeling nervous when meeting new people.", vi: "Nhút nhát, ngại ngùng." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "CALM", clue: "Peaceful, relaxed, and not worried.", vi: "Bình tĩnh." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 37: Dụng cụ & Sửa chữa",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "NAIL", clue: "A thin metal pin hammered into wood.", vi: "Cây đinh." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ADAPTER", clue: "A plug used to connect different electrical sockets.", vi: "Bộ chuyển đổi điện." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "HAMMER", clue: "A heavy tool used to hit nails.", vi: "Cái búa." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "DRILL", clue: "A power tool used to make round holes.", vi: "Máy khoan." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "PAINT", clue: "Colored liquid brushed onto walls or wood.", vi: "Nước sơn." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "GLUE", clue: "Sticky liquid used to join things together.", vi: "Keo dán." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "SAW", clue: "A toothed blade used to cut wood.", vi: "Cái cưa." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "ROPE", clue: "Thick strong cord made of twisted fibers.", vi: "Sợi dây thừng." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "PIN", clue: "A short thin wire with a sharp point.", vi: "Đinh ghim." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "TAPE", clue: "Sticky strip used for wrapping or fixing.", vi: "Băng dính." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 38: Bốn mùa & Lễ tết",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "FALL", clue: "American word for autumn when leaves drop.", vi: "Mùa thu." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "APRICOT", clue: "Yellow blossom symbolizing Tet in Southern Vietnam.", vi: "Hoa mai vàng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "SPRING", clue: "The warm season when flowers bloom.", vi: "Mùa xuân." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "PARTY", clue: "A fun gathering with food, music, and friends.", vi: "Bữa tiệc." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BLOOM", clue: "When flower buds open up in spring.", vi: "Nở hoa." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "LUCK", clue: "Good fortune wished at New Year.", vi: "Sự may mắn." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "JOY", clue: "Great happiness and delight.", vi: "Niềm vui." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "PEACH", clue: "Pink blossom symbolizing Tet in Northern Vietnam.", vi: "Hoa đào." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "HAT", clue: "Conical leaf ___ is traditional in Vietnam.", vi: "Nón lá." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "SONG", clue: "Traditional melody sung during festivals.", vi: "Bài ca lễ hội." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 39: Công nghệ cơ bản",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "WIFI", clue: "Wireless connection to the internet.", vi: "Mạng không dây Wi-Fi." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "INTERNET", clue: "Global network connecting computers worldwide.", vi: "Mạng Internet." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "LAPTOP", clue: "A portable computer you can fold and carry.", vi: "Máy tính xách tay." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "VIDEO", clue: "Moving visual images recorded or streamed.", vi: "Đoạn phim video." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "EMAIL", clue: "Electronic message sent over the internet.", vi: "Thư điện tử." },
+            { num: 6, dir: "across", row: 6, col: 4, word: "CHAT", clue: "Friendly online text conversation.", vi: "Trò chuyện trực tuyến." },
+            { num: 7, dir: "down", row: 1, col: 7, word: "APP", clue: "A software program on a smartphone.", vi: "Ứng dụng điện thoại." },
+            { num: 8, dir: "across", row: 4, col: 6, word: "CLICK", clue: "To press a button on a computer mouse.", vi: "Nhấp chuột." },
+            { num: 9, dir: "down", row: 4, col: 9, word: "WEB", clue: "The World Wide ___ of websites.", vi: "Mạng lưới trang web." },
+            { num: 10, dir: "across", row: 8, col: 5, word: "FILE", clue: "A saved document or picture on a computer.", vi: "Tệp tin." }
+          ]
+        },
+        {
+          label: "Dễ - Đề 40: Trường lớp & Môn học",
+          rows: 10, cols: 11,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MATH", clue: "The school subject with numbers and shapes.", vi: "Môn Toán học." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ALPHABET", clue: "All the letters from A to Z.", vi: "Bảng chữ cái." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PENCIL", clue: "Tool for writing that uses an eraser.", vi: "Bút chì." },
+            { num: 4, dir: "down", row: 3, col: 5, word: "CLASS", clue: "A group of students taught together.", vi: "Lớp học." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "BOARD", clue: "Flat surface where the teacher writes.", vi: "Tấm bảng." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "EXAM", clue: "An important test of what you have learned.", vi: "Kỳ thi." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "ART", clue: "Subject where students draw and paint.", vi: "Môn Mỹ thuật." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "STUDY", clue: "To spend time learning about a subject.", vi: "Học tập." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "MAP", clue: "Chart studied in geography class.", vi: "Bản đồ địa lý." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "PAGE", clue: "One side of a sheet of paper in a book.", vi: "Trang sách." }
+]
+},
+{
+label: "Dễ - Đề 41: Thiên nhiên & Cảnh đẹp",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "LAKE", clue: "A large area of fresh water surrounded by land.", vi: "Hồ nước." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "AVALANCH", clue: "A large mass of snow sliding down a mountain.", vi: "Tuyết lở." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "VALLEY", clue: "Low green land between two hills.", vi: "Thung lũng." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "FIELD", clue: "An open area of grass or farmland.", vi: "Cánh đồng." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "STONE", clue: "A small hard piece of rock.", vi: "Hòn đá." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "HILL", clue: "A raised area of land smaller than a mountain.", vi: "Ngọn đồi." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "SEA", clue: "The salty water covering much of Earth.", vi: "Biển cả." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "GRASS", clue: "Short green plants covering lawns and parks.", vi: "Bãi cỏ xanh." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "SAND", clue: "Tiny yellow grains found on beaches.", vi: "Cát biển." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "WAVE", clue: "Moving ridge of water on the ocean surface.", vi: "Con sóng biển." }
+]
+},
+{
+label: "Dễ - Đề 42: Quần áo & Thời trang",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BELT", clue: "Strap worn around your waist.", vi: "Thắt lưng." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "EARRINGS", clue: "Jewelry worn on the ears.", vi: "Bông tai/khuyên tai." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "JEANS", clue: "Trousers made of strong blue denim.", vi: "Quần bò/quần jeans." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "SKIRT", clue: "Garment hanging from the waist worn by girls.", vi: "Chân váy." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "BOOTS", clue: "Sturdy shoes covering the foot and ankle.", vi: "Đôi ủng/giày bốt." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "VEST", clue: "Sleeveless garment worn over a shirt.", vi: "Áo ghi-lê." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "TIE", clue: "Long narrow cloth worn around a shirt collar.", vi: "Cà vạt." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "GLOVE", clue: "Covering for the hand with separate fingers.", vi: "Găng tay." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "CAP", clue: "Soft sports hat with a peak.", vi: "Mũ lưỡi trai." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "SUIT", clue: "Matching jacket and trousers for formal wear.", vi: "Bộ đồ com-lê." }
+]
+},
+{
+label: "Dễ - Đề 43: Bữa sáng & Món ăn nhẹ",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "EGGS", clue: "Oval food laid by hens, often fried for breakfast.", vi: "Trứng gà." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "OATMEAL", clue: "Warm porridge made from rolled oats.", vi: "Cháo yến mạch." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "CEREAL", clue: "Breakfast grains eaten with cold milk.", vi: "Ngũ cốc ăn sáng." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "DONUT", clue: "Sweet fried ring-shaped cake.", vi: "Bánh vòng donut." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "BACON", clue: "Thin slices of salted smoked pork.", vi: "Thịt xông khói." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "SOUP", clue: "Warm liquid dish made with meat or vegetables.", vi: "Món súp/canh." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "HAM", clue: "Cooked meat from the upper leg of a pig.", vi: "Thịt giăm bông." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "CREPE", clue: "Very thin French pancake.", vi: "Bánh kếp mỏng." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "BUN", clue: "Small round sweet bread roll.", vi: "Bánh mì tròn nhỏ." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "TART", clue: "Small open pastry filled with fruit or custard.", vi: "Bánh tart." }
+]
+},
+{
+label: "Dễ - Đề 44: Động vật rừng xanh",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BEAR", clue: "Large heavy wild mammal with thick fur.", vi: "Con gấu." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ELEPHANT", clue: "Huge gray animal with a long trunk.", vi: "Con voi." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "MONKEY", clue: "Clever animal that climbs trees and eats bananas.", vi: "Con khỉ." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "ZEBRA", clue: "African horse-like animal with black and white stripes.", vi: "Ngựa vằn." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "PANDA", clue: "Black and white bear that eats bamboo.", vi: "Gấu trúc." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "DEER", clue: "Graceful forest animal; males have antlers.", vi: "Con hươu/nai." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "FOX", clue: "Clever wild animal with a bushy tail.", vi: "Con cáo." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "SNAKE", clue: "Long legless reptile that slithers.", vi: "Con rắn." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "APE", clue: "Large tailless primate like a chimpanzee.", vi: "Vượn người." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "HARE", clue: "Fast wild animal like a large rabbit.", vi: "Thỏ rừng." }
+]
+},
+{
+label: "Dễ - Đề 45: Vật dụng phòng tắm",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BATH", clue: "Washing your whole body in a tub of water.", vi: "Tắm bồn." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "AEROSOL", clue: "Spray can used for deodorant or hairspray.", vi: "Bình xịt." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "SHOWER", clue: "Spray of water you stand under to wash.", vi: "Vòi hoa sen." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "WATER", clue: "Clear liquid flowing from the tap.", vi: "Nước sạch." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "TOWEL", clue: "Cloth used to dry your wet skin.", vi: "Khăn tắm." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "COMB", clue: "Flat plastic tool for neatening hair.", vi: "Cái lược." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "TAP", clue: "Valve controlling water flow into a sink.", vi: "Vòi nước." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "CREAM", clue: "Soft lotion applied to keep skin smooth.", vi: "Kem dưỡng da." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "MUG", clue: "Cup used to hold toothbrushes.", vi: "Cốc đựng bàn chải." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "FOAM", clue: "Mass of tiny soap bubbles.", vi: "Bọt xà phòng." }
+]
+},
+{
+label: "Dễ - Đề 46: Tính từ miêu tả",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "TALL", clue: "Of great height, opposite of short.", vi: "Cao lớn." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ATTRACT", clue: "Pleasing to look at; pretty or handsome.", vi: "Thu hút, xinh đẹp." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "CLEVER", clue: "Quick to learn and understand things.", vi: "Thông minh, lanh lợi." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "YOUNG", clue: "Having lived for only a short time.", vi: "Trẻ tuổi." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "QUIET", clue: "Making very little or no noise.", vi: "Yên tĩnh, trầm lặng." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "BUSY", clue: "Having a lot of work or things to do.", vi: "Bận rộn." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "BIG", clue: "Large in size or amount.", vi: "To lớn." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "SWEET", clue: "Tasting like sugar or honey.", vi: "Ngọt ngào." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "DRY", clue: "Free from water or moisture.", vi: "Khô ráo." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "RICH", clue: "Having a lot of money or valuable things.", vi: "Giàu có." }
+]
+},
+{
+label: "Dễ - Đề 47: Hoạt động cuối tuần",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CAMP", clue: "To sleep outdoors in a tent.", vi: "Cắm trại." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ADVENTU", clue: "An exciting and unusual experience.", vi: "Chuyến phiêu lưu." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "PICNIC", clue: "An outdoor meal eaten on a blanket in a park.", vi: "Chuyến dã ngoại." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "MOVIE", clue: "A film watched at the cinema or home.", vi: "Bộ phim." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "RELAX", clue: "To rest and enjoy free time.", vi: "Thư giãn." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "SHOP", clue: "To visit stores to buy things.", vi: "Đi mua sắm." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "HIKE", clue: "A long walk in the countryside or hills.", vi: "Đi bộ đường dài." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "VISIT", clue: "To go see family or friends.", vi: "Thăm hỏi." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "NAP", clue: "A short daytime rest.", vi: "Giấc ngủ trưa." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "COOK", clue: "To prepare tasty meals in the kitchen.", vi: "Nấu ăn." }
+]
+},
+{
+label: "Dễ - Đề 48: Văn phòng phẩm",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CLIP", clue: "Small wire loop holding papers together.", vi: "Kẹp giấy." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ENVELOP", clue: "Paper cover used for mailing a letter.", vi: "Phong bì thư." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "ERASER", clue: "Rubber piece used to rub out pencil marks.", vi: "Cục tẩy/gôm." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "STAMP", clue: "Small sticky square put on mailed letters.", vi: "Con tem thư." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "RULER", clue: "Flat strip with inches or centimeters marked.", vi: "Thước kẻ." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "CARD", clue: "Stiff piece of paper with greetings or notes.", vi: "Tấm thiệp/thẻ." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "INK", clue: "Colored liquid inside pens and printers.", vi: "Mực viết." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "NOTE", clue: "Short written reminder on paper.", vi: "Ghi chú." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "PAD", clue: "Block of blank sheets joined at one edge.", vi: "Tập giấy ghi chú." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "FILE", clue: "Folder keeping documents organized.", vi: "Tập hồ sơ." }
+]
+},
+{
+label: "Dễ - Đề 49: Đồ ngọt & Tráng miệng",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "MINT", clue: "Cool fresh herb flavor used in candies.", vi: "Vị bạc hà." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ICECREA", clue: "Cold sweet frozen dairy dessert.", vi: "Kem lạnh." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "WAFFLE", clue: "Crisp grid-patterned cake eaten with syrup.", vi: "Bánh quế tổ ong." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "FUDGE", clue: "Soft rich candy made from sugar, butter, and milk.", vi: "Kẹo mềm bơ sữa." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "JELLY", clue: "Clear wobbling fruit-flavored dessert.", vi: "Thạch rau câu." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "CONE", clue: "Crisp wafer holder for scoops of ice cream.", vi: "Ốc quế đựng kem." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "GUM", clue: "Chewy sweet treat you do not swallow.", vi: "Kẹo cao su." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "SYRUP", clue: "Thick sweet liquid poured over pancakes.", vi: "Xi-rô ngọt." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "BAR", clue: "Rectangular block of chocolate.", vi: "Thanh sô-cô-la." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "CAKE", clue: "Sweet baked treat with frosting.", vi: "Bánh kem." }
+]
+},
+{
+label: "Dễ - Đề 50: Cuộc sống hằng ngày",
+rows: 10, cols: 11,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "WAKE", clue: "To stop sleeping and open your eyes.", vi: "Thức dậy." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "AFTERNO", clue: "The part of the day between noon and evening.", vi: "Buổi chiều." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "DINNER", clue: "The main meal eaten in the evening.", vi: "Bữa tối." },
+{ num: 4, dir: "down", row: 3, col: 5, word: "SLEEP", clue: "To rest your body and mind at night.", vi: "Đi ngủ." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "LUNCH", clue: "The midday meal eaten around noon.", vi: "Bữa trưa." },
+{ num: 6, dir: "across", row: 6, col: 4, word: "WORK", clue: "Job or tasks people do to earn a living.", vi: "Làm việc." },
+{ num: 7, dir: "down", row: 1, col: 7, word: "BED", clue: "Where you lie down under a blanket.", vi: "Chiếc giường." },
+{ num: 8, dir: "across", row: 4, col: 6, word: "SMILE", clue: "Happy expression when greeting someone.", vi: "Mỉm cười." },
+{ num: 9, dir: "down", row: 4, col: 9, word: "TEA", clue: "Afternoon drink enjoyed with biscuits.", vi: "Trà chiều." },
+{ num: 10, dir: "across", row: 8, col: 5, word: "HOME", clue: "The place where you live and feel safe.", vi: "Tổ ấm/nhà." }
+]
 }
+
 ],
 medium: [
 {
@@ -705,7 +1345,647 @@ words: [
             { num: 9, dir: "down", row: 5, col: 10, word: "STREET", clue: "___ food refers to ready-to-eat meals sold by vendors in public.", vi: "Ẩm thực đường phố (___ food) bán tại các quầy hàng vỉa hè." },
             { num: 10, dir: "across", row: 9, col: 7, word: "PASTRY", clue: "Baked sweet dough used to make croissants, pies, and tarts.", vi: "Các loại bánh nướng ngàn lớp như bánh sừng bò (croissant) hay bánh tart." }
           ]
-        }
+        },
+{
+          label: "Trung bình - Đề 11: Khoa học & Thí nghiệm",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "STEAM", clue: "Hot mist rising from boiling water.", vi: "Hơi nước bốc lên khi đun sôi." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "TELESCO", clue: "Instrument used to observe distant stars.", vi: "Kính thiên văn." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "MAGNET", clue: "Object that attracts iron and steel.", vi: "Nam châm hút sắt." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "VAPOR", clue: "Gas or mist formed from liquid.", vi: "Hơi nước hoặc khí bốc lên." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SAMPLE", clue: "A small part taken to test or study.", vi: "Mẫu vật thí nghiệm." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "SOLIDS", clue: "Firm substances that keep their shape.", vi: "Các chất rắn giữ nguyên hình dạng." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "PRISM", clue: "Glass shape that splits white light into colors.", vi: "Lăng kính tách ánh sáng." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "ORBIT", clue: "Curved path of a planet around a star.", vi: "Quỹ đạo chuyển động." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "ATOMS", clue: "Tiny building blocks of all matter.", vi: "Các nguyên tử." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "SOLAR", clue: "Relating to or powered by the sun.", vi: "Thuộc về Mặt Trời." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 12: Du lịch & Văn hóa",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GUIDE", clue: "Person who leads visitors and explains sights.", vi: "Hướng dẫn viên du lịch." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "UMBRELL", clue: "Folding shade against sun or rain.", vi: "Chiếc ô/dù che mưa nắng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CUSTOM", clue: "Traditional habit shared by a group.", vi: "Phong tục truyền thống." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "RESORT", clue: "A popular place for relaxing holidays.", vi: "Khu nghỉ dưỡng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "HOSTEL", clue: "Budget accommodation often with shared rooms.", vi: "Nhà trọ/nhà nghỉ du lịch." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "VOYAGE", clue: "A long journey, especially by sea.", vi: "Chuyến hải trình dài ngày." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "CABIN", clue: "Small room on a ship or wooden house.", vi: "Cabin tàu hoặc nhà gỗ nhỏ." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "ATLAS", clue: "A book of maps of the world.", vi: "Tập bản đồ địa lý." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "ROUTE", clue: "A planned path from one place to another.", vi: "Tuyến đường di chuyển." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "SAFARI", clue: "An expedition to watch wild animals.", vi: "Chuyến thám hiểm ngắm thú hoang." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 13: Công nghệ & Thiết bị",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MOUSE", clue: "Handheld device moved to point on screen.", vi: "Chuột máy tính." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OPERATI", clue: "System software running a computer.", vi: "Hệ điều hành." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "SCREEN", clue: "Flat display showing text and images.", vi: "Màn hình hiển thị." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "SENSOR", clue: "Device that detects light, heat, or motion.", vi: "Cảm biến điện tử." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "ROUTER", clue: "Device that directs internet network traffic.", vi: "Bộ định tuyến mạng." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "SERVER", clue: "Powerful computer providing data to others.", vi: "Máy chủ dữ liệu." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "PIXEL", clue: "Tiny dot making up a digital image.", vi: "Điểm ảnh trên màn hình." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "MODEM", clue: "Device connecting a home to the internet.", vi: "Thiết bị điều chế mạng." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "DRONE", clue: "Remotely controlled flying machine.", vi: "Thiết bị bay không người lái." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "MOBILE", clue: "Portable phone you can carry anywhere.", vi: "Điện thoại di động." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 14: Kiến trúc & Xây dựng",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "BRICK", clue: "Hard rectangular block used to build walls.", vi: "Viên gạch xây tường." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "REMODEL", clue: "To rebuild or change the structure of a room.", vi: "Cải tạo, sửa sang lại." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CEMENT", clue: "Gray powder mixed with water to bind bricks.", vi: "Xi măng xây dựng." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "PILLAR", clue: "Tall upright post supporting a roof or arch.", vi: "Cột trụ chống đỡ." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "CEILIN", clue: "Upper interior surface of a room.", vi: "Trần nhà." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "TIMBER", clue: "Wood prepared for building and carpentry.", vi: "Gỗ xây dựng." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "ARCH", clue: "Curved structure spanning an opening.", vi: "Vòm cửa hoặc vòm cầu." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "STAIR", clue: "One of a series of steps going up or down.", vi: "Bậc cầu thang." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "SLAB", clue: "Thick flat piece of stone or concrete.", vi: "Tấm bê tông hoặc đá dày." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "BEAM", clue: "Long strong piece of wood or steel supporting weight.", vi: "Dầm hoặc xà ngang chịu lực." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 15: Thói quen & Lối sống",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "HABIT", clue: "Something you do regularly, often automatically.", vi: "Thói quen hằng ngày." },
+            { num: 2, dir: 1 ? "down" : "down", row: 1, col: 2, word: "ROUTINES", clue: "Fixed sequences of daily actions.", vi: "Lịch trình/thói quen đều đặn." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "FITNESS", clue: "Condition of being physically fit and healthy.", vi: "Thể lực và sự dẻo dai." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "RELAX", clue: "To rest and become less tense.", vi: "Thư giãn, nghỉ ngơi." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "HOBBY", clue: "Activity done regularly for pleasure in free time.", vi: "Sở thích cá nhân." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "MINDFUL", clue: "Paying calm attention to the present moment.", vi: "Chánh niệm, tỉnh thức." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "JOG", clue: "To run at a slow, steady pace.", vi: "Chạy bộ chậm." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "DAILY", clue: "Happening every single day.", vi: "Hằng ngày." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "NAP", clue: "A short sleep during the day.", vi: "Giấc ngủ ngắn ban ngày." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "CALM", clue: "Peaceful, quiet, and free from worry.", vi: "Bình tĩnh, điềm đạm." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 16: Giao tiếp & Ngôn ngữ",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SPEAK", clue: "To say words aloud using your voice.", vi: "Nói chuyện bằng lời." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "PHRASE", clue: "A small group of words expressing an idea.", vi: "Cụm từ." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "ACCENT", clue: "Way of pronouncing words in a region.", vi: "Giọng điệu phát âm." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "DIALOG", clue: "A conversation between two or more people.", vi: "Cuộc đối thoại." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "IDIOM", clue: "Phrase whose meaning differs from literal words.", vi: "Thành ngữ." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "GRAMMAR", clue: "Rules for arranging words into sentences.", vi: "Ngữ pháp." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "VERB", clue: "Action or state word in a sentence.", vi: "Động từ." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "NOUN", clue: "Word naming a person, place, thing, or idea.", vi: "Danh từ." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "SLANG", clue: "Very informal words used in casual speech.", vi: "Tiếng lóng." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "TONE", clue: "Quality or emotion in someone's voice.", vi: "Ngữ điệu hoặc sắc thái giọng." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 17: Nông nghiệp & Cây trồng",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CROP", clue: "Cultivated plant grown in large quantities.", vi: "Cây hoa màu/mùa vụ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "RAINFALL", clue: "Amount of rain falling in an area.", vi: "Lượng mưa." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "HARVEST", clue: "Gathering ripe crops from the fields.", vi: "Thu hoạch mùa màng." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "PESTLE", clue: "Tool used in a mortar to crush seeds or spices.", vi: "Cái chày giã." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "PLOUGH", clue: "Farm tool used to turn soil before planting.", vi: "Cái cày ruộng." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "COMPOST", clue: "Decayed organic matter used to enrich soil.", vi: "Phân ủ hữu cơ." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "ROOT", clue: "Part of a plant growing underground.", vi: "Rễ cây." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "STEM", clue: "Main stalk of a plant supporting leaves.", vi: "Thân cây." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "BAMBOO", clue: "Tall woody grass common in Asia.", vi: "Cây tre/trúc." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "PADDY", clue: "Flooded field where rice is grown.", vi: "Ruộng lúa nước." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 18: Điện ảnh & Truyền hình",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SCENE", clue: "Part of a film or play happening in one place.", vi: "Cảnh quay trong phim." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "CINEMAS", clue: "Theaters where movies are shown on big screens.", vi: "Rạp chiếu phim." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "ACTOR", clue: "Person who performs a role in a film or play.", vi: "Diễn viên." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "SCRIPT", clue: "Written text of dialogue and action for a film.", vi: "Kịch bản phim." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "DRAMA", clue: "Serious or emotional story in film or theater.", vi: "Phim kịch/chính kịch." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "COMEDY", clue: "Entertaining film or show meant to make people laugh.", vi: "Phim hài." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "PLOT", clue: "Main events and storyline of a movie.", vi: "Cốt truyện." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "CAST", clue: "All the actors performing in a movie.", vi: "Dàn diễn viên." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "REEL", clue: "Roll of movie film or short video clip.", vi: "Cuộn phim hoặc thước phim ngắn." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "ROLE", clue: "Character played by an actor.", vi: "Vai diễn." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 19: Địa lý thế giới",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "COAST", clue: "Land next to the sea or ocean.", vi: "Bờ biển/ven biển." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OURSELF", clue: "Reflexive form used in 'by ourselves'.", vi: "Chính chúng ta." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "VALLEY", clue: "Low land between hills or mountains.", vi: "Thung lũng." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "SUMMIT", clue: "The highest point or top of a mountain.", vi: "Đỉnh núi." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BASIN", clue: "Area of land drained by a river system.", vi: "Lưu vực sông." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "DELTA", clue: "Fertile land at a river mouth where it splits.", vi: "Đồng bằng châu thổ." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "CAPE", clue: "Point of land sticking out into the sea.", vi: "Mũi đất nhô ra biển." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "REEF", clue: "Ridge of rock or coral near the sea surface.", vi: "Rạn san hô hoặc bãi đá ngầm." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "DUNE", clue: "Hill of sand formed by wind in deserts or beaches.", vi: "Đụn cát." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "STRAIT", clue: "Narrow passage of water connecting two seas.", vi: "Eo biển." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 20: Thời trang & Phụ kiện",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "JACKET", clue: "Short coat worn over a shirt or sweater.", vi: "Áo khoác ngắn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ACCESSO", clue: "Extra items like bags or belts matching clothes.", vi: "Phụ kiện thời trang." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "COTTON", clue: "Soft natural fabric made from plant fibers.", vi: "Vải cotton." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "BUTTON", clue: "Small round fastener pushed through a hole.", vi: "Cúc áo/nút áo." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "ZIPPER", clue: "Fastener with two rows of teeth pulled together.", vi: "Khóa kéo." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "SWEATER", clue: "Warm knitted garment worn on the upper body.", vi: "Áo len dài tay." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "SILK", clue: "Smooth glossy fabric produced by silkworms.", vi: "Vải lụa tơ tằm." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "LINEN", clue: "Cool light fabric made from flax plants.", vi: "Vải lanh." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "DENIM", clue: "Strong blue cotton cloth used for jeans.", vi: "Vải bò/denim." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "COLLAR", clue: "Band around the neck of a shirt or coat.", vi: "Cổ áo." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 21: Văn phòng & Làm việc nhóm",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "AGENDA", clue: "List of topics to discuss in a meeting.", vi: "Chương trình nghị sự/cuộc họp." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "DEADLIN", clue: "Latest time or date by which work must finish.", vi: "Hạn chót công việc." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "REPORT", clue: "Written or spoken account of work or facts.", vi: "Báo cáo công việc." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "FOLDER", clue: "Folded cover for holding loose papers.", vi: "Bìa hồ sơ." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "STAPLER", clue: "Office tool that joins papers with metal pins.", vi: "Máy dập ghim." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "PROJECT", clue: "Planned piece of work with a specific goal.", vi: "Dự án công việc." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "MEMO", clue: "Short written note sent within an office.", vi: "Bản ghi nhớ nội bộ." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "BRIEF", clue: "Short summary of instructions or facts.", vi: "Bản tóm tắt ngắn gọn." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "SHIFT", clue: "Scheduled period of work time.", vi: "Ca làm việc." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "TASK", clue: "Piece of work to be done.", vi: "Nhiệm vụ/đầu việc." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 22: Lễ hội & Kỷ niệm",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "PARADE", clue: "Public procession with music and costumes.", vi: "Lễ diễu hành." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "FIREWOR", clue: "Explosive lights shown in the sky at night.", vi: "Pháo hoa lễ hội." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "FESTIVAL", clue: "Special celebration with events and traditions.", vi: "Lễ hội." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "BANQUET", clue: "Large formal feast for many guests.", vi: "Bữa tiệc chiêu đãi lớn." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "RIBBON", clue: "Long narrow strip of cloth used for decoration.", vi: "Dải ruy băng trang trí." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CELEBR", clue: "To mark a happy event with festivities.", vi: "Ăn mừng/kỷ niệm." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "TOAST", clue: "Raising a glass to wish health or success.", vi: "Nâng ly chúc mừng." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "CAROL", clue: "Joyful holiday song.", vi: "Bài hát lễ hội/Giáng sinh." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "CROWN", clue: "Ornamental headdress worn by royalty.", vi: "Vương miện." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "GATHER", clue: "To come together in a group.", vi: "Sum họp, tụ họp." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 23: Động vật hoang dã",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CAMEL", clue: "Desert animal with humps that stores water well.", vi: "Con lạc đà sa mạc." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "LEOPARD", clue: "Spotted big cat that climbs trees easily.", vi: "Báo hoa mai có đốm." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CHEETAH", clue: "Fastest land animal with black tear marks.", vi: "Báo gấm chạy nhanh nhất." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "KOALA", clue: "Tree-living Australian marsupial eating eucalyptus.", vi: "Gấu túi Koala Úc." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BISON", clue: "Large shaggy wild ox of North America.", vi: "Bò rừng Bison." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "GORILLA", clue: "Largest living ape with strong arms.", vi: "Khỉ đột lớn." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "WOLF", clue: "Wild dog-like animal hunting in packs.", vi: "Con sói hoang." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "HYENA", clue: "Savanna scavenger known for laugh-like calls.", vi: "Linh cẩu." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "OTTER", clue: "Playful mammal that swims well in rivers or sea.", vi: "Con rái cá." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "STAG", clue: "Adult male deer often with antlers.", vi: "Hươu đực có gạc." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 24: Cảm xúc & Tính cách",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "PROUD", clue: "Feeling satisfaction from a good achievement.", vi: "Tự hào." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "GENEROU", clue: "Willing to give and share freely with others.", vi: "Hào phóng, rộng lượng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PATIENT", clue: "Able to wait calmly without getting annoyed.", vi: "Kiên nhẫn." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "HUMBLE", clue: "Modest and not thinking you are better than others.", vi: "Khiêm tốn." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BRAVE", clue: "Ready to face danger or difficulty.", vi: "Dũng cảm." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CHEERFU", clue: "Full of good spirits and happiness.", vi: "Vui tươi, phấn khởi." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "SHY", clue: "Nervous or quiet around other people.", vi: "Nhút nhát, e dè." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "HONEST", clue: "Always telling the truth and fair.", vi: "Trung thực, thật thà." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "POLITE", clue: "Showing good manners and respect.", vi: "Lịch sự, lễ phép." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "EAGER", clue: "Wanting to do something very much.", vi: "Háo hức, mong chờ." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 25: Giao thông & Đường phố",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SIGNAL", clue: "Light or sign giving instructions to drivers.", vi: "Tín hiệu giao thông." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "HIGHWAY", clue: "Major wide road for fast long-distance travel.", vi: "Đường cao tốc." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "TRAFFIC", clue: "Vehicles moving along roads or streets.", vi: "Giao thông/xe cộ." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "PARKING", clue: "Leaving a vehicle in a designated space.", vi: "Đỗ xe." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "PEDESTR", clue: "Person walking along a street.", vi: "Người đi bộ." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "JUNCTIO", clue: "Place where two or more roads meet.", vi: "Ngã ba/ngã tư giao lộ." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "LANE", clue: "Divided strip of road for one line of traffic.", vi: "Làn đường." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "BRAKE", clue: "Device used to slow down or stop a vehicle.", vi: "Phanh/thắng xe." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "TOLL", clue: "Fee paid to use certain bridges or roads.", vi: "Phí cầu đường." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "CURB", clue: "Stone edge along a sidewalk.", vi: "Bó vỉa hè." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 26: Âm thanh & Nhạc cụ",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "FLUTE", clue: "Wind instrument blown across a hole.", vi: "Cây sáo ngang." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "TRUMPET", clue: "Brass instrument with a bright loud sound.", vi: "Kèn trumpet đồng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "MELODY", clue: "Main tune of a song you can hum.", vi: "Giai điệu bài hát." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "HARMONY", clue: "Pleasing combination of musical notes played together.", vi: "Hòa âm." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "TEMPO", clue: "Speed at which a piece of music is played.", vi: "Nhịp độ âm nhạc." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "ACOUSTI", clue: "Using natural sound without electronic amplification.", vi: "Âm mộc/âm học." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "CHORD", clue: "Group of notes sounded together.", vi: "Hợp âm." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "SCALE", clue: "Ordered series of musical notes.", vi: "Gam nhạc/âm giai." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "SOLO", clue: "Piece performed by one musician alone.", vi: "Độc tấu/đơn ca." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "BEAT", clue: "Regular pulse or rhythm in music.", vi: "Phách/nhịp trống." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 27: Thực phẩm & Gia vị",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "PEPPER", clue: "Spicy ground black or white seasoning.", vi: "Hạt tiêu cay." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "CINNAMO", clue: "Warm sweet spice from tree bark.", vi: "Quế thơm." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "BUTTER", clue: "Yellow dairy spread made from cream.", vi: "Bơ sữa." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "ALMOND", clue: "Sweet nut inside a hard shell.", vi: "Hạt hạnh nhân." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "OLIVE", clue: "Small fruit pressed for healthy cooking oil.", vi: "Quả ô liu." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CASHEW", clue: "Curved nut popular in snacks and stir-fries.", vi: "Hạt điều." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "CLOVE", clue: "Strong aromatic dried flower bud spice.", vi: "Đinh hương." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "BASIL", clue: "Fragrant green herb used in sauces and soups.", vi: "Rau húng quế." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "DILL", clue: "Feathery herb often paired with fish.", vi: "Rau thì là." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "THYME", clue: "Small-leaved herb used in cooking.", vi: "Cỏ xạ hương." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 28: Giáo dục & Đại học",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "THESIS", clue: "Long research paper written for a degree.", vi: "Luận văn tốt nghiệp." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "SCHOLAR", clue: "Student or financial award for study.", vi: "Học bổng/học giả." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "CAMPUS", clue: "Grounds and buildings of a university.", vi: "Khuôn viên trường đại học." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "TUTOR", clue: "Teacher giving individual or small-group lessons.", vi: "Gia sư/trợ giảng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SEMINAR", clue: "Discussion class on a specific topic.", vi: "Buổi thảo luận chuyên đề." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "LECTURE", clue: "Educational talk given to students.", vi: "Bài giảng." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "GRADE", clue: "Score or letter showing how well you did.", vi: "Điểm số/xếp loại." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "MAJOR", clue: "Main subject a student studies at college.", vi: "Chuyên ngành chính." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "DEAN", clue: "Senior official leading a university faculty.", vi: "Trưởng khoa." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "QUIZ", clue: "Short informal test of knowledge.", vi: "Bài kiểm tra ngắn." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 29: Thể thao dưới nước & Phiêu lưu",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "DIVING", clue: "Jumping or swimming deep under water.", vi: "Lặn sâu." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "SAILING", clue: "Traveling in a boat powered by wind.", vi: "Đi thuyền buồm." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "RAFTING", clue: "Riding an inflatable boat down fast rivers.", vi: "Chèo bè vượt thác." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "ANCHOR", clue: "Heavy metal hook dropped to hold a boat steady.", vi: "Cái neo tàu." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SNORKEL", clue: "Breathing tube used while floating face-down.", vi: "Ống thở lặn nổi." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "PADDLE", clue: "Short pole with blade used to move a canoe.", vi: "Mái chèo." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "BUOY", clue: "Floating marker in water for safety or routes.", vi: "Phao tiêu trên biển." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "HULL", clue: "Main watertight body of a ship or boat.", vi: "Thân tàu thủy." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "MAST", clue: "Tall upright pole supporting sails.", vi: "Cột buồm." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "CREW", clue: "Group of people working together on a boat.", vi: "Thủy thủ đoàn." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 30: Sức khỏe & Dinh dưỡng",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "FIBER", clue: "Plant material in food aiding digestion.", vi: "Chất xơ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "VITAMIN", clue: "Essential nutrient needed in small amounts.", vi: "Vitamin." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PROTEIN", clue: "Nutrient in meat, eggs, and beans building muscle.", vi: "Chất đạm/protein." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "CALCIU", clue: "Mineral important for strong bones and teeth.", vi: "Canxi." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "HYDRATE", clue: "To give the body enough water to stay healthy.", vi: "Bù nước cho cơ thể." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CALORIE", clue: "Unit measuring energy provided by food.", vi: "Calo năng lượng." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "IRON", clue: "Mineral helping blood carry oxygen.", vi: "Chất sắt." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "DAIRY", clue: "Foods made from milk like yogurt and cheese.", vi: "Sản phẩm từ sữa." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "GRAIN", clue: "Seed crop like wheat, oats, or rice.", vi: "Ngũ cốc." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "DIET", clue: "Food and drink a person regularly eats.", vi: "Chế độ ăn uống." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 31: Mua sắm & Dịch vụ",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CART", clue: "Wheeled basket pushed around a store.", vi: "Xe đẩy mua sắm." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "RECEIPT", clue: "Paper or digital proof of what you paid.", vi: "Hóa đơn thanh toán." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "BARGAIN", clue: "Item bought for a lower price than usual.", vi: "Món hời/mặc cả." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "COUPON", clue: "Ticket or code giving a discount.", vi: "Phiếu giảm giá." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "REFUND", clue: "Money returned when you bring back an item.", vi: "Hoàn tiền." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "DELIVER", clue: "To bring goods to a customer's address.", vi: "Giao hàng." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "SALE", clue: "Event where shops lower prices.", vi: "Đợt giảm giá." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "BRAND", clue: "Name or identity of a product maker.", vi: "Thương hiệu." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "AISLE", clue: "Passage between shelves in a supermarket.", vi: "Lối đi giữa các kệ hàng." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "TAG", clue: "Small label showing price or size.", vi: "Nhãn giá/nhãn mác." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 32: Tương lai & Khám phá",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "QUEST", clue: "Long search for something important or exciting.", vi: "Cuộc tìm kiếm/hành trình." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "FRONTIE", clue: "Edge of explored territory or new knowledge.", vi: "Biên giới/lĩnh vực mới." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "PIONEER", clue: "Person who is first to explore or develop something.", vi: "Người tiên phong." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "VISION", clue: "Idea or picture of what the future could be.", vi: "Tầm nhìn." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "COMPASS", clue: "Tool showing direction toward North.", vi: "La bàn." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "HORIZON", clue: "Line where earth and sky seem to meet.", vi: "Đường chân trời." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "BEACON", clue: "Guiding light or signal.", vi: "Ngọn đèn hiệu dẫn đường." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "CHART", clue: "Map or diagram giving helpful information.", vi: "Hải đồ/biểu đồ." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "TREK", clue: "Long walk or hike in rough country.", vi: "Chuyến đi bộ đường dài." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "GOAL", clue: "Aim or desired result you work toward.", vi: "Mục tiêu." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 33: Trò chơi trí tuệ & Đố vui",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "LOGIC", clue: "Clear reasoning used to solve problems.", vi: "Logic/suy luận hợp lý." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ANAGRAM", clue: "Word made by rearranging letters of another word.", vi: "Từ đảo chữ cái." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "RIDDLE", clue: "Clever puzzle question with a hidden answer.", vi: "Câu đố mẹo." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "CIPHER", clue: "Secret way of writing messages in code.", vi: "Mật mã." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SEQUENCE", clue: "Order in which numbers or events follow.", vi: "Chuỗi/dãy theo thứ tự." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "PATTERN", clue: "Repeated design or regular arrangement.", vi: "Quy luật/họa tiết lặp lại." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "CLUE", clue: "Helpful hint that leads to an answer.", vi: "Manh mối/gợi ý." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "MAZE", clue: "Complicated network of paths to find a way out.", vi: "Mê cung." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "HINT", clue: "Small piece of advice or information.", vi: "Gợi ý nhỏ." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "SOLVE", clue: "To find the correct answer to a puzzle.", vi: "Giải đáp." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 34: Thiên văn & Chòm sao",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CRATER", clue: "Bowl-shaped hole on a moon or planet.", vi: "Miệng hố thiên thạch." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ECLIPSE", clue: "Shadow event when one body blocks light.", vi: "Nhật thực hoặc nguyệt thực." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "COSMOS", clue: "The universe seen as a well-ordered whole.", vi: "Vũ trụ bao la." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "ZENITH", clue: "Point in the sky directly above your head.", vi: "Thiên đỉnh." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "AURORA", clue: "Colorful natural light display in polar skies.", vi: "Cực quang." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "ASTEROI", clue: "Rocky body orbiting the sun in space.", vi: "Tiểu hành tinh." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "NOVA", clue: "Star that suddenly shines much brighter.", vi: "Tân tinh." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "SATURN", clue: "Ringed gas giant planet in our solar system.", vi: "Sao Thổ." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "VENUS", clue: "Bright planet often seen near dawn or dusk.", vi: "Sao Kim." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "PLUTO", clue: "Famous dwarf planet in the outer solar system.", vi: "Sao Diêm Vương." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 35: Kiến thức Lịch sử",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CASTLE", clue: "Large fortified stone building from medieval times.", vi: "Lâu đài cổ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ARCHAE", clue: "Study of ancient human history through digging.", vi: "Khảo cổ học." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "KNIGHT", clue: "Armored warrior serving a king in the Middle Ages.", vi: "Hiệp sĩ thời trung cổ." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "TEMPLE", clue: "Sacred building used for worship and prayer.", vi: "Ngôi đền/chùa." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "SHIELD", clue: "Broad piece of armor carried to block weapons.", vi: "Chiếc khiên bảo vệ." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "KINGDOM", clue: "Country or territory ruled by a king or queen.", vi: "Vương quốc." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "SCROLL", clue: "Roll of parchment or paper with ancient writing.", vi: "Cuộn giấy cổ." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "SWORD", clue: "Long metal weapon with a sharp blade and hilt.", vi: "Thanh kiếm." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "TOMB", clue: "Stone chamber where a ruler was buried.", vi: "Lăng mộ." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "CROWN", clue: "Jeweled headpiece worn by a monarch.", vi: "Vương miện." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 36: Môi trường & Năng lượng",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "OZONE", clue: "Protective gas layer high in Earth's atmosphere.", vi: "Tầng ô-zôn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORGANIC", clue: "Grown naturally without synthetic chemicals.", vi: "Hữu cơ tự nhiên." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "TURBINE", clue: "Spinning blades generating clean wind or water power.", vi: "Tuốc-bin gió/nước." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "GLACIER", clue: "Slow-moving river of thick mountain ice.", vi: "Sông băng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "EROSION", clue: "Gradual wearing away of soil by wind or water.", vi: "Sự xói mòn đất." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "BIOMASS", clue: "Organic plant or animal material used as fuel.", vi: "Năng lượng sinh khối." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "POLLEN", clue: "Fine yellow powder produced by flowering plants.", vi: "Phấn hoa." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "SOLAR", clue: "Clean electricity captured from sunlight.", vi: "Năng lượng mặt trời." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "TIDAL", clue: "Power generated by ocean tides rising and falling.", vi: "Năng lượng thủy triều." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "WASTE", clue: "Unwanted materials left over after use.", vi: "Chất thải." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 37: Sách & Văn học",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "NOVEL", clue: "Long fictional story published as a book.", vi: "Tiểu thuyết." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "CHAPTER", clue: "Main numbered division of a book.", vi: "Chương sách." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "AUTHOR", clue: "Writer of a book, article, or story.", vi: "Tác giả." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "POETRY", clue: "Literary art written in verse and rhythm.", vi: "Thơ ca." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "JOURNAL", clue: "Daily personal record of thoughts and events.", vi: "Nhật ký/tạp chí." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "FABLE", clue: "Short moral story often with talking animals.", vi: "Truyện ngụ ngôn." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "INDEX", clue: "Alphabetical list of topics at the back of a book.", vi: "Bảng mục lục tra cứu." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "ESSAY", clue: "Short piece of writing on a particular subject.", vi: "Bài tiểu luận." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "MYTH", clue: "Traditional story about ancient heroes or gods.", vi: "Thần thoại." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "TITLE", clue: "Name given to a book, poem, or film.", vi: "Tiêu đề/tựa đề." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 38: Thể thao mùa đông & Ngoài trời",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SKIING", clue: "Gliding over snow on two long narrow runners.", vi: "Trượt tuyết." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "SKATING", clue: "Moving smoothly across ice on steel blades.", vi: "Trượt băng." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "ARCHERY", clue: "Sport of shooting arrows with a bow.", vi: "Bắn cung." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "CYCLING", clue: "Riding a bicycle for sport or fitness.", vi: "Đua xe đạp." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "HOCKEY", clue: "Fast team game played on ice with sticks and a puck.", vi: "Khúc côn cầu." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CLIMB", clue: "Ascending steep rocks or mountains.", vi: "Leo núi." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "SLED", clue: "Vehicle on runners used for sliding down snow.", vi: "Xe trượt tuyết." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "RELAY", clue: "Team race where runners pass a baton.", vi: "Chạy tiếp sức." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "RINK", clue: "Smooth enclosed sheet of ice for skating.", vi: "Sân trượt băng." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "GOLF", clue: "Sport of hitting a small ball into distant holes.", vi: "Môn đánh gôn." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 39: Máy móc & Công cụ",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "PULLEY", clue: "Wheel with a grooved rim for lifting heavy loads.", vi: "Ròng rọc." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "LEVER", clue: "Rigid bar pivoted on a fulcrum to lift weight.", vi: "Đòn bẩy." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "WRENCH", clue: "Metal tool used for gripping and turning nuts.", vi: "Cờ-lê." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "PISTON", clue: "Sliding cylinder inside an engine.", vi: "Pít-tông động cơ." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "PLIERS", clue: "Pincer tool used for gripping or bending wire.", vi: "Cái kìm." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "VALVE", clue: "Device controlling flow of liquid or gas in a pipe.", vi: "Van điều tiết." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "GEAR", clue: "Toothed wheel that meshes with another in machines.", vi: "Bánh răng." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "AXLE", clue: "Rod passing through the center of a wheel.", vi: "Trục bánh xe." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "BOLT", clue: "Threaded metal pin fastened with a nut.", vi: "Bu-lông." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "CRANE", clue: "Tall machine used to lift heavy building materials.", vi: "Cần cẩu." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 40: Xã hội & Cộng đồng",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MAYOR", clue: "Elected leader of a city or town.", vi: "Thị trưởng." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "CHARITY", clue: "Organization helping people in need.", vi: "Tổ chức từ thiện." },
+            { num: 3, dir: "across", row: 3, col: 2, word: "COUNCIL", clue: "Group of people chosen to make local decisions.", vi: "Hội đồng." },
+            { num: 4, dir: "down", row: 3, col: 6, word: "PUBLIC", clue: "Open and available to all people in a community.", vi: "Công cộng." },
+            { num: 5, dir: "across", row: 5, col: 0, word: "BALLOT", clue: "Paper or electronic vote cast in an election.", vi: "Lá phiếu bầu cử." },
+            { num: 6, dir: "across", row: 7, col: 2, word: "CULTURE", clue: "Arts, beliefs, and way of life of a society.", vi: "Văn hóa." },
+            { num: 7, dir: "down", row: 1, col: 8, word: "LAW", clue: "System of rules recognized by a country.", vi: "Pháp luật." },
+            { num: 8, dir: "across", row: 5, col: 8, word: "CIVIC", clue: "Relating to a city or the duties of citizens.", vi: "Thuộc về công dân/đô thị." },
+            { num: 9, dir: "down", row: 5, col: 10, word: "VOTE", clue: "Formal choice made in an election.", vi: "Bỏ phiếu." },
+            { num: 10, dir: "across", row: 9, col: 7, word: "UNITY", clue: "State of being joined together in agreement.", vi: "Sự đoàn kết." }
+          ]
+        },
+        {
+          label: "Trung bình - Đề 41: Động vật đại dương",
+          rows: 11, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "WALRUS", clue: "Large Arctic sea mammal with two long tusks.", vi: "Con hải mã có ngà." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "DOLPHIN", clue: "Intelligent friendly sea mammal that leaps.", vi: "Cá heo thông minh." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "LOBSTER", clue: "Large marine crustacean with strong front claws.", vi: "Tôm hùm biển." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "TURTLE", clue: "Sea reptile with a hard shell and flippers.", vi: "Rùa biển." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "CORAL", clue: "Colorful marine organisms forming underwater reefs.", vi: "San hô biển." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "SALMON", clue: "Pink-fleshed fish that swims upstream to spawn.", vi: "Cá hồi." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "KELP", clue: "Large brown seaweed growing in underwater forests.", vi: "Tảo bẹ biển." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "TUNA", clue: "Fast-swimming ocean fish popular in sushi.", vi: "Cá ngừ đại dương." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "CLAM", clue: "Bivalve shellfish living buried in sand.", vi: "Con ngao/nghêu." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "ORCA", clue: "Black-and-white whale also called killer whale.", vi: "Cá voi sát thủ." }
+]
+},
+{
+label: "Trung bình - Đề 42: Nghệ thuật Nhiếp ảnh",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "FOCUS", clue: "Adjusting a lens to make an image sharp and clear.", vi: "Lấy nét ảnh." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "SHUTTER", clue: "Camera part that opens briefly to let light in.", vi: "Màn trập máy ảnh." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "TRIPOD", clue: "Three-legged stand holding a camera steady.", vi: "Chân máy ba chân." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "FILTER", clue: "Glass attachment or digital effect changing colors.", vi: "Kính lọc/bộ lọc màu." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "ALBUM", clue: "Book or digital folder storing photographs.", vi: "Cuốn album ảnh." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "PORTRAI", clue: "Photograph or painting focusing on a person's face.", vi: "Ảnh chân dung." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "LENS", clue: "Curved glass piece focusing light in a camera.", vi: "Ống kính máy ảnh." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "FLASH", clue: "Sudden bright light used for photos in the dark.", vi: "Đèn flash." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "ZOOM", clue: "Making a distant subject appear closer.", vi: "Thu phóng ống kính." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "FRAME", clue: "Border surrounding a picture or single shot.", vi: "Khung hình." }
+]
+},
+{
+label: "Trung bình - Đề 43: Nấu ăn & Kỹ thuật bếp",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "ROAST", clue: "To cook meat or vegetables by dry heat in an oven.", vi: "Quay/nướng lò." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "SIMMER", clue: "To cook gently just below boiling temperature.", vi: "Đun liu riu/hầm nhỏ lửa." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "GRILL", clue: "To cook food over direct heat on metal bars.", vi: "Nướng vỉ." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "BLEND", clue: "To mix ingredients smoothly together.", vi: "Xay nhuyễn/trộn đều." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "MINCE", clue: "To chop food into very tiny pieces.", vi: "Băm nhỏ." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "STEAM", clue: "To cook food using hot vapor from boiling water.", vi: "Hấp cách thủy." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "BAKE", clue: "To cook bread or cakes inside an oven.", vi: "Nướng bánh." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "WHISK", clue: "Wire tool used to beat eggs or cream fast.", vi: "Phới đánh trứng." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "BOIL", clue: "To heat liquid until bubbles rise.", vi: "Đun sôi/luộc." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "PEEL", clue: "To remove the outer skin of a fruit or vegetable.", vi: "Gọt vỏ." }
+]
+},
+{
+label: "Trung bình - Đề 44: Kỹ năng mềm & Giao tiếp",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "DEBATE", clue: "Formal discussion of opposing viewpoints.", vi: "Cuộc tranh biện." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "EMPATHY", clue: "Understanding how another person feels.", vi: "Sự đồng cảm." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "MENTOR", clue: "Experienced advisor who guides a younger person.", vi: "Người cố vấn." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "SPEECH", clue: "Formal talk delivered to an audience.", vi: "Bài diễn thuyết." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "LISTEN", clue: "Active skill of paying close attention to speakers.", vi: "Kỹ năng lắng nghe." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "CLARITY", clue: "Quality of being clear and easy to understand.", vi: "Sự rõ ràng, mạch lạc." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "TRUST", clue: "Firm belief in someone's honesty and reliability.", vi: "Sự tin tưởng." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "PITCH", clue: "Short persuasive presentation of an idea.", vi: "Bài thuyết trình ngắn." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "TEAM", clue: "People collaborating toward a shared goal.", vi: "Đội nhóm." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "VOICE", clue: "Power to express opinions and ideas.", vi: "Tiếng nói/giọng nói." }
+]
+},
+{
+label: "Trung bình - Đề 45: Du lịch & Sân bay",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CUSTOM", clue: "Checkpoint where officials inspect travelers' bags.", vi: "Hải quan." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "LUGGAGE", clue: "Suitcases and bags packed for a trip.", vi: "Hành lý." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "RUNWAY", clue: "Long paved strip where airplanes take off.", vi: "Đường băng sân bay." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "BOARDI", clue: "Getting onto an airplane, ship, or train.", vi: "Lên máy bay/tàu." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "TRANSIT", clue: "Passing through an airport to catch another flight.", vi: "Quá cảnh." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "TOURIST", clue: "Person traveling and visiting places for pleasure.", vi: "Khách du lịch." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "VISA", clue: "Official stamp allowing entry into a foreign country.", vi: "Thị thực nhập cảnh." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "GATE", clue: "Exit door in an airport leading to the plane.", vi: "Cổng ra máy bay." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "CREW", clue: "Pilots and flight attendants working on a plane.", vi: "Phi hành đoàn." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "SEAT", clue: "Assigned chair on a flight.", vi: "Chỗ ngồi." }
+]
+},
+{
+label: "Trung bình - Đề 46: Đời sống & Đồ gia dụng",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "VACUUM", clue: "Machine that sucks up dust from floors and rugs.", vi: "Máy hút bụi." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "CURTAIN", clue: "Piece of fabric hung to cover a window.", vi: "Rèm cửa." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "BLENDER", clue: "Electric kitchen appliance for making smoothies.", vi: "Máy xay sinh tố." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "TOASTER", clue: "Electric device that browns slices of bread.", vi: "Máy nướng bánh mì." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "LAUNDRY", clue: "Clothes and sheets that need to be washed.", vi: "Quần áo giặt giũ." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "BLANKET", clue: "Warm thick cover used on a bed.", vi: "Chăn đắp." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "IRON", clue: "Heated metal tool used to press wrinkles out of clothes.", vi: "Bàn là/bàn ủi." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "BROOM", clue: "Long-handled brush for sweeping floors.", vi: "Cây chổi quét nhà." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "MOP", clue: "Sponge or yarn tool for washing floors.", vi: "Cây lau nhà." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "SHELF", clue: "Flat board fixed to a wall to hold books.", vi: "Kệ sách/giá đỡ." }
+]
+},
+{
+label: "Trung bình - Đề 47: Động từ mô tả tư duy",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "DECIDE", clue: "To make a choice after thinking carefully.", vi: "Quyết định." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "EXPLORE", clue: "To travel through or study a new subject.", vi: "Khám phá." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "COMPARE", clue: "To examine similarities and differences.", vi: "So sánh." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "PREDICT", clue: "To say what will happen in the future.", vi: "Dự đoán." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "ANALYZE", clue: "To examine something in detail to understand it.", vi: "Phân tích." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "REFLECT", clue: "To think deeply or carefully about something.", vi: "Suy ngẫm." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "SOLVE", clue: "To find a way to deal with a problem.", vi: "Giải quyết." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "JUDGE", clue: "To form an opinion or conclusion carefully.", vi: "Đánh giá/nhận định." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "PLAN", clue: "To arrange details in advance.", vi: "Lập kế hoạch." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "LEARN", clue: "To gain knowledge or skill by study.", vi: "Học hỏi." }
+]
+},
+{
+label: "Trung bình - Đề 48: Cảnh quan & Kỳ quan",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CANYON", clue: "Deep narrow valley with steep rocky sides.", vi: "Hẻm núi sâu." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "CASCADE", clue: "Small waterfall flowing down rocky steps.", vi: "Thác nước nhỏ nhiều tầng." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "VOLCANO", clue: "Mountain with an opening where lava erupts.", vi: "Núi lửa." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "LAGOON", clue: "Shallow body of water separated from the sea.", vi: "Đầm phá ven biển." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "GEYSER", clue: "Hot spring that shoots water and steam into the air.", vi: "Mạch nước phun nóng." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "PLATEAU", clue: "High level area of flat land.", vi: "Cao nguyên." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "CLIFF", clue: "Steep high rock face especially by the sea.", vi: "Vách đá dựng đứng." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "CAVE", clue: "Large natural hollow space underground or in rock.", vi: "Hang động." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "PEAK", clue: "Pointed top of a mountain.", vi: "Đỉnh núi nhọn." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "MARSH", clue: "Low wetland area with tall grasses.", vi: "Đầm lầy." }
+]
+},
+{
+label: "Trung bình - Đề 49: Y học thường thức",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "ALLERGY", clue: "Body reaction to certain foods, pollen, or dust.", vi: "Dị ứng." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "BANDAGE", clue: "Strip of cloth used to cover and protect a wound.", vi: "Băng gạc y tế." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "VACCINE", clue: "Substance given to protect against a disease.", vi: "Vắc-xin phòng bệnh." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "CAPSULE", clue: "Small dissolvable case containing medicine.", vi: "Viên thuốc con nhộng." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "SYMPTOM", clue: "Physical sign showing an illness is present.", vi: "Triệu chứng bệnh." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "THERAPY", clue: "Treatment intended to relieve or heal a disorder.", vi: "Liệu pháp điều trị." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "PULSE", clue: "Regular beat of blood felt at the wrist.", vi: "Nhịp mạch đập." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "FEVER", clue: "Abnormally high body temperature.", vi: "Cơn sốt." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "DOSE", clue: "Measured quantity of medicine taken at one time.", vi: "Liều lượng thuốc." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "XRAY", clue: "Medical image showing bones inside the body.", vi: "Chụp X-quang." }
+]
+},
+{
+label: "Trung bình - Đề 50: Công việc & Sự nghiệp",
+rows: 11, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CAREER", clue: "Profession followed over a long period of life.", vi: "Sự nghiệp." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "RESUMES", clue: "Written summaries of work experience and skills.", vi: "Sơ yếu lý lịch xin việc." },
+{ num: 3, dir: "across", row: 3, col: 2, word: "PROMOTE", clue: "To advance someone to a higher job rank.", vi: "Thăng chức." },
+{ num: 4, dir: "down", row: 3, col: 6, word: "RECRUIT", clue: "To find and hire new people for a company.", vi: "Tuyển dụng." },
+{ num: 5, dir: "across", row: 5, col: 0, word: "COLLEG", clue: "Person you work alongside in a job.", vi: "Đồng nghiệp." },
+{ num: 6, dir: "across", row: 7, col: 2, word: "MANAGER", clue: "Person responsible for directing a team or store.", vi: "Người quản lý." },
+{ num: 7, dir: "down", row: 1, col: 8, word: "WAGE", clue: "Regular payment earned for work done.", vi: "Tiền công/tiền lương." },
+{ num: 8, dir: "across", row: 5, col: 8, word: "SKILL", clue: "Ability to do something well through training.", vi: "Kỹ năng nghề nghiệp." },
+{ num: 9, dir: "down", row: 5, col: 10, word: "HIRE", clue: "To employ someone for wages.", vi: "Thuê nhân sự." },
+{ num: 10, dir: "across", row: 9, col: 7, word: "BONUS", clue: "Extra money added to wages as a reward.", vi: "Tiền thưởng." }
+]
+}
 
 ],
 
@@ -880,12 +2160,653 @@ words: [
             { num: 9, dir: "down", row: 5, col: 11, word: "EQUITY", clue: "The quality of being fair and impartial in society.", vi: "Sự công bằng, bình đẳng và không thiên vị trong xã hội." },
             { num: 10, dir: "across", row: 10, col: 6, word: "SOCIETY", clue: "People living together in an ordered community.", vi: "Xã hội, cộng đồng con người cùng chung sống có tổ chức." }
           ]
-        }
+        },
+{
+          label: "Khó - Đề 11: Triết học & Tư duy",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "ETHIC", clue: "Moral principles governing a person's behavior.", vi: "Đạo đức học/nguyên tắc đạo đức." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "PARADOX", clue: "Statement seeming self-contradictory yet possibly true.", vi: "Nghịch lý." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "RATIONAL", clue: "Based on clear reason and logic rather than emotion.", vi: "Dựa trên lý trí, hợp lý." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "DIALECT", clue: "Form of language specific to a region or group.", vi: "Phương ngữ." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "PREMISE", clue: "Assumption or starting statement used in reasoning.", vi: "Tiền đề lập luận." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "INSIGHT", clue: "Sudden deep understanding of a hidden truth.", vi: "Sự thấu triệt/cái nhìn sâu sắc." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "AXIOM", clue: "Statement accepted as true without needing proof.", vi: "Tiên đề." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "THEORY", clue: "Well-tested explanation of natural facts.", vi: "Học thuyết/lý thuyết." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "CONCEPT", clue: "Abstract idea or general notion.", vi: "Khái niệm." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "NUANCE", clue: "Subtle difference in meaning, tone, or shade.", vi: "Sắc thái tinh tế." }
+          ]
+        },
+        {
+          label: "Khó - Đề 12: Kinh tế & Toàn cầu hóa",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "TRADE", clue: "Buying and selling goods or services.", vi: "Thương mại/giao thương." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "INFLATI", clue: "General rise in prices lowering purchasing power.", vi: "Lạm phát." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "MONOPOLY", clue: "Sole control of a market or supply by one seller.", vi: "Sự độc quyền." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TARIFF", clue: "Tax or duty placed on imported goods.", vi: "Thuế quan." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "EQUITY", clue: "Value of ownership in property or shares.", vi: "Vốn chủ sở hữu/cổ phần." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "CAPITAL", clue: "Wealth or money used to start or grow business.", vi: "Vốn đầu tư/tư bản." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "ASSET", clue: "Valuable resource owned by a person or firm.", vi: "Tài sản." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "DEMAND", clue: "Consumer desire and willingness to pay for goods.", vi: "Nhu cầu thị trường." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "SUPPLY", clue: "Amount of a good available for sale.", vi: "Nguồn cung." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "MERGER", clue: "Combining two companies into one.", vi: "Sự sáp nhập doanh nghiệp." }
+          ]
+        },
+        {
+          label: "Khó - Đề 13: Y sinh & Giải phẫu",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CELL", clue: "Basic structural and functional unit of life.", vi: "Tế bào sinh học." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ANTIBOD", clue: "Protein defending the body against pathogens.", vi: "Kháng thể." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "ENZYME", clue: "Protein speeding up chemical reactions in cells.", vi: "Enzyme/men sinh học." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TISSUE", clue: "Group of similar cells working together.", vi: "Mô sinh học." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "NEURON", clue: "Nerve cell transmitting electrical signals.", vi: "Tế bào thần kinh (neuron)." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "GENOME", clue: "Complete set of genetic instructions in an organism.", vi: "Hệ gen." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "CORTEX", clue: "Outer layer of an organ such as the brain.", vi: "Vỏ não/lớp vỏ cơ quan." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "AORTA", clue: "Main large artery carrying blood from the heart.", vi: "Động mạch chủ." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "SPINE", clue: "Backbone column protecting the spinal cord.", vi: "Cột sống." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "PELVIS", clue: "Bony basin near the base of the spine.", vi: "Xương chậu." }
+          ]
+        },
+        {
+          label: "Khó - Đề 14: Ngôn ngữ học & Văn chương",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "IRONY", clue: "Contrast between expectation and actual outcome.", vi: "Sự mỉa mai/trớ trêu." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "METAPHO", clue: "Figure of speech saying one thing is another.", vi: "Ẩn dụ." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "SYNTAX", clue: "Rules governing sentence structure in a language.", vi: "Cú pháp." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "SONNET", clue: "Fourteen-line poem with a traditional rhyme scheme.", vi: "Thơ sonnet 14 câu." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "STanza", clue: "Grouped set of lines within a poem.", vi: "Khổ thơ." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "FICTION", clue: "Imaginative stories not based on real events.", vi: "Văn học hư cấu." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "PROSE", clue: "Written or spoken language in ordinary sentences.", vi: "Văn xuôi." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "BALLAD", clue: "Narrative poem or song telling a story.", vi: "Thơ/bài hát trữ tình tự sự." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "SATIRE", clue: "Humor or irony used to criticize folly or vice.", vi: "Văn châm biếm." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "EPIC", clue: "Long heroic poem or grand adventure story.", vi: "Sử thi/trường ca." }
+          ]
+        },
+        {
+          label: "Khó - Đề 15: Vật lý & Năng lượng",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "VOLT", clue: "Unit measuring electric potential difference.", vi: "Vôn (đơn vị hiệu điện thế)." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "INERTIA", clue: "Resistance of an object to change in motion.", vi: "Quán tính." },
+            { num: 3, dir: 1 ? "across" : "across", row: 3, col: 1, word: "FRICTION", clue: "Force resisting sliding between touching surfaces.", vi: "Lực ma sát." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TURBINE", clue: "Rotor driven by fluid or steam to make power.", vi: "Tuốc-bin phát điện." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "PLASMA", clue: "Superheated ionized state of matter.", vi: "Trạng thái plasma." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "SPECTRUM", clue: "Continuous range of wavelengths or frequencies.", vi: "Quang phổ/phổ tần số." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "WATT", clue: "Unit of power equal to one joule per second.", vi: "Oát (đơn vị công suất)." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "QUARK", clue: "Elementary particle making up protons and neutrons.", vi: "Hạt quark." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "BOSON", clue: "Force-carrying subatomic particle.", vi: "Hạt boson." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "PHOTON", clue: "Tiny quantum particle of light.", vi: "Hạt photon ánh sáng." }
+          ]
+        },
+        {
+          label: "Khó - Đề 16: Khí hậu & Địa lý tự nhiên",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "ARID", clue: "Extremely dry climate with little rain.", vi: "Khí hậu khô hạn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "MONSOON", clue: "Seasonal prevailing wind bringing heavy rain.", vi: "Gió mùa." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "EQUATOR", clue: "Imaginary line around Earth halfway between poles.", vi: "Đường Xích đạo." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TUNDRA", clue: "Cold treeless plain with frozen subsoil.", vi: "Đài nguyên." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "SAVANNA", clue: "Tropical grassland with scattered trees.", vi: "Thảo nguyên nhiệt đới." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "ESTUARY", clue: "Tidal mouth of a large river meeting the sea.", vi: "Cửa sông thủy triều." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "OASIS", clue: "Fertile green spot with water in a desert.", vi: "Ốc đảo giữa sa mạc." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "STEPPE", clue: "Vast treeless plain in temperate regions.", vi: "Đồng cỏ thảo nguyên ôn đới." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "FJORD", clue: "Long narrow sea inlet between steep cliffs.", vi: "Vịnh hẹp băng hà (fjord)." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "PLATEAU", clue: "High flat area of land rising sharply.", vi: "Cao nguyên." }
+          ]
+        },
+        {
+          label: "Khó - Đề 17: An ninh mạng & Dữ liệu",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "HASH", clue: "Fixed-size value produced from data by an algorithm.", vi: "Mã băm dữ liệu." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "PHISHIN", clue: "Fraudulent attempt to steal sensitive info via fake lures.", vi: "Lừa đảo đánh cắp thông tin (phishing)." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "FIREWALL", clue: "Security barrier filtering incoming and outgoing traffic.", vi: "Tường lửa bảo mật." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "MALWARE", clue: "Software designed to harm or exploit systems.", vi: "Phần mềm độc hại." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "TOKEN", clue: "Digital key or piece of data used for authentication.", vi: "Mã xác thực (token)." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "PROTOCOL", clue: "Standard rules governing how data is transmitted.", vi: "Giao thức truyền dữ liệu." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "PROXY", clue: "Server acting as an intermediary for requests.", vi: "Máy chủ ủy quyền (proxy)." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "PATCH", clue: "Software update fixing bugs or security flaws.", vi: "Bản vá cập nhật." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "AUDIT", clue: "Systematic inspection of records or security.", vi: "Kiểm toán/đánh giá hệ thống." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "BACKUP", clue: "Extra copy of data kept in case of loss.", vi: "Bản sao lưu dữ liệu." }
+          ]
+        },
+        {
+          label: "Khó - Đề 18: Nghệ thuật & Thiết kế nâng cao",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "HUE", clue: "Pure color attribute like red, blue, or yellow.", vi: "Sắc màu cơ bản." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "PERSPEC", clue: "Technique showing depth and distance on a flat surface.", vi: "Phối cảnh không gian." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "SYMMETRY", clue: "Balanced mirror-like proportion across an axis.", vi: "Tính đối xứng." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "FRESCO", clue: "Mural painted on freshly laid wet plaster.", vi: "Tranh bích họa trên vữa ướt." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "COLLAGE", clue: "Artwork assembled from varied pasted materials.", vi: "Tranh ghép chất liệu (collage)." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "CONTRAST", clue: "Difference between light and dark or opposing elements.", vi: "Sự tương phản." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "MOTIF", clue: "Recurring visual theme or design element.", vi: "Mô-típ/họa tiết chủ đạo." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "SHADE", clue: "Color darkened by adding black.", vi: "Sắc độ tối (thêm màu đen)." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "TINT", clue: "Color lightened by adding white.", vi: "Sắc độ sáng (thêm màu trắng)." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "GALLERY", clue: "Room or building where artworks are displayed.", vi: "Phòng trưng bày nghệ thuật." }
+          ]
+        },
+        {
+          label: "Khó - Đề 19: Lịch sử & Khám phá cổ đại",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "RELIC", clue: "Surviving object or part from an earlier age.", vi: "Di vật/thánh tích cổ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "CHRONOL", clue: "Arrangement of events in time order.", vi: "Niên biểu thời gian." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "CIVILIZE", clue: "Advance to a complex urban and cultural society.", vi: "Văn minh hóa." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "MONARCH", clue: "Sovereign head of state such as a king or queen.", vi: "Quân chủ/quốc vương." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "CITADEL", clue: "Strong fortress protecting a city.", vi: "Thành lũy/pháo đài cổ." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "TREATY", clue: "Formal agreement between states or nations.", vi: "Hiệp ước." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "CODEX", clue: "Ancient manuscript book with bound pages.", vi: "Sách cổ dạng cuộn trang." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "VASSAL", clue: "Person holding land from a lord in feudal times.", vi: "Chư hầu thời phong kiến." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "EDICT", clue: "Official order or proclamation by authority.", vi: "Sắc lệnh/chiếu chỉ." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "REBELL", clue: "Armed or organized resistance against rulers.", vi: "Cuộc nổi dậy/khởi nghĩa." }
+          ]
+        },
+        {
+          label: "Khó - Đề 20: Sinh học & Tiến hóa",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "GENE", clue: "Unit of heredity passed from parents to offspring.", vi: "Gen di truyền." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "MUTATIO", clue: "Change in a DNA sequence of an organism.", vi: "Đột biến gen." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "ADAPTIVE", clue: "Helping an organism survive in its environment.", vi: "Thích nghi sinh học." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "SPECIES", clue: "Group of organisms that can interbreed.", vi: "Loài sinh vật." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "PREDATOR", clue: "Animal that hunts and eats other animals.", vi: "Động vật ăn thịt/săn mồi." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "SYMBIOS", clue: "Close long-term interaction between two species.", vi: "Cộng sinh." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "LARVA", clue: "Young active insect stage before metamorphosis.", vi: "Ấu trùng." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "SPORE", clue: "Reproductive cell of fungi, ferns, or mosses.", vi: "Bào tử." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "FAUNA", clue: "All animal life of a particular region or time.", vi: "Hệ động vật." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "FLORA", clue: "All plant life of a particular region or time.", vi: "Hệ thực vật." }
+          ]
+        },
+        {
+          label: "Khó - Đề 21: Tư duy chiến lược & Quản trị",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "RISK", clue: "Chance of loss or uncertain outcome.", vi: "Rủi ro." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "MILEST0", clue: "Significant stage or point in progress.", vi: "Cột mốc quan trọng." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "LEVERAGE", clue: "Using an advantage to multiply impact.", vi: "Đòn bẩy." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "METRIC", clue: "Standard measure used to track performance.", vi: "Chỉ số đo lường." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "SCALING", clue: "Growing capacity or output smoothly.", vi: "Mở rộng quy mô." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "SYNERGY", clue: "Combined effect greater than the sum of parts.", vi: "Hiệu ứng cộng hưởng." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "PIVOT", clue: "Shift in direction or strategy when needed.", vi: "Xoay trục chiến lược." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "SCOPE", clue: "Full range or boundary of a plan or project.", vi: "Phạm vi." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "QUOTA", clue: "Fixed share or target amount assigned.", vi: "Chỉ tiêu/hạn ngạch." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "TENET", clue: "Core principle or belief of a group.", vi: "Tín điều/nguyên lý cốt lõi." }
+          ]
+        },
+             {
+          label: "Khó - Đề 22: Thiên văn học & Vật lý thiên văn",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "VOID", clue: "Vast empty space between galaxy filaments.", vi: "Khoảng không vũ trụ rộng lớn." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORBITAL", clue: "Curved path followed by a celestial body.", vi: "Thuộc về quỹ đạo." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "SOLSTICE", clue: "Longest or shortest day of the year.", vi: "Điểm chí (hạ chí hoặc đông chí)." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "ISOTOPE", clue: "Atoms of the same element with different neutrons.", vi: "Đồng vị hóa học." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "NEBULA", clue: "Giant cloud of dust and gas in space.", vi: "Tinh vân." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "EQUINOX", clue: "Time when day and night are of equal length.", vi: "Điểm phân (xuân phân hoặc thu phân)." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "QUASAR", clue: "Extremely bright active galactic nucleus.", vi: "Chuẩn tinh (quasar)." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "PULSAR", clue: "Rapidly rotating neutron star emitting radiation beams.", vi: "Sao xung (pulsar)." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "ZENITH", clue: "Highest point reached by a celestial body.", vi: "Thiên đỉnh." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "PARSEC", clue: "Astronomical distance equal to about 3.26 light-years.", vi: "Parsec (đơn vị đo khoảng cách thiên văn)." }
+          ]
+        },
+        {
+          label: "Khó - Đề 23: Hóa học & Phản ứng",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "BOND", clue: "Force holding atoms together in a molecule.", vi: "Liên kết hóa học." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OXIDIZE", clue: "Combine chemically with oxygen or lose electrons.", vi: "Oxy hóa." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "CATALYST", clue: "Substance speeding up a reaction without being consumed.", vi: "Chất xúc tác." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "SOLVENT", clue: "Liquid able to dissolve other substances.", vi: "Dung môi." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "POLYMER", clue: "Large molecule made of repeating subunits.", vi: "Polyme (hợp chất cao phân tử)." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "VALENCE", clue: "Combining capacity of an atom determined by electrons.", vi: "Hóa trị." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "ALKALI", clue: "Water-soluble base with pH greater than 7.", vi: "Chất kiềm." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "ALLOY", clue: "Metallic substance made by melting two or more metals.", vi: "Hợp kim." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "ACIDIC", clue: "Having a pH value lower than 7.", vi: "Có tính axit." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "REAGENT", clue: "Substance added to cause a chemical reaction.", vi: "Thuốc thử hóa học." }
+          ]
+        },
+        {
+          label: "Khó - Đề 24: Kiến trúc & Quy hoạch",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "DOME", clue: "Rounded vault forming the roof of a building.", vi: "Mái vòm." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OBELISK", clue: "Tall four-sided stone pillar tapering to a pyramid top.", vi: "Đài tưởng niệm tháp bút." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "FACADE", clue: "Principal front face of a building.", vi: "Mặt tiền công trình." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "ATRIUM", clue: "Open-roofed central court inside a large building.", vi: "Giếng trời/sảnh thông tầng." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "PAVILION", clue: "Ornamental open building in a park or garden.", vi: "Đình tạ/gian trưng bày." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "COLUMN", clue: "Upright cylindrical pillar supporting an entablature.", vi: "Cột trụ kiến trúc." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "VAULT", clue: "Arched ceiling structure of stone or brick.", vi: "Vòm cuốn." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "PLINTH", clue: "Heavy base supporting a statue or column.", vi: "Bệ cột/chân đế." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "GABLE", clue: "Triangular upper part of a wall under a pitched roof.", vi: "Đầu hồi mái nhà." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "TERRACE", clue: "Raised flat paved area beside a building.", vi: "Sân thượng/hiên." }
+          ]
+        },
+        {
+          label: "Khó - Đề 25: Y học & Chẩn đoán",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "DOSE", clue: "Measured quantity of a medicine taken at one time.", vi: "Liều lượng thuốc." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OPTICAL", clue: "Relating to vision or the sense of sight.", vi: "Thuộc về thị giác." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "SYMPTOM", clue: "Physical sign indicating a condition or disease.", vi: "Triệu chứng bệnh." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "THERAPY", clue: "Treatment intended to relieve or heal a disorder.", vi: "Liệu pháp điều trị." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "VACCINE", clue: "Biological preparation providing immunity to disease.", vi: "Vắc-xin phòng bệnh." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "CHRONIC", clue: "Persisting for a long time or constantly recurring.", vi: "Mãn tính." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "BIOPSY", clue: "Examination of tissue removed from a living body.", vi: "Sinh thiết." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "PLASMA", clue: "Liquid component of blood holding cells.", vi: "Huyết tương." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "ACUTE", clue: "Severe and sudden in onset.", vi: "Cấp tính." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "IMMUNE", clue: "Protected against a particular infection or toxin.", vi: "Miễn dịch." }
+          ]
+        },
+        {
+          label: "Khó - Đề 26: Lập trình & Thuật toán",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "LOOP", clue: "Sequence of instructions repeated until a condition is met.", vi: "Vòng lặp lập trình." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OPERAND", clue: "Quantity on which an operation is performed.", vi: "Toán hạng." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "COMPILER", clue: "Program translating source code into machine code.", vi: "Trình biên dịch." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "POINTER", clue: "Variable storing the memory address of another value.", vi: "Con trỏ bộ nhớ." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "BOOLEAN", clue: "Data type having only two values: true or false.", vi: "Kiểu dữ liệu luận lý (Boolean)." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "RUNTIME", clue: "Period during which a computer program is executing.", vi: "Thời gian chạy chương trình." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "SYNTAX", clue: "Set of rules defining valid code combinations.", vi: "Cú pháp mã lệnh." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "MODULE", clue: "Independent interchangeable unit of software.", vi: "Mô-đun phần mềm." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "ARRAY", clue: "Data structure storing elements in indexed order.", vi: "Mảng dữ liệu." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "KERNEL", clue: "Core component of an operating system.", vi: "Nhân hệ điều hành." }
+          ]
+        },
+        {
+          label: "Khó - Đề 27: Khảo cổ & Nhân chủng học",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "TOMB", clue: "Large vault or chamber for burying the dead.", vi: "Lăng mộ cổ." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ORIGINS", clue: "Points or places where something begins.", vi: "Nguồn gốc." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "EXCAVATE", clue: "Dig carefully to uncover ancient remains.", vi: "Khai quật khảo cổ." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TOTEM", clue: "Natural object or animal serving as a clan emblem.", vi: "Vật tổ (totem)." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "NOMADIC", clue: "Living by moving from place to place without fixed home.", vi: "Du mục." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "MUMMY", clue: "Body preserved by embalming in ancient Egypt.", vi: "Xác ướp." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "STRATA", clue: "Layers of rock or soil in the ground.", vi: "Địa tầng." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "CLAN", clue: "Group of families claiming common descent.", vi: "Thị tộc." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "BRONZE", clue: "Alloy of copper and tin defining an ancient age.", vi: "Thời đại đồ đồng." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "RUINS", clue: "Remains of destroyed or decayed ancient buildings.", vi: "Tàn tích/phế tích." }
+          ]
+        },
+        {
+          label: "Khó - Đề 28: Tài chính & Đầu tư",
+          rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BOND", clue: "Fixed-income loan security issued by governments or firms.", vi: "Trái phiếu." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "OPTIONS", clue: "Contracts giving the right to buy or sell an asset.", vi: "Hợp đồng quyền chọn." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "DIVIDEND", clue: "Sum paid regularly by a company to its shareholders.", vi: "Cổ tức." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "YIELD", clue: "Income return on an investment expressed as a percentage.", vi: "Lợi suất đầu tư." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "HEDGE", clue: "Investment made to reduce the risk of price movements.", vi: "Phòng ngừa rủi ro tài chính." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "LIQUID", clue: "Assets easily converted into cash without losing value.", vi: "Tính thanh khoản cao." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "LEDGER", clue: "Book or digital record of financial accounts.", vi: "Sổ cái kế toán." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "INDEX", clue: "Statistical measure tracking changes in a stock market.", vi: "Chỉ số chứng khoán." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "AUDIT", clue: "Official financial inspection of an organization.", vi: "Kiểm toán." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "MARGIN", clue: "Borrowed money used to purchase securities.", vi: "Giao dịch ký quỹ (margin)." }
+]
+},
+{
+label: "Khó - Đề 29: Ngoại giao & Chính trị học",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "VETO", clue: "Constitutional right to reject a decision or proposal.", vi: "Quyền phủ quyết." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "EMBASSY", clue: "Official residence and offices of an ambassador.", vi: "Đại sứ quán." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "SUMMIT", clue: "Meeting between heads of government.", vi: "Hội nghị thượng đỉnh." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "SENATE", clue: "Upper legislative assembly in many countries.", vi: "Thượng viện." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "ALLIANCE", clue: "Union formed for mutual benefit between countries.", vi: "Liên minh." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "ENVOY", clue: "Messenger or representative on a diplomatic mission.", vi: "Đặc phái viên." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "REGIME", clue: "System or planned way of governing a state.", vi: "Chế độ chính trị." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "PACT", clue: "Formal agreement between individuals or parties.", vi: "Hiệp ước/công ước." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "ASYLUM", clue: "Protection granted by a nation to a political refugee.", vi: "Quyền tị nạn chính trị." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "CONSUL", clue: "Official appointed to protect citizens in a foreign city.", vi: "Lãnh sự." }
+]
+},
+{
+label: "Khó - Đề 30: Hải dương học & Hàng hải",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "TIDE", clue: "Alternate rising and falling of the sea.", vi: "Thủy triều." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ICEBERG", clue: "Large floating mass of freshwater ice at sea.", vi: "Tảng băng trôi." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "CURRENT", clue: "Continuous directed movement of seawater.", vi: "Hải lưu/dòng chảy." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "TRENCH", clue: "Long narrow deep depression in the ocean floor.", vi: "Rãnh đại dương." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "ABYSSAL", clue: "Relating to the deepest regions of the ocean.", vi: "Thuộc vùng biển sâu thẳm." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "ATOLL", clue: "Ring-shaped coral reef enclosing a lagoon.", vi: "Đảo san hô vòng." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "SONAR", clue: "System using sound waves to detect underwater objects.", vi: "Hệ thống định vị thủy âm (sonar)." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "KEEL", clue: "Main structural beam along the bottom of a ship.", vi: "Sống tàu thủy." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "LAGOON", clue: "Stretch of salt water separated from the sea by a reef.", vi: "Đầm phá ven biển." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "BUOY", clue: "Anchored float serving as a navigation mark.", vi: "Phao dẫn luồng." }
+]
+},
+{
+label: "Khó - Đề 31: Tâm lý học nhận thức",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BIAS", clue: "Systematic error in thinking affecting decisions.", vi: "Thiên kiến nhận thức." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "IMPULSE", clue: "Sudden strong urge to act without forethought.", vi: "Sự bốc đồng/xung động." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "STIMULUS", clue: "Thing or event evoking a specific functional reaction.", vi: "Tác nhân kích thích." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "TRAUMA", clue: "Deeply distressing or disturbing experience.", vi: "Sang chấn tâm lý." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "PHOBIA", clue: "Extreme or irrational fear of something.", vi: "Hội chứng sợ hãi." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "EGO", clue: "Person's sense of self-esteem or self-importance.", vi: "Cái tôi cá nhân." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "SCHEMA", clue: "Mental framework helping organize and interpret info.", vi: "Lược đồ nhận thức." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "REFLEX", clue: "Automatic involuntary response to a stimulus.", vi: "Phản xạ tự nhiên." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "APATHY", clue: "Lack of interest, enthusiasm, or concern.", vi: "Sự thờ ơ, vô cảm." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "PSYCHE", clue: "Human soul, mind, or spirit.", vi: "Tâm hồn/tâm thức." }
+]
+},
+{
+label: "Khó - Đề 32: Trí tuệ nhân tạo & Dữ liệu lớn",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "NODE", clue: "Connection point in a neural or data network.", vi: "Nút mạng." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ONTOLOGY", clue: "Formal representation of knowledge concepts and relations.", vi: "Bản thể luận dữ liệu." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "TRAINING", clue: "Process of teaching an AI model using datasets.", vi: "Huấn luyện mô hình AI." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "NEURAL", clue: "Network architecture inspired by the human brain.", vi: "Mạng nơ-ron nhân tạo." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "DATASET", clue: "Structured collection of data used for analysis.", vi: "Tập dữ liệu." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "PROMPT", clue: "Text instruction given to guide an AI model's output.", vi: "Câu lệnh gợi ý (prompt)." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "VECTOR", clue: "Mathematical array representing features in space.", vi: "Véc-tơ đặc trưng." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "EPOCH", clue: "One complete pass of the training dataset through an algorithm.", vi: "Kỷ nguyên huấn luyện (epoch)." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "TENSOR", clue: "Multi-dimensional array used in deep learning.", vi: "Tensor đa chiều." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "WEIGHT", clue: "Learnable parameter adjusting signal strength in AI.", vi: "Trọng số mô hình." }
+]
+},
+{
+label: "Khó - Đề 33: Văn học & Nghệ thuật ngôn từ",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "ODE", clue: "Lyric poem addressing a particular subject.", vi: "Thơ tụng ca." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "DICTION", clue: "Choice and use of words in speech or writing.", vi: "Cách dùng từ/ngôn từ." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "ALLEGORY", clue: "Story revealing a hidden moral or political meaning.", vi: "Truyện ngụ ngôn/ẩn dụ." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "ELEGY", clue: "Poem of serious reflection, typically a lament for the dead.", vi: "Khúc bi ca/ai điếu." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "PARODY", clue: "Humorous imitation of a writer or genre's style.", vi: "Tác phẩm nhại hài hước." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "MOTIF", clue: "Dominant or recurring idea in an artistic work.", vi: "Chủ đề lặp lại/mô-típ." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "GENRE", clue: "Category of artistic composition characterized by style.", vi: "Thể loại văn học/nghệ thuật." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "CANON", clue: "Collection of works accepted as genuine and standard.", vi: "Kinh điển văn học." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "PROLOG", clue: "Separate introductory section of a literary work.", vi: "Lời mở đầu." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "SIMILE", clue: "Comparison using 'like' or 'as'.", vi: "Phép so sánh." }
+]
+},
+{
+label: "Khó - Đề 34: Kỹ thuật & Cơ khí",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "GEAR", clue: "Toothed wheel transmitting rotational motion.", vi: "Bánh răng truyền động." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ENTROPY", clue: "Measure of disorder or unavailable energy in a system.", vi: "Độ hỗn loạn/Entropy." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "TORQUE", clue: "Twisting force that tends to cause rotation.", vi: "Mô-men xoắn." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "PISTON", clue: "Sliding cylinder moving inside an engine chamber.", vi: "Pít-tông động cơ." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "ALLOY", clue: "Mixture of metals engineered for greater strength.", vi: "Hợp kim kỹ thuật." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "VALVE", clue: "Device controlling the flow of fluid or gas.", vi: "Van điều tiết." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "LATHE", clue: "Machine shaping wood or metal by rotating it.", vi: "Máy tiện." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "AXLE", clue: "Rod passing through the center of a wheel.", vi: "Trục bánh xe." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "PULLEY", clue: "Wheel with a grooved rim for a rope or belt.", vi: "Ròng rọc." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "STRESS", clue: "Internal force per unit area within a material.", vi: "Ứng suất vật liệu." }
+]
+},
+{
+label: "Khó - Đề 35: Luật quốc tế & Thương mại",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "TORT", clue: "Wrongful act leading to civil legal liability.", vi: "Vi phạm dân sự ngoài hợp đồng." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ORDINAN", clue: "Authoritative order or local government law.", vi: "Pháp lệnh/sắc lệnh." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "STATUTE", clue: "Written law passed by a legislative body.", vi: "Đạo luật/quy chế." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "CHARTER", clue: "Written grant of rights or founding principles.", vi: "Hiến chương." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "CLAUSE", clue: "Particular provision or article in a contract.", vi: "Điều khoản hợp đồng." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "PATENT", clue: "Exclusive legal right granted for an invention.", vi: "Bằng sáng chế." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "BREACH", clue: "Violation or failure to fulfill a legal contract.", vi: "Vi phạm hợp đồng." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "LIEN", clue: "Right to keep possession of property until debt is paid.", vi: "Quyền cầm giữ tài sản." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "APPEAL", clue: "Application to a higher court to reverse a decision.", vi: "Kháng cáo." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "NOTARY", clue: "Official authorized to certify legal documents.", vi: "Công chứng viên." }
+]
+},
+{
+label: "Khó - Đề 36: Âm nhạc cổ điển & Nhạc lý",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "ARIA", clue: "Expressive solo vocal piece in an opera.", vi: "Khúc hát đơn ca trong nhạc kịch." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "REQUIEM", clue: "Musical composition honoring the dead.", vi: "Khúc cầu hồn (Requiem)." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "SONATA", clue: "Instrumental composition typically in three or four movements.", vi: "Bản xô-nát (Sonata)." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "TIMBRE", clue: "Distinct tone quality separating voices or instruments.", vi: "Âm sắc." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "OCTAVE", clue: "Interval between one musical pitch and another with double frequency.", vi: "Quãng tám." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "FUGUE", clue: "Contrapuntal composition weaving a main theme across voices.", vi: "Nhạc phức điệu (Fugue)." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "OPERA", clue: "Dramatic work combining text and orchestral score.", vi: "Nhạc kịch Opera." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "CLEF", clue: "Symbol placed on a musical staff indicating pitch.", vi: "Khóa nhạc." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "BALLAD", clue: "Slow sentimental or narrative song.", vi: "Bản nhạc trữ tình." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "CADENCE", clue: "Sequence of chords bringing a musical phrase to a close.", vi: "Đoạn kết nhịp (Cadence)." }
+]
+},
+{
+label: "Khó - Đề 37: Môi trường & Năng lượng tái tạo",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "SILT", clue: "Fine sand or clay carried by running water.", vi: "Phù sa/bùn mịn." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ISOTHERM", clue: "Map line connecting points of equal temperature.", vi: "Đường đẳng nhiệt." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "BIOMASS", clue: "Organic matter used as a renewable fuel source.", vi: "Năng lượng sinh khối." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "EROSION", clue: "Gradual wearing away of soil or rock by wind or water.", vi: "Sự xói mòn đất." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "AQUIFER", clue: "Underground layer of water-bearing permeable rock.", vi: "Tầng chứa nước ngầm." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "OZONE", clue: "Atmospheric gas layer absorbing harmful UV radiation.", vi: "Tầng ôzôn." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "CANOPY", clue: "Uppermost layer of branches and leaves in a forest.", vi: "Tán rừng." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "SMOG", clue: "Polluted fog formed by industrial and vehicle emissions.", vi: "Khói bụi đô thị." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "TIDAL", clue: "Renewable energy generated by ocean tides.", vi: "Năng lượng thủy triều." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "CARBON", clue: "Element at the center of climate emissions tracking.", vi: "Khí thải các-bon." }
+]
+},
+{
+label: "Khó - Đề 38: Từ vựng học thuật (C1 - C2)",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "APEX", clue: "The top or highest part of something.", vi: "Đỉnh cao/chóp đỉnh." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "PRUDENT", clue: "Acting with care and thought for the future.", vi: "Thận trọng, khôn ngoan." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "CANDID", clue: "Truthful and straightforward; frank.", vi: "Thẳng thắn, bộc trực." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "DORMANT", clue: "Temporarily inactive or asleep.", vi: "Ngủ yên, tạm ngừng hoạt động." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "LUCID", clue: "Expressed clearly and easy to understand.", vi: "Minh bạch, rõ ràng, sáng suốt." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "ASTUTE", clue: "Having an ability to accurately assess situations.", vi: "Sắc sảo, tinh anh." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "ZEALOT", clue: "Person who is fanatical in pursuit of ideals.", vi: "Người cuồng tín/nhiệt thành thái quá." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "TERSE", clue: "Sparing in the use of words; abrupt.", vi: "Ngắn gọn, súc tích." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "ENIGMA", clue: "Person or thing that is mysterious or puzzling.", vi: "Điều bí ẩn." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "COGENT", clue: "Clear, logical, and convincing argument.", vi: "Vững chắc, thuyết phục." }
+]
+},
+        {
+          label: "Khó - Đề 39: Triết học & Tư duy phản biện",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "DOGMA", clue: "Principle laid down by an authority as incontrovertibly true.", vi: "Giáo điều." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ONTOLOG", clue: "Branch of metaphysics dealing with the nature of being.", vi: "Bản thể học." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "FALLACY", clue: "Mistaken belief based on an unsound argument.", vi: "Ngụy biện." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "STOIC", clue: "Person who endures pain or hardship without showing feelings.", vi: "Người theo chủ nghĩa khắc kỷ." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "NIHILISM", clue: "Rejection of all religious and moral principles.", vi: "Chủ nghĩa hư vô." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "MAXIM", clue: "Short, pithy statement expressing a general truth or rule.", vi: "Châm ngôn." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "UTILITY", clue: "State of being useful, profitable, or beneficial.", vi: "Tính hữu dụng (thuyết vị lợi)." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "ETHOS", clue: "Characteristic spirit of a culture, era, or community.", vi: "Đặc tính/tinh thần cốt lõi." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "SOPHISM", clue: "Clever but false argument intended to deceive.", vi: "Lối ngụy biện tinh vi." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "DUALISM", clue: "Division of something conceptually into two opposed aspects.", vi: "Nhị nguyên luận." }
+          ]
+        },
+        {
+          label: "Khó - Đề 40: Y sinh & Di truyền học",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "LOCUS", clue: "Particular position or place where a gene is located.", vi: "Vị trí gen trên nhiễm sắc thể." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ONCOLOG", clue: "Study and treatment of tumors and cancer.", vi: "Ung thư học." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "ALLELE", clue: "One of two or more alternative forms of a gene.", vi: "Alen (biến thể gen)." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "MITOSIS", clue: "Type of cell division resulting in two identical daughter cells.", vi: "Quá trình nguyên phân." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "ZYGOTE", clue: "Fertilized egg cell formed by union of gametes.", vi: "Hợp tử." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "GAMETE", clue: "Mature reproductive cell capable of uniting in fertilization.", vi: "Giao tử." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "HELIX", clue: "Spiral structure characteristic of DNA molecules.", vi: "Cấu trúc xoắn kép." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "CODON", clue: "Sequence of three nucleotides forming a genetic code unit.", vi: "Bộ ba mã hóa (codon)." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "CLONE", clue: "Organism or cell produced asexually from one ancestor.", vi: "Bản sao vô tính." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "GENOTYP", clue: "Genetic constitution of an individual organism.", vi: "Kiểu gen." }
+          ]
+        },
+        {
+          label: "Khó - Đề 41: Kinh tế vĩ mô & Thương mại",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "CARTEL", clue: "Association of manufacturers maintaining high prices.", vi: "Liên minh độc quyền (cartel)." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "AUSTERI", clue: "Strict economic policies reducing government spending.", vi: "Chính sách thắt lưng buộc bụng." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "SUBSIDY", clue: "Sum of money granted by the state to help an industry.", vi: "Trợ cấp chính phủ." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "EMBARGO", clue: "Official ban on trade with a particular country.", vi: "Lệnh cấm vận thương mại." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "FISCAL", clue: "Relating to government revenue, especially taxes.", vi: "Thuộc về tài khóa." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "QUOTA", clue: "Limited quantity of a product allowed to be imported.", vi: "Hạn ngạch xuất nhập khẩu." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "RECESSI", clue: "Period of temporary economic decline.", vi: "Suy thoái kinh tế." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "CARTAGE", clue: "Cost or process of transporting goods by road.", vi: "Cước vận chuyển nội địa." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "DEFLATI", clue: "Reduction of the general level of prices in an economy.", vi: "Giảm phát." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "EXPORT", clue: "Send goods or services to another country for sale.", vi: "Xuất khẩu." }
+          ]
+        },
+        {
+          label: "Khó - Đề 42: Địa chất & Khoáng vật học",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "MAGMA", clue: "Hot fluid material below the earth's crust.", vi: "Dung nham dưới lòng đất (magma)." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "ALLUVIU", clue: "Deposit of clay, silt, and sand left by flowing floodwater.", vi: "Đất phù sa bồi tụ." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "BASALT", clue: "Dark fine-grained volcanic rock.", vi: "Đá bazan." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "TECTONI", clue: "Relating to the structure of the earth's crust.", vi: "Kiến tạo địa chất." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "QUARTZ", clue: "Hard mineral consisting of silica found in many rocks.", vi: "Thạch anh." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "MANTLE", clue: "Region of the earth's interior between crust and core.", vi: "Lớp phủ Trái Đất (Manti)." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "GNEISS", clue: "Metamorphic rock with a banded or foliated structure.", vi: "Đá gơ-nai (đá biến chất)." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "SHALE", clue: "Soft finely stratified sedimentary rock formed from mud.", vi: "Đá phiến sét." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "FAULT", clue: "Fracture in rock along which movement has occurred.", vi: "Đứt gãy địa chất." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "GRANITE", clue: "Very hard crystalline igneous rock used for building.", vi: "Đá hoa cương (granite)." }
+          ]
+        },
+        {
+          label: "Khó - Đề 43: Ngôn ngữ học & Tu từ học",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "SYNTAX", clue: "Arrangement of words and phrases to create sentences.", vi: "Cú pháp câu." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "YIDDISH", clue: "Language historically spoken by Ashkenazi Jews.", vi: "Tiếng Yiddish." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "PHONEME", clue: "Distinct unit of sound distinguishing one word from another.", vi: "Âm vị." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "LEXICON", clue: "Vocabulary of a person, language, or branch of knowledge.", vi: "Kho từ vựng." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "DIALECT", clue: "Particular form of a language peculiar to a region.", vi: "Tiếng địa phương/phương ngữ." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "PIDGIN", clue: "Simplified language developed for communication between groups.", vi: "Ngôn ngữ bồi (pidgin)." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "IDIOM", clue: "Group of words established by usage as having a non-literal meaning.", vi: "Thành ngữ." },
+            { num: 8, dir: "across", row: 5, col: 7, word: "MORPHEM", clue: "Smallest meaningful grammatical unit in a language.", vi: "Hình vị." },
+            { num: 9, dir: "down", row: 5, col: 11, word: "CREOLE", clue: "Stable natural language developed from a mixture of languages.", vi: "Ngôn ngữ lai (creole)." },
+            { num: 10, dir: "across", row: 10, col: 6, word: "SEMANTI", clue: "Branch of linguistics concerned with meaning.", vi: "Ngữ nghĩa học." }
+          ]
+        },
+        {
+          label: "Khó - Đề 44: Xã hội học & Nhân văn",
+          rows: 12, cols: 12,
+          words: [
+            { num: 1, dir: "across", row: 1, col: 1, word: "NORM", clue: "Standard or pattern of social behavior that is typical.", vi: "Chuẩn mực xã hội." },
+            { num: 2, dir: "down", row: 1, col: 2, word: "OSTRACI", clue: "Exclusion from a society or group.", vi: "Sự tẩy chay xã hội." },
+            { num: 3, dir: "across", row: 3, col: 1, word: "DIASPORA", clue: "Dispersion of any people from their original homeland.", vi: "Cộng đồng người di cư/tha hương." },
+            { num: 4, dir: "down", row: 3, col: 7, word: "ANOMIE", clue: "Lack of usual social or ethical standards in an individual.", vi: "Sự hỗn loạn chuẩn mực xã hội." },
+            { num: 5, dir: "across", row: 6, col: 1, word: "KINSHIP", clue: "Blood relationship or sharing of characteristics.", vi: "Quan hệ họ hàng/thân tộc." },
+            { num: 6, dir: "across", row: 9, col: 3, word: "CASTE", clue: "Rigid hereditary social class system.", vi: "Đẳng cấp xã hội." },
+            { num: 7, dir: "down", row: 1, col: 10, word: "TABOO", clue: "Social or religious custom prohibiting a particular practice.", vi: "Điều cấm kỵ." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "STIGMA", clue: "Mark of disgrace associated with a circumstance or quality.", vi: "Sự kỳ thị xã hội." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "MORAL", clue: "Concerned with the principles of right and wrong behavior.", vi: "Đạo đức." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "ALTRUIS", clue: "Disinterested and selfless concern for the well-being of others.", vi: "Lòng vị tha." }
+]
+},
+{
+label: "Khó - Đề 45: Khoa học máy tính & Mạng",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "CACHE", clue: "Hardware or software component storing data for faster access.", vi: "Bộ nhớ đệm (cache)." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ALGORIT", clue: "Process or set of rules followed in problem-solving operations.", vi: "Thuật toán." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "LATENCY", clue: "Delay before a transfer of data begins following an instruction.", vi: "Độ trễ mạng." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "GATEWAY", clue: "Network node connecting two networks using different protocols.", vi: "Cổng kết nối mạng (gateway)." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "PACKET", clue: "Formatted unit of data carried by a packet-switched network.", vi: "Gói tin mạng." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "THREAD", clue: "Smallest sequence of programmed instructions managed independently.", vi: "Luồng xử lý (thread)." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "SOCKET", clue: "Endpoint for sending or receiving data across a computer network.", vi: "Ổ cắm kết nối mạng (socket)." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "DAEMON", clue: "Computer program that runs as a background process.", vi: "Tiến trình chạy ngầm." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "BUFFER", clue: "Temporary memory area storing data while being moved.", vi: "Vùng đệm dữ liệu." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "SUBNET", clue: "Logical subdivision of an IP network.", vi: "Mạng con (subnet)." }
+]
+},
+{
+label: "Khó - Đề 46: Vật lý lượng tử & Hạt nhân",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "SPIN", clue: "Intrinsic form of angular momentum carried by elementary particles.", vi: "Mô-men động lượng riêng (spin)." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "PHOTONI", clue: "Physical science of light generation, detection, and manipulation.", vi: "Quang tử học." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "FISSION", clue: "Splitting of an atomic nucleus into lighter nuclei.", vi: "Phản ứng phân hạch." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "FUSION", clue: "Process combining light atomic nuclei to release energy.", vi: "Phản ứng nhiệt hạch." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "QUANTUM", clue: "Minimum amount of any physical entity involved in an interaction.", vi: "Lượng tử." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "LEPTON", clue: "Subatomic particle that does not undergo strong interactions.", vi: "Hạt lepton." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "HADRON", clue: "Composite subatomic particle made of quarks.", vi: "Hạt hadron." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "MUON", clue: "Unstable subatomic particle similar to an electron but heavier.", vi: "Hạt muon." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "DECAY", clue: "Spontaneous breakdown of an unstable atomic nucleus.", vi: "Phân rã phóng xạ." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "PLASMA", clue: "Ionized gas consisting of positive ions and free electrons.", vi: "Trạng thái vật chất plasma." }
+]
+},
+{
+label: "Khó - Đề 47: Nghệ thuật & Mỹ học",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "OPUS", clue: "Separate musical composition or artistic work.", vi: "Tác phẩm nghệ thuật/âm nhạc." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "PASTICH", clue: "Artistic work imitating the style of previous works.", vi: "Tác phẩm mô phỏng phong cách." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "BAROQUE", clue: "Ornate European artistic style of the 17th-18th centuries.", vi: "Phong cách nghệ thuật Baroque." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "CUBISM", clue: "Early 20th-century art movement showing geometric forms.", vi: "Trường phái Lập thể." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "REALISM", clue: "Artistic movement depicting subjects truthfully without artificiality.", vi: "Chủ nghĩa hiện thực." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "MURAL", clue: "Painting or other work of art executed directly on a wall.", vi: "Tranh tường/bích họa." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "GOTHIC", clue: "Medieval architectural and artistic style with pointed arches.", vi: "Phong cách Gothic." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "PATINA", clue: "Green or brown film on the surface of bronze from oxidation.", vi: "Lớp gỉ đồng tự nhiên." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "RELIEF", clue: "Sculptural method where figures remain attached to a background.", vi: "Nghệ thuật phù điêu." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "MOSAIC", clue: "Picture or pattern produced by arranging small colored pieces.", vi: "Nghệ thuật khảm (mosaic)." }
+]
+},
+{
+label: "Khó - Đề 48: Sinh thái & Bảo tồn",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "BIOME", clue: "Large naturally occurring community of flora and fauna.", vi: "Quần xã sinh vật." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ORGANIC", clue: "Relating to or derived from living matter.", vi: "Hữu cơ." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "EXTINCT", clue: "Having no living members remaining on Earth.", vi: "Tuyệt chủng." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "TROPHIC", clue: "Relating to feeding and nutrition in an ecosystem.", vi: "Thuộc bậc dinh dưỡng." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "WETLAND", clue: "Land consisting of marshes or swamps saturated with water.", vi: "Vùng đất ngập nước." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "NICHE", clue: "Specific role and position of a species in its environment.", vi: "Ổ sinh thái." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "FLORA", clue: "Plants of a particular region, habitat, or geological period.", vi: "Hệ thực vật." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "CORAL", clue: "Marine invertebrates forming massive ocean reefs.", vi: "San hô." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "ALGAE", clue: "Simple non-flowering aquatic plants including seaweeds.", vi: "Tảo biển." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "REFUGE", clue: "Protected area providing shelter for endangered wildlife.", vi: "Khu bảo tồn trú ẩn." }
+]
+},
+{
+label: "Khó - Đề 49: Khí tượng học & Khí quyển",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "HAIL", clue: "Pellets of frozen rain falling in showers.", vi: "Mưa đá." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ALBEDO", clue: "Proportion of incident light or radiation reflected by a surface.", vi: "Suất phản chiếu (albedo)." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "CYCLONE", clue: "System of winds rotating inward to an area of low pressure.", vi: "Xoáy thuận nhiệt đới." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "CIRRUS", clue: "Cloud forming wispy filamentous tufted streaks at high altitude.", vi: "Mây ti (mây tầng cao)." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "ISOBAR", clue: "Line on a map connecting points having the same atmospheric pressure.", vi: "Đường đẳng áp." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "STRATUS", clue: "Cloud forming a continuous horizontal gray sheet.", vi: "Mây tầng." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "VORTEX", clue: "Mass of whirling fluid or air, especially a whirlwind.", vi: "Xoáy khí/lốc xoáy." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "SLEET", clue: "Form of precipitation consisting of ice pellets mixed with rain.", vi: "Mưa tuyết." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "HUMID", clue: "Marked by a relatively high level of water vapor in the atmosphere.", vi: "Ẩm ướt." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "CUMULUS", clue: "Cloud forming rounded masses heaped on each other.", vi: "Mây tích." }
+]
+},
+{
+label: "Khó - Đề 50: Từ vựng học thuật tinh hoa (C2)",
+rows: 12, cols: 12,
+words: [
+{ num: 1, dir: "across", row: 1, col: 1, word: "ZEAL", clue: "Great energy or enthusiasm in pursuit of a cause or objective.", vi: "Lòng nhiệt huyết sôi sục." },
+{ num: 2, dir: "down", row: 1, col: 2, word: "ERUDITE", clue: "Having or showing great knowledge or learning.", vi: "Uyên bác, thông thái." },
+{ num: 3, dir: "across", row: 3, col: 1, word: "TACITURN", clue: "Reserved or uncommunicative in speech; saying little.", vi: "Trầm mặc, ít nói." },
+{ num: 4, dir: "down", row: 3, col: 7, word: "ACUMEN", clue: "Ability to make good judgments and quick decisions.", vi: "Sự nhạy bén, sắc sảo." },
+{ num: 5, dir: "across", row: 6, col: 1, word: "PLACID", clue: "Not easily upset or excited; calm and peaceful.", vi: "Điềm tĩnh, êm ả." },
+{ num: 6, dir: "across", row: 9, col: 3, word: "OBTUSE", clue: "Annoyingly insensitive or slow to understand.", vi: "Chậm hiểu, cùn nhụt." },
+{ num: 7, dir: "down", row: 1, col: 10, word: "CANDOR", clue: "Quality of being open and honest in expression.", vi: "Sự thẳng thắn, chân thật." },
+{ num: 8, dir: "across", row: 5, col: 7, word: "CHASTE", clue: "Simple, modest, and free from unnecessary ornamentation.", vi: "Thuần khiết, giản dị." },
+{ num: 9, dir: "down", row: 5, col: 11, word: "BENIGN", clue: "Gentle, kindly, and not harmful in effect.", vi: "Lành tính, nhân hậu." },
+{ num: 10, dir: "across", row: 10, col: 6, word: "ARDENT", clue: "Enthusiastic or passionate.", vi: "Nồng nhiệt, tha thiết." }
+]
+}
 
+   
 ]
 };
 let selectedLevel = "easy";
-let selectedMinutes = 0;
+let selectedMinutes = 5;
 let selectedTopicIdx = -1;
 let currentPuzzleIdx = { easy: 0, medium: 0, hard: 0 };
 let timerInterval = null;
